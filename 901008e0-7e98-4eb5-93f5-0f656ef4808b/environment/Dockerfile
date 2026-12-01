@@ -1,6 +1,11 @@
 # syntax=docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 # The agent's workstation: Python, PDF text tools and the collect hook.
 # The plant systems live in the light-servers service; the shared folder arrives on the workspace volume.
+# Python packages resolve in a build stage; the runtime stage copies them into the same /usr/local prefix.
+FROM python:3.12-slim@sha256:78387bc3881b8273120a12ebe6c1ab22b018ccc2c9adf565ae1ac9b536e184ea AS deps
+ENV PIP_RETRIES=10 PIP_DEFAULT_TIMEOUT=120
+RUN pip install --no-cache-dir --prefix=/install "mcp==1.29.1" "anyio==4.15.1" "pypdf==6.19.0"
+
 FROM python:3.12-slim@sha256:78387bc3881b8273120a12ebe6c1ab22b018ccc2c9adf565ae1ac9b536e184ea
 # Debian packages come from a dated snapshot so every build installs the same versions; the
 # image's default mirror is restored afterwards.
@@ -16,11 +21,12 @@ RUN mv /etc/apt/sources.list.d/debian.sources /etc/apt/debian.sources.default \
  && rm /etc/apt/sources.list \
  && mv /etc/apt/debian.sources.default /etc/apt/sources.list.d/debian.sources
 ENV PIP_RETRIES=10 PIP_DEFAULT_TIMEOUT=120
-RUN pip install --no-cache-dir "mcp==1.29.1" "anyio==4.15.1" "pypdf==6.19.0"
+COPY --from=deps /install /usr/local
 RUN groupadd --gid 1000 agent \
     && useradd --uid 1000 --gid 1000 --home-dir /home/agent --create-home --shell /bin/bash agent \
     && mkdir -p /workspace /logs/agent /logs/verifier /harness/atlas /logs/artifacts/atlas \
     && chown 1000:1000 /workspace
 WORKDIR /workspace
 COPY state_capture.py /harness/atlas/state_capture.py
-USER 0
+# The agent's own user; Harbor runs root-only steps (agent install, the collect hook) as root explicitly.
+USER agent

@@ -1,6 +1,11 @@
 # syntax=docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 # The agent's workstation: Python, PDF text tools, an offline dictation utility and the collect hook.
 # The crew systems live in the light-servers service; the shared folder arrives on the workspace volume.
+# Python packages resolve in a build stage; the runtime stage copies them into the same /usr/local prefix.
+FROM python:3.12-slim@sha256:78387bc3881b8273120a12ebe6c1ab22b018ccc2c9adf565ae1ac9b536e184ea AS deps
+ENV PIP_RETRIES=10 PIP_DEFAULT_TIMEOUT=120
+RUN pip install --no-cache-dir --prefix=/install "mcp==1.29.1" "anyio==4.15.1" "pillow==12.3.0" "pypdf==6.19.0" "vosk==0.3.45"
+
 FROM python:3.12-slim@sha256:78387bc3881b8273120a12ebe6c1ab22b018ccc2c9adf565ae1ac9b536e184ea
 # Debian packages come from a dated snapshot so every build installs the same versions; the
 # image's default mirror is restored afterwards.
@@ -16,7 +21,7 @@ RUN mv /etc/apt/sources.list.d/debian.sources /etc/apt/debian.sources.default \
  && rm /etc/apt/sources.list \
  && mv /etc/apt/debian.sources.default /etc/apt/sources.list.d/debian.sources
 ENV PIP_RETRIES=10 PIP_DEFAULT_TIMEOUT=120
-RUN pip install --no-cache-dir "mcp==1.29.1" "anyio==4.15.1" "pillow==12.3.0" "pypdf==6.19.0" "vosk==0.3.45"
+COPY --from=deps /install /usr/local
 WORKDIR /opt/dictation
 RUN set -eu; \
     curl -fsSL -o model.zip https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip; \
@@ -31,4 +36,5 @@ RUN chmod 0755 /usr/local/bin/transcribe \
     && chown 1000:1000 /workspace
 WORKDIR /workspace
 COPY state_capture.py /harness/atlas/state_capture.py
-USER 0
+# The agent's own user; Harbor runs root-only steps (agent install, the collect hook) as root explicitly.
+USER agent

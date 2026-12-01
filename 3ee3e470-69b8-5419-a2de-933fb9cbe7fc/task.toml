@@ -79,6 +79,10 @@ origin = "original"
 provenance_date = "2026-11-16"
 source_kind = "synthetic"
 
+[upstream_provenance.source]
+generator = "environment/generator"
+generation_inputs = ["COMPLEXMCP_SEED=4172, pinned in environment/docker-compose.yaml", "slot generation-input digest (SLOT_INPUT_DIGEST or --input-digest)"]
+
 [[environment.mcp_servers]]
 name = "LightNotion"
 transport = "streamable-http"

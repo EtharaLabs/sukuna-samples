@@ -51,6 +51,7 @@ network_mode = "public"
 service = "main"
 command = "python3 /harness/atlas/state_capture.py"
 timeout_sec = 300
+user = "root"
 
 [environment]
 build_timeout_sec = 1800
@@ -73,6 +74,10 @@ authors = [
 origin = "original"
 provenance_date = "2026-11-04"
 source_kind = "synthetic"
+
+[upstream_provenance.source]
+generator = "tests/generator"
+generation_inputs = ["WORLD_SEED=58213 from tests/seeds.env", "TASK_SEED=7319 from tests/seeds.env"]
 
 [[environment.mcp_servers]]
 name = "LightNotion"

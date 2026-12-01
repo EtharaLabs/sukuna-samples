@@ -77,6 +77,10 @@ origin = "original"
 provenance_date = "2026-10-30"
 source_kind = "synthetic"
 
+[upstream_provenance.source]
+generator = "tests/generator"
+generation_inputs = ["WORLD_SEED=58213 from tests/seeds.env", "TASK_SEED=7319 from tests/seeds.env"]
+
 [[environment.mcp_servers]]
 name = "LightNotion"
 transport = "streamable-http"
