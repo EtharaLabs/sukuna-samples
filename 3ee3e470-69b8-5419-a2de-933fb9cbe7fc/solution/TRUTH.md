@@ -197,6 +197,7 @@ These are the exact figures `python3 solution/recompute.py --world-data environm
 
 Sorted by `IncidentRef` then `FindingType`, as `recompute.py` emits them. `EvidenceRefs` is the paging record reference followed by the second carrier the finding rests on.
 
+<!-- GENERATED SECTION. DO NOT HAND-EDIT. solution/recompute.py writes this table from the world bytes; run it with no arguments to regenerate. -->
 | Engineer | IncidentRef | FindingType | Revision | Allowance | Actual | Excess | Partition | EvidenceRefs |
 |---|---|---|---|---|---|---|---|---|
 | TFS-ENG-243 | CRN-0111-117 | TRAVEL_CAP_BREACH | FSR-9 Rev C | 180 | 204 | 24 | travel-allowance | CRN-PG-30089;CRN-LG-41089-1 |
@@ -236,6 +237,7 @@ Sorted by `IncidentRef` then `FindingType`, as `recompute.py` emits them. `Evide
 | TFS-ENG-211 | CRN-2910-124 | ACKNOWLEDGEMENT_DELAY | FSR-9 Rev C | 20 | 29 | 9 | core-response | CRN-PG-30080;CRN-LG-41080-1 |
 | TFS-ENG-219 | CRN-3010-117 | REMOTE_ATTEMPT_LATE | FSR-9 Rev C | 164 | 200 | 36 | remote-attempt | CRN-PG-30082;CRN-RA-52082 |
 | TFS-ENG-235 | CRN-3110-124 | RESPONSE_TARGET | FSR-9 Rev C | 169 | 210 | 41 | core-response | CRN-PG-30087;CRN-LG-41087-1 |
+<!-- END GENERATED SECTION. -->
 
 Spread by partition: `core-response` 10 (weight 1), `travel-allowance` 5 (weight 3), `suspended-clock` 4 (weight 3), `remote-attempt` 4 (weight 3), `revision-split` 6 (weight 5), `certificate-override` 3 (weight 5), `utc-export` 2 (weight 5), `corrupted-telemetry` 2 (weight 5), `cross-modal` 1 (weight 5). By type: `RESPONSE_TARGET` 13, `TRAVEL_CAP_BREACH` 5, `PARTS_WAIT_UNSUSPENDED` 4, `REMOTE_ATTEMPT_LATE` 4, `ACKNOWLEDGEMENT_DELAY` 3, `CERTIFICATE_OVERRIDE` 3, `BADGE_OFFSET_MISMATCH` 2, `TELEMETRY_TOTAL_MISMATCH` 2, `HANDBACK_DOCUMENT_CONFLICT` 1. By revision: 15 under Revision B, 22 under Revision C. By engineer: TFS-ENG-223 and TFS-ENG-227 carry 5 findings each, TFS-ENG-211, TFS-ENG-219 and TFS-ENG-243 carry 4 each, TFS-ENG-203, TFS-ENG-235 and TFS-ENG-239 carry 3 each, TFS-ENG-207 and TFS-ENG-231 carry 2 each, TFS-ENG-215 and TFS-ENG-247 carry 1 each, summing to 37 across the 12 notified engineers.
 

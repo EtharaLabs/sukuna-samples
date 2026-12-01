@@ -12,6 +12,11 @@ record field.
 
     PYTHONDONTWRITEBYTECODE=1 python3 solution/recompute.py \\
         --world-data environment/light-servers/world_data --summary
+
+Run with no arguments, as the seal's truth regeneration check runs it, the module reads this
+bundle's own environment/light-servers/world_data and rewrites the generated findings table in
+solution/TRUTH.md, the lines between its GENERATED SECTION banner and end marker. The prose
+around that table stays authored.
 """
 from __future__ import annotations
 
@@ -745,12 +750,49 @@ def recompute(world_dir):
     }
 
 
+TRUTH_NAME = "TRUTH.md"
+GENERATED_OPEN = "<!-- GENERATED SECTION. DO NOT HAND-EDIT."
+GENERATED_CLOSE = "<!-- END GENERATED SECTION. -->"
+
+
+def findings_table(truth):
+    """The TRUTH.md section 3 table: one row per reference finding, in emitted order."""
+    rows = ["| Engineer | IncidentRef | FindingType | Revision | Allowance | Actual | Excess "
+            "| Partition | EvidenceRefs |",
+            "|---|---|---|---|---|---|---|---|---|"]
+    for f in truth["findings"]:
+        rows.append("| %s | %s | %s | %s | %d | %d | %d | %s | %s |" % (
+            f["engineer_id"], f["incident_ref"], f["finding_type"], f["revision"],
+            f["allowance_minutes"], f["actual_minutes"], f["excess_minutes"],
+            f["partition"], f["evidence_refs"]))
+    return rows
+
+
+def write_truth(truth, path):
+    """Rewrite the one generated section of TRUTH.md in place; a missing marker fails closed."""
+    with open(path, encoding="utf-8") as fh:
+        lines = fh.read().split("\n")
+    opens = [i for i, line in enumerate(lines) if line.startswith(GENERATED_OPEN)]
+    if len(opens) != 1 or GENERATED_CLOSE not in lines[opens[0]:]:
+        raise RuntimeError("%s holds no single generated section to rewrite" % path)
+    close = lines.index(GENERATED_CLOSE, opens[0])
+    lines[opens[0] + 1:close] = findings_table(truth)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("\n".join(lines))
+
+
 def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    if not argv:
+        here = os.path.dirname(os.path.abspath(__file__))
+        world = os.path.join(here, os.pardir, "environment", "light-servers", "world_data")
+        write_truth(recompute(world), os.path.join(here, TRUTH_NAME))
+        return 0
     ap = argparse.ArgumentParser(prog="recompute")
     ap.add_argument("--world-data",
                     default=os.environ.get("COMPLEXMCP_WORLD_DATA", "/world_data"))
     ap.add_argument("--summary", action="store_true")
-    args = ap.parse_args(sys.argv[1:] if argv is None else argv)
+    args = ap.parse_args(argv)
     truth = recompute(args.world_data)
     if args.summary:
         print("findings            %d" % truth["totals"]["FindingCount"])

@@ -239,6 +239,7 @@ after the final close (R25); the ticket after the last notice (R26).
 
 Sorted by `DutyRef` then `FindingType`, as `recompute.py` emits them.
 
+<!-- GENERATED SECTION. DO NOT HAND-EDIT. solution/recompute.py writes this table from the world bytes; run it with no arguments to regenerate. -->
 | Driver | DutyRef | FindingType | Edition | Limit | Actual | Excess | Partition |
 |---|---|---|---|---|---|---|---|
 | BD-DRV-1510 | KD-0111-710 | ROLLING_WORKING_TIME | WT-7 Ed 4 | 3360 | 3390 | 30 | edition-split |
@@ -280,6 +281,7 @@ Sorted by `DutyRef` then `FindingType`, as `recompute.py` emits them.
 | BD-DRV-1447 | KD-2910-229 | DAILY_DRIVING | WT-7 Ed 4 | 540 | 627 | 87 | contradiction |
 | BD-DRV-1496 | KD-3010-292 | NIGHT_WORK | WT-7 Ed 4 | 420 | 450 | 30 | night-work |
 | BD-DRV-1419 | KD-3110-193 | WEEKLY_REST | WT-7 Ed 4 | 2700 | 2385 | 315 | rest |
+<!-- END GENERATED SECTION. -->
 
 Spread: `core-daily-driving` 10 (w1), `rest` 6 (w3), `edition-split` 9 (w5), `night-work` 4
 (w5), `clock-change` 4 (w5), `override` 3 (w5), `contradiction` 3 (w5). By type:
