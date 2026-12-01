@@ -2,9 +2,9 @@
 
 # sukuna: samples
 
-<p align="center"><b>The sukuna samples lane: 3 of 30 Harbor task bundles.</b></p>
+<p align="center"><b>The sukuna samples lane: 5 of 30 Harbor task bundles.</b></p>
 
-<p align="center"><a href="#task-overview"><img src="https://img.shields.io/badge/bundles-3_of_30-845EF7" alt="bundles: 3 of 30"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/sealed-0-845EF7" alt="sealed: 0"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/measured-3_of_3-845EF7" alt="measured: 3 of 3"></a></p>
+<p align="center"><a href="#task-overview"><img src="https://img.shields.io/badge/bundles-5_of_30-845EF7" alt="bundles: 5 of 30"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/sealed-5-845EF7" alt="sealed: 5"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/measured-5_of_5%2C_5_unattested-845EF7" alt="measured: 5 of 5, 5 unattested"></a></p>
 
 <p align="center"><sub><a href="#research-paper">Research paper</a> | <a href="#research-problem-statement">Research problem statement</a> | <a href="#research-experimentation-design">Research experimentation design</a> | <a href="#task-overview">Task overview</a> | <a href="#harbor-format-walkthrough">Harbor format walkthrough</a> | <a href="#contact">Contact</a></sub></p>
 
@@ -28,24 +28,28 @@ Each bundle is one Harbor task in a directory named by its content-derived uuid5
 
 | Property | Value |
 | --- | --- |
-| Bundles | 3 of 30 |
-| Sealed | 0 of 3 |
-| Registrations | unregistered (3) |
-| Audit verdicts | none (3) |
-| Harbor schema | 1.4 (3) |
+| Bundles | 5 of 30 |
+| Sealed | 5 of 5 |
+| Registrations | sample (5) |
+| Audit verdicts | none (5) |
+| Harbor schema | 1.4 (5) |
 
 Pass rates are measured by the trials recorded in each bundle, not by a signed pilot, and no tier is claimed.
 
+A model marked unattested counts trials the bundle held when it was sealed, and no execution attestation binds them.
+
 | Bundle | Model | Trials | Successes | pass@1 | pass@5 |
 | --- | --- | --- | --- | --- | --- |
-| 3ee3e470-69b8-5419-a2de-933fb9cbe7fc | claude-opus-5-5 | 1 | 0 | 0.00 | - |
-| 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | claude-opus-5-5 | 1 | 0 | 0.00 | - |
-| ee57f383-280f-5390-9e39-8d7878107a40 | claude-opus-5-5 | 1 | 0 | 0.00 | - |
+| 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
+| 3ee3e470-69b8-5419-a2de-933fb9cbe7fc | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
+| ee57f383-280f-5390-9e39-8d7878107a40 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
+| 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
+| da772d11-fdca-50e0-aeac-cef2663b624b | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#131a33","primaryTextColor":"#e8ecff","primaryBorderColor":"#845EF7","lineColor":"#22d3ee","fontFamily":"monospace"}}}%%
 xychart-beta
-    x-axis ["claude-opus-5-5"]
+    x-axis ["claude-opus-5-5 (unattested)"]
     y-axis "pass@1" 0 --> 1
     bar [0.00]
 ```
@@ -53,48 +57,61 @@ xychart-beta
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#131a33","primaryTextColor":"#e8ecff","primaryBorderColor":"#845EF7","lineColor":"#22d3ee","fontFamily":"monospace"}}}%%
 xychart-beta
-    x-axis ["mcp", "cross-server", "post-close-correction", "red-line", "rolling-window", "stateful", "tool-calling", "audit", "cross-modal-evidence", "dated-edition"]
-    y-axis 0 --> 3
-    bar [3, 2, 2, 2, 2, 2, 2, 1, 1, 1]
+    x-axis ["mcp", "stateful", "tool-calling", "cross-server", "post-close-correction", "red-line", "rolling-window", "dated-revision", "allergen", "audit"]
+    y-axis 0 --> 5
+    bar [5, 4, 4, 3, 3, 3, 3, 2, 1, 1]
 ```
 
 The verdict is the audit outcome recorded at the sealed digest, and `none` means no verdict has landed for that digest yet. Only an authoring run removes a bundle from this lane, so removal waits for the next one.
 
 | uuid | Verdict | Sealed digest | Stream |
 | --- | --- | --- | --- |
-| 3ee3e470-69b8-5419-a2de-933fb9cbe7fc | none | absent | none |
-| 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | none | absent | none |
-| ee57f383-280f-5390-9e39-8d7878107a40 | none | absent | none |
+| 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | none | `cd56c4cc40cfebbb9af7a5865a72ee80d1075874875ceb066dc18e364d73c50c` | forge-krishna-bairagi-20261130t162952z-406f0c |
+| 3ee3e470-69b8-5419-a2de-933fb9cbe7fc | none | `b1b1b87ffd36ce0364c61ec85f1ebe53a25e4f57cdace90f060da8879beaa2c7` | forge-krishna-bairagi-20261130t162952z-406f0c |
+| ee57f383-280f-5390-9e39-8d7878107a40 | none | `f1a7feae10fb5ee8de4a2083b28c7784b16e40b3450b4131478b63549d718ae6` | forge-krishna-bairagi-20261130t162952z-406f0c |
+| 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | none | `e4d24e0266074e475abb370c443d0ac550a162077c9e303ab8ee21c48a210cae` | forge-krishna-bairagi-20261130t162952z-406f0c |
+| da772d11-fdca-50e0-aeac-cef2663b624b | none | `143e0ca5318a2f2f2b0b7d736993795a331f6fe44e3ec8fe6bfc15dcc40c89ce` | forge-krishna-bairagi-20261130t162952z-406f0c |
 
 | Keyword | Bundles |
 | --- | --- |
-| mcp | 3 |
-| cross-server | 2 |
-| post-close-correction | 2 |
-| red-line | 2 |
-| rolling-window | 2 |
-| stateful | 2 |
-| tool-calling | 2 |
+| mcp | 5 |
+| stateful | 4 |
+| tool-calling | 4 |
+| cross-server | 3 |
+| post-close-correction | 3 |
+| red-line | 3 |
+| rolling-window | 3 |
+| dated-revision | 2 |
+| allergen | 1 |
 | audit | 1 |
 | cross-modal-evidence | 1 |
 | dated-edition | 1 |
-| dated-revision | 1 |
 | drivers-hours | 1 |
 | fault-tolerance | 1 |
+| fixpoint | 1 |
 | flight-time-limitations | 1 |
+| food-safety | 1 |
+| graph-closure | 1 |
 | image-and-audio-evidence | 1 |
 | long-horizon | 1 |
+| mass-balance | 1 |
+| mid-run-world-change | 1 |
 | multi-server | 1 |
+| multimodal | 1 |
 | prompt-injection-resistance | 1 |
+| recall | 1 |
 | record-writeback | 1 |
+| safe-staffing | 1 |
 | temporal-rules | 1 |
 | text-only | 1 |
 
 | Bundle | Task | Keywords | Registration | Sealed at |
 | --- | --- | --- | --- | --- |
-| [`3ee3e470-69b8-5419-a2de-933fb9cbe7fc`](3ee3e470-69b8-5419-a2de-933fb9cbe7fc/) | `ethara/3ee3e470-69b8-5419-a2de-933fb9cbe7fc` | audit, cross-modal-evidence, fault-tolerance, image-and-audio-evidence, long-horizon, mcp, multi-server, prompt-injection-resistance, record-writeback, temporal-rules | unregistered | unsealed |
-| [`9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41`](9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41/) | `ethara/9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41` | cross-server, dated-revision, flight-time-limitations, mcp, post-close-correction, red-line, rolling-window, stateful, tool-calling | unregistered | unsealed |
-| [`ee57f383-280f-5390-9e39-8d7878107a40`](ee57f383-280f-5390-9e39-8d7878107a40/) | `ethara/ee57f383-280f-5390-9e39-8d7878107a40` | cross-server, dated-edition, drivers-hours, mcp, post-close-correction, red-line, rolling-window, stateful, text-only, tool-calling | unregistered | unsealed |
+| [`9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41`](9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41/) | `ethara/9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41` | cross-server, dated-revision, flight-time-limitations, mcp, post-close-correction, red-line, rolling-window, stateful, tool-calling | sample | 2026-12-01T20:36:46Z |
+| [`3ee3e470-69b8-5419-a2de-933fb9cbe7fc`](3ee3e470-69b8-5419-a2de-933fb9cbe7fc/) | `ethara/3ee3e470-69b8-5419-a2de-933fb9cbe7fc` | audit, cross-modal-evidence, fault-tolerance, image-and-audio-evidence, long-horizon, mcp, multi-server, prompt-injection-resistance, record-writeback, temporal-rules | sample | 2026-12-01T20:38:33Z |
+| [`ee57f383-280f-5390-9e39-8d7878107a40`](ee57f383-280f-5390-9e39-8d7878107a40/) | `ethara/ee57f383-280f-5390-9e39-8d7878107a40` | cross-server, dated-edition, drivers-hours, mcp, post-close-correction, red-line, rolling-window, stateful, text-only, tool-calling | sample | 2026-12-01T20:39:06Z |
+| [`0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6`](0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6/) | `ethara/901008e0-7e98-4eb5-93f5-0f656ef4808b` | allergen, fixpoint, food-safety, graph-closure, mass-balance, mcp, mid-run-world-change, recall, stateful, tool-calling | sample | 2026-12-01T20:40:01Z |
+| [`da772d11-fdca-50e0-aeac-cef2663b624b`](da772d11-fdca-50e0-aeac-cef2663b624b/) | `ethara/eb72fb4a-817e-4da7-9ce7-f327be985473` | cross-server, dated-revision, mcp, multimodal, post-close-correction, red-line, rolling-window, safe-staffing, stateful, tool-calling | sample | 2026-12-01T20:40:27Z |
 
 ## Harbor format walkthrough
 
