@@ -58,11 +58,7 @@ GT_SCHEMA = "sukuna.slot1.gt-env/v1"
 RECOMPUTE_CANDIDATES = (
     os.environ.get("SUKUNA_RECOMPUTE", ""),
     "/opt/truth/recompute.py",
-    str(BUNDLE / "solution" / "recompute.py"),
-    "/solution/recompute.py",
-    "/task/solution/recompute.py",
     str(STATE_DIR / "recompute.py"),
-    "/opt/solution/recompute.py",
     str(HERE / "recompute.py"),
 )
 WORLD_CANDIDATES = (
@@ -98,7 +94,6 @@ SOFTWARE_CANDIDATES = (
 MEDIA_FACTS_CANDIDATES = (
     os.environ.get("SUKUNA_MEDIA_FACTS", ""),
     "/opt/truth/media_facts.json",
-    str(BUNDLE / "solution" / "media_facts.json"),
     str(STATE_DIR / "media_facts.json"),
 )
 

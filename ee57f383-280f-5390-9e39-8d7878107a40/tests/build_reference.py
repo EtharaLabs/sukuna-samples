@@ -3,7 +3,8 @@ with the rule and table line that set each reference finding's limit."""
 import json
 from pathlib import Path
 
-oracle = json.loads(Path("/tests/oracle.json").read_text())
+# oracle.json ships beside this script in tests/, which the verifier image copies to /tests.
+oracle = json.loads((Path(__file__).parent / "oracle.json").read_text())
 
 
 def rows(key):

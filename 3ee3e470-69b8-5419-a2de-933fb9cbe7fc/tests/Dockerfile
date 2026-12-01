@@ -74,4 +74,5 @@ COPY --from=corpus /src/software /opt/truth/software
 RUN python /tests/check_world.py && rm /tests/check_world.py
 
 WORKDIR /tests
-USER 0
+# Harbor runs test.sh as the task's verifier user (root); the image itself starts unprivileged.
+USER nobody

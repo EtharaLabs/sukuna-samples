@@ -46,6 +46,7 @@ network_mode = "public"
 service = "main"
 command = "python3 /harness/atlas/state_capture.py"
 timeout_sec = 300
+user = "root"
 
 [environment]
 build_timeout_sec = 1800

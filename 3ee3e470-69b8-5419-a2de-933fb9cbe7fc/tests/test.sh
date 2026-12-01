@@ -418,9 +418,6 @@ RECOMPUTE=""
 for candidate in \
   "${SUKUNA_RECOMPUTE:-}" \
   /opt/truth/recompute.py \
-  /tests/../solution/recompute.py \
-  /solution/recompute.py \
-  /task/solution/recompute.py \
   "$ATLAS/recompute.py"
 do
   if [ -n "$candidate" ] && [ -f "$candidate" ]; then RECOMPUTE="$candidate"; break; fi

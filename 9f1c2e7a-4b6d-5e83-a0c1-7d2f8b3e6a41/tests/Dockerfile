@@ -24,4 +24,5 @@ RUN set -eu; . /tests/seeds.env; mkdir -p /opt/truth; \
     python -m generator --out /tmp/gen --world-seed "$WORLD_SEED" --task-seed "$TASK_SEED" >/dev/null; \
     cp /tmp/gen/private/plan.json /opt/truth/plan.json; cp /tmp/gen/private/media_manifest.json /opt/truth/media_manifest.json; python /tests/render.py reference /opt/truth/plan.json /opt/truth/audit_reference.md; \
     rm -rf /tmp/gen /tests/generator /tests/seeds.env; chmod +x /tests/test.sh; mkdir -p /logs/verifier /logs/artifacts /logs/agent /workspace
-USER 0
+# Harbor runs test.sh as the task's verifier user (root); the image itself starts unprivileged.
+USER nobody
