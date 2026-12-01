@@ -11,7 +11,7 @@ PIDS=()
 
 cleanup() {
     for PID in "${PIDS[@]}"; do
-        kill "$PID" 2>/dev/null || true
+        kill "$PID" 2>/dev/null || echo "[entrypoint] server $PID had already exited" >&2
     done
     wait
     exit 0
@@ -223,13 +223,13 @@ fi
 # tool call fails mid-trajectory. health_check.py polls every port it just
 # started and prints one line per server.
 #
-# `|| true` on purpose: a DOWN server must not stop the container. The servers
+# A DOWN server is reported, not fatal: it must not stop the container. The servers
 # that DID come up are still usable, and the health lines are the evidence of
 # which is which. Exiting here would replace a partial fleet with no fleet.
 echo "Servers started. Probing readiness..."
 if [ -n "${OUTPUT_DIR:-}" ]; then
     export HEALTH_LOG="${OUTPUT_DIR}/light_servers_health_probe.log"
 fi
-python3 /app/health_check.py || true
+python3 /app/health_check.py || echo "[entrypoint] health check found a DOWN server; keeping the servers that came up" >&2
 
-wait || true
+wait || echo "[entrypoint] a light server exited with status $?" >&2

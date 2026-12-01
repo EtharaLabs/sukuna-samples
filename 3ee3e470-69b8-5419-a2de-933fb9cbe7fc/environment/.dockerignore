@@ -1,0 +1,10 @@
+# The build context is an allowlist: only what Dockerfile and light-servers/Dockerfile copy.
+*
+!state_capture.py
+!transcribe
+!media/
+!generator/
+!light-servers/
+**/__pycache__
+**/*.pyc
+**/.DS_Store

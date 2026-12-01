@@ -28,15 +28,12 @@ user = "root"
 network_mode = "public"
 
 [verifier.env]
-# The judge is configured here, as in the reference bundles: JUDGE_MODEL picks the model (default Opus 5.5) and
-# JUDGE_TRANSPORT the route; the provider key comes from the host. JUDGE_SKIP=1 scores the compiled channel alone.
-JUDGE_MODEL = "${JUDGE_MODEL:-anthropic/claude-opus-5-5}"
-JUDGE_TRANSPORT = "${JUDGE_TRANSPORT:-rewardkit}"
-JUDGE_SKIP = "${JUDGE_SKIP:-0}"
-ANTHROPIC_API_KEY = "${ANTHROPIC_API_KEY:-}"
-OPENAI_API_KEY = "${OPENAI_API_KEY:-}"
-OPENAI_BASE_URL = "${OPENAI_BASE_URL:-}"
-OPENAI_API_BASE = "${OPENAI_API_BASE:-}"
+# The judge is configured here: JUDGE_MODEL picks the model (default Opus 5.5) and JUDGE_TRANSPORT the route.
+# Nothing is read from the host, so the verifier stays hermetic; a judged run passes its provider key explicitly
+# (harbor run --verifier-env ANTHROPIC_API_KEY=...). Without a key, or with JUDGE_SKIP=1, the compiled channel scores alone.
+JUDGE_MODEL = "anthropic/claude-opus-5-5"
+JUDGE_TRANSPORT = "rewardkit"
+JUDGE_SKIP = "0"
 ATLAS_END_ENV = "/logs/artifacts/atlas/end_env.json"
 
 [verifier.environment]

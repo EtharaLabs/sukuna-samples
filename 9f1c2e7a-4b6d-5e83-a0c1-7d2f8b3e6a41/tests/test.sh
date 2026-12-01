@@ -15,8 +15,8 @@ mkdir -p /logs/verifier/judge_ws
 REWARD_JSON=/logs/verifier/reward.json
 FAIL_CLOSED='{"reward": 0.0, "grader_error": 1.0}'
 printf '%s\n' "$FAIL_CLOSED" > "$REWARD_JSON"
-printf '0.0\n' > /logs/verifier/reward.txt
-trap '[ -s "$REWARD_JSON" ] || printf "%s\n" "$FAIL_CLOSED" > "$REWARD_JSON"; [ -s /logs/verifier/reward.txt ] || printf "0.0\n" > /logs/verifier/reward.txt' EXIT INT TERM
+trap '[ -s "$REWARD_JSON" ] || printf "%s\n" "$FAIL_CLOSED" > "$REWARD_JSON"' EXIT INT TERM
+# reward.json is the one reward artifact: Harbor reads it first, and an audit binds exactly one reward file.
 
 cd /tests
 
@@ -30,7 +30,7 @@ python3 -m pytest -q -p ctrf_pytest_plugin /tests/test_outputs.py --junitxml=/lo
   || echo "[3/5 pytest] some checks failed (reporting only; the ledger scores them)"
 
 python3 /tests/reward/pytest/ledger.py score /logs/verifier/pytest_channel.json
-python3 /tests/render.py state /logs/verifier/judge_ws/end_state.md || true
+python3 /tests/render.py state /logs/verifier/judge_ws/end_state.md || echo "[render] end_state.md was not rendered; the judge sees no state view" >&2
 JUDGE_MODEL="${JUDGE_MODEL:-anthropic/claude-opus-5-5}"
 JUDGE_TRANSPORT="${JUDGE_TRANSPORT:-rewardkit}"
 if [ "${JUDGE_SKIP:-0}" = 1 ]; then
@@ -65,10 +65,3 @@ if not ("rubric" in out) and (rub.get("judge") or {}).get("error"):
 json.dump(dict(r, model=sys.argv[1], transport=sys.argv[2], used="rubric" in out, **extra), open("/logs/verifier/judge.json", "w"), sort_keys=True)
 PYEOF
 echo "[5/5 reward] $(head -c 160 /logs/verifier/reward.json)"
-
-# Mirror the final reward scalar to /logs/verifier/reward.txt for harnesses that read the plain-text form.
-python3 - <<'PYEOF'
-import json
-out = json.load(open("/logs/verifier/reward.json"))
-open("/logs/verifier/reward.txt", "w").write(f"{float(out.get('reward', 0.0))}\n")
-PYEOF

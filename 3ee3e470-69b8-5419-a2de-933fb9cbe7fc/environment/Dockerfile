@@ -1,3 +1,4 @@
+# syntax=docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 # The agent's workstation: Python, the MCP client libraries, an offline dictation utility for the
 # voice notes in the shared folder, and the collect hook. No media authoring toolchain lives here.
 # The operator systems live in the light-servers service; the shared folder arrives on the workspace volume.

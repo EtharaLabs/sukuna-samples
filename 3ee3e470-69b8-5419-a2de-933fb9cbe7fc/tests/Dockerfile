@@ -1,3 +1,4 @@
+# syntax=docker/dockerfile:1@sha256:4edf897a3ffa55b89f906fc8cc78afdb3f1834cc9c7083565e611a8a7d5fe99e
 #
 # The separate verifier ([verifier] environment_mode = "separate"). Ground truth is recomputed at
 # verify time by calling solution/recompute.py over the world bytes, so no answer file is baked

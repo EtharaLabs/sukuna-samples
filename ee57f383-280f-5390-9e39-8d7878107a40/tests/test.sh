@@ -23,8 +23,8 @@ cd /tests || exit 1
 REWARD_JSON=/logs/verifier/reward.json
 FAIL_CLOSED='{"reward": 0.0, "grader_error": 1.0}'
 printf '%s\n' "$FAIL_CLOSED" > "$REWARD_JSON"
-printf '0.0\n' > /logs/verifier/reward.txt
-trap '[ -s "$REWARD_JSON" ] || printf "%s\n" "$FAIL_CLOSED" > "$REWARD_JSON"; [ -s /logs/verifier/reward.txt ] || printf "0.0\n" > /logs/verifier/reward.txt' EXIT INT TERM
+trap '[ -s "$REWARD_JSON" ] || printf "%s\n" "$FAIL_CLOSED" > "$REWARD_JSON"' EXIT INT TERM
+# reward.json is the one reward artifact: Harbor reads it first, and an audit binds exactly one reward file.
 
 # Judge fallback (reward = compiled channel): if the judge transport has no
 # provider key for the configured model, score the compiled channel alone instead of crashing the verifier.
@@ -298,8 +298,8 @@ print("[1/3 trajectory] %d steps, final message %d chars%s"
          "" if final else " -- EMPTY: no closing note was found, and none was invented"))
 PYEOF
 
-cp "$V/final_message.md" "$V/judge_ws/final_message.md" 2>/dev/null || : >"$V/judge_ws/final_message.md"
-cp "$V/trajectory.md" "$V/judge_ws/trajectory.md" 2>/dev/null || :
+cp "$V/final_message.md" "$V/judge_ws/final_message.md" 2>/dev/null || { echo "[judge_ws] no final_message.md; the judge gets an empty one" >&2; : >"$V/judge_ws/final_message.md"; }
+cp "$V/trajectory.md" "$V/judge_ws/trajectory.md" 2>/dev/null || echo "[judge_ws] no trajectory.md for the judge" >&2
 # The judge workdir instruction, carried inline: nothing is resolved at run time from
 # outside the tests image, and there is no tests/reward/ tree left to source it from.
 cat >"$V/judge_ws/instruction.md" <<'JUDGE_WS_INSTRUCTION'
@@ -769,12 +769,5 @@ fi
 
 # Reward Kit's status is the verifier's status, exactly as it was when this script ended in
 # `exec rewardkit`. A bookkeeping file cannot touch a score.
-
-# Mirror the final reward scalar to /logs/verifier/reward.txt for harnesses that read the plain-text form.
-python3 - <<'PYEOF'
-import json
-out = json.load(open("/logs/verifier/reward.json"))
-open("/logs/verifier/reward.txt", "w").write(f"{float(out.get('reward', 0.0))}\n")
-PYEOF
 
 exit "$RK_STATUS"

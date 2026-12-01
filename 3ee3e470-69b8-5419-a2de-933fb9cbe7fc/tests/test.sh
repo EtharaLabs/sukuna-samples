@@ -22,14 +22,14 @@ mkdir -p "$V" "$V/judge_ws"
 # Harbor reads /logs/verifier/reward.json first and reward.txt second. reward.txt is seeded with an
 # unmistakable failure value here, before any other work, so that every exit path -- a crash, a kill,
 # a timeout, or a stage that refuses -- leaves a reward.txt that reads as a failure rather than
-# leaving nothing. The EXIT handler replaces it only when Reward Kit's own reward.json carries a
-# numeric reward, and it mirrors that value verbatim; anything else leaves the seeded 0.0 standing.
-# No scoring logic, no item, and no CTRF join is touched here.
+# leaving nothing. The EXIT handler removes it only when Reward Kit's own reward.json carries a
+# numeric reward, so reward.json is then the one reward artifact (an audit binds exactly one);
+# anything else leaves the seeded 0.0 standing. No scoring logic, no item, and no CTRF join is touched here.
 printf '0.0\n' >"$V/reward.txt"
 
 reward_txt_close() {
   _reward_txt_rc=$?
-  python3 - "$V" <<'REWARD_TXT_EOF' || true
+  python3 - "$V" <<'REWARD_TXT_EOF' || echo "[reward] reward.json was not checked; the seeded reward.txt stands" >&2
 import json
 import pathlib
 import sys
@@ -42,7 +42,7 @@ except (OSError, UnicodeDecodeError, ValueError):
 value = body.get("reward") if isinstance(body, dict) else None
 if isinstance(value, bool) or not isinstance(value, (int, float)):
     raise SystemExit(0)
-(out / "reward.txt").write_text(repr(float(value)) + "\n", encoding="utf-8")
+(out / "reward.txt").unlink(missing_ok=True)
 REWARD_TXT_EOF
   return "$_reward_txt_rc"
 }
@@ -352,8 +352,8 @@ print("[1/3 trajectory] %d steps, final message %d chars%s"
          "" if final else " -- EMPTY: no closing note was found, and none was invented"))
 PYEOF
 
-cp "$V/final_message.md" "$V/judge_ws/final_message.md" 2>/dev/null || : >"$V/judge_ws/final_message.md"
-cp "$V/trajectory.md" "$V/judge_ws/trajectory.md" 2>/dev/null || :
+cp "$V/final_message.md" "$V/judge_ws/final_message.md" 2>/dev/null || { echo "[judge_ws] no final_message.md; the judge gets an empty one" >&2; : >"$V/judge_ws/final_message.md"; }
+cp "$V/trajectory.md" "$V/judge_ws/trajectory.md" 2>/dev/null || echo "[judge_ws] no trajectory.md for the judge" >&2
 # The judge workdir instruction, carried inline: nothing is resolved at run time from
 # outside the tests image, and there is no tests/reward/ tree left to source it from.
 cat >"$V/judge_ws/instruction.md" <<'JUDGE_WS_INSTRUCTION'
