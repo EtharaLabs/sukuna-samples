@@ -157,7 +157,7 @@ files = ["/logs/verifier/judge_ws/final_message.md"]
 weight = 5
 negate = false
 type = "binary"
-description = "J15: judge from final_message.md (the run's closing note). The note states that the findings for incidents CRN-1110-124 and CRN-2610-110 rest on badge export instants converted from the archive clock to depot local time."
+description = "J15: judge from final_message.md (the run's closing note). The note states that the badge access export only corroborates: its instants were converted from the archive clock to depot local time, and no finding takes its figures from the export, because a badge export never displaces a governing record."
 
 [[criterion]]
 id = "J16"

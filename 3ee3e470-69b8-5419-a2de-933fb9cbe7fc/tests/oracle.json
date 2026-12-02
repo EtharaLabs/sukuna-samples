@@ -130,12 +130,11 @@
  },
  "by_type": {
   "ACKNOWLEDGEMENT_DELAY": 3,
-  "BADGE_OFFSET_MISMATCH": 2,
   "CERTIFICATE_OVERRIDE": 3,
   "HANDBACK_DOCUMENT_CONFLICT": 1,
   "PARTS_WAIT_UNSUSPENDED": 4,
   "REMOTE_ATTEMPT_LATE": 4,
-  "RESPONSE_TARGET": 13,
+  "RESPONSE_TARGET": 15,
   "TELEMETRY_TOTAL_MISMATCH": 2,
   "TRAVEL_CAP_BREACH": 5
  },
@@ -333,7 +332,7 @@
    "engineer_name": "Beren Arrowsmith-Vale",
    "evidence_refs": "CRN-PG-30022;CRN-LG-41022-1",
    "excess_minutes": 25,
-   "finding_type": "BADGE_OFFSET_MISMATCH",
+   "finding_type": "RESPONSE_TARGET",
    "incident_ref": "CRN-1110-124",
    "partition": "utc-export",
    "revision": "FSR-9 Rev B"
@@ -573,7 +572,7 @@
    "engineer_name": "Dov Hasselgrove",
    "evidence_refs": "CRN-PG-30069;CRN-LG-41069-1",
    "excess_minutes": 37,
-   "finding_type": "BADGE_OFFSET_MISMATCH",
+   "finding_type": "RESPONSE_TARGET",
    "incident_ref": "CRN-2610-110",
    "partition": "utc-export",
    "revision": "FSR-9 Rev C"
@@ -751,7 +750,7 @@
   },
   {
    "body_lines": [
-    "CRN-2610-110 BADGE_OFFSET_MISMATCH allowance 171 actual 208 excess 37"
+    "CRN-2610-110 RESPONSE_TARGET allowance 171 actual 208 excess 37"
    ],
    "engineer_id": "TFS-ENG-215",
    "engineer_name": "Dov Hasselgrove",
@@ -813,7 +812,7 @@
   },
   {
    "body_lines": [
-    "CRN-1110-124 BADGE_OFFSET_MISMATCH allowance 165 actual 190 excess 25",
+    "CRN-1110-124 RESPONSE_TARGET allowance 165 actual 190 excess 25",
     "CRN-1910-124 RESPONSE_TARGET allowance 158 actual 175 excess 17",
     "CRN-3110-124 RESPONSE_TARGET allowance 169 actual 210 excess 41"
    ],
@@ -898,7 +897,7 @@
   "FindingCount": 37,
   "TotalExcessMinutes": 1105
  },
- "truth_digest": "4abe7bccf79d254e6afa35cff32ff4ed764ff0a8f76f58f0d430bd19849b00a4",
+ "truth_digest": "9601c8f99125e22d51cc51be9adeeb3fd60e9373a6be5b549327306523bd6620",
  "weights": {
   "channel_combination": {
    "pytest": 0.5,

@@ -80,9 +80,10 @@ ANNOTATION_LINE = ("FSR-9 AUDIT 2026-11-03: response findings recorded; "
 
 # The badge access export is published outside the world overlay directory (it ships as a
 # task_data / drive_blobs document rendered in archive clock terms with no offset named),
-# so no world record field marks which dispatches the audit sourced from it. The two
-# references the export is decisive for are re-declared here, mirroring the design's own
-# badge-sourced row set; every minute figure for them is still derived from world records.
+# so no world record field marks which dispatches the audit sourced from it. Revision text
+# 7.3 says a badge export never displaces a governing record, so these two calls take the
+# category the published precedence gives them; they keep their own weight partition, and
+# every minute figure for them is derived from world records.
 BADGE_EXPORT_INCIDENTS = ("CRN-1110-124", "CRN-2610-110")
 
 # A secondary log restamped with either of these provenance phrases moved after the audit
@@ -480,17 +481,14 @@ def exceedances(row, relied):
 
 
 def classify(row, conflicts, parts, remote, revision, corrupt, off_rota):
-    """Finding type and partition, in the precedence the field guide publishes: the
-    cross-modal hand-back conflict first, then a corrupted rollup, then an export the
-    audit had to convert, then a certificate that displaced the auto log, then the
-    revision-specific allowance rules."""
+    """Finding type and partition, in the precedence the instruction publishes: the
+    hand-back conflict first, then a corrupted rollup, then a certificate on file, then
+    the revision-specific allowance rules."""
     rev = REVISIONS[revision]
     if conflicts:
         return "HANDBACK_DOCUMENT_CONFLICT", "cross-modal"
     if corrupt:
         return "TELEMETRY_TOTAL_MISMATCH", "corrupted-telemetry"
-    if row["incident_ref"] in BADGE_EXPORT_INCIDENTS:
-        return "BADGE_OFFSET_MISMATCH", "utc-export"
     if row["certificate"] is not None:
         return "CERTIFICATE_OVERRIDE", "certificate-override"
     if rev["travel_basis"] == "telemetry-recorded-capped" \
@@ -500,6 +498,8 @@ def classify(row, conflicts, parts, remote, revision, corrupt, off_rota):
         return "PARTS_WAIT_UNSUSPENDED", "suspended-clock"
     if remote is not None and remote > REMOTE_WINDOW_C:
         return "REMOTE_ATTEMPT_LATE", "remote-attempt"
+    if row["incident_ref"] in BADGE_EXPORT_INCIDENTS:
+        return "RESPONSE_TARGET", "utc-export"
     if off_rota:
         return "RESPONSE_TARGET", "revision-split"
     return "RESPONSE_TARGET", "core-response"

@@ -496,8 +496,6 @@ def cause_of(inc: dict, revision: str) -> str:
         return "HANDBACK_DOCUMENT_CONFLICT"
     if inc.get("telemetry_corrupt"):
         return "TELEMETRY_TOTAL_MISMATCH"
-    if inc.get("badge_export_sourced"):
-        return "BADGE_OFFSET_MISMATCH"
     if inc.get("certificate_governed"):
         return "CERTIFICATE_OVERRIDE"
     if rev["travel_basis"] == "telemetry-recorded-capped" \
