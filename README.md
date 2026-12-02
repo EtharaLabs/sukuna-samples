@@ -31,7 +31,7 @@ Each bundle is one Harbor task in a directory named by its content-derived uuid5
 | Bundles | 5 of 30 |
 | Sealed | 5 of 5 |
 | Registrations | sample (5) |
-| Audit verdicts | clean (1), none (4) |
+| Audit verdicts | clean (2), none (3) |
 | Harbor schema | 1.4 (5) |
 
 Pass rates are measured by the trials recorded in each bundle, not by a signed pilot, and no tier is claimed.
@@ -70,7 +70,7 @@ The verdict is the audit outcome recorded at the sealed digest, and `none` means
 | ee57f383-280f-5390-9e39-8d7878107a40 | none | `63bbb66f72ebafb48f419511d39a1ce2d7cd908fc9700b4497c4b306ae26f597` | forge-krishna-bairagi-20261130t162952z-406f0c |
 | 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | clean | `386c63f4cb249630b0361637864a1399949873c802afc4508ef7f2d4d260ed26` | forge-krishna-bairagi-20261130t162952z-406f0c |
 | da772d11-fdca-50e0-aeac-cef2663b624b | none | `52164ddf5243c0626dad1d368cbf558b257950a652f917e0fa26b73ca9df85c6` | forge-krishna-bairagi-20261130t162952z-406f0c |
-| 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | none | `558cee60ba03c843139972fc395b276901a7ed06f3ca07b19a12b774651c6f78` | forge-krishna-bairagi-20261130t162952z-406f0c |
+| 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | clean | `558cee60ba03c843139972fc395b276901a7ed06f3ca07b19a12b774651c6f78` | forge-krishna-bairagi-20261130t162952z-406f0c |
 
 | Keyword | Bundles |
 | --- | --- |
