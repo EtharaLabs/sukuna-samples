@@ -1,0 +1,1258 @@
+{
+ "timesheet_pages": [
+  {
+   "page": "TS-28498",
+   "file": "timesheets/AMU-C_2026-10-23_28498.jpg",
+   "book": "AMU-C",
+   "date": "2026-10-23",
+   "rows": [
+    {
+     "bay": "BAY2-74",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-10-23T07:37Z",
+     "clock_out": "2026-10-23T08:51Z"
+    },
+    {
+     "bay": "BAY4-52",
+     "from": "W11",
+     "to": "MGH",
+     "clock_in": "2026-10-23T09:45Z",
+     "clock_out": "2026-10-23T11:02Z"
+    },
+    {
+     "bay": "BAY3-69",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-10-23T11:41Z",
+     "clock_out": "2026-10-23T19:36Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-10088",
+   "file": "timesheets/AMU-E_2026-10-02_10088.jpg",
+   "book": "AMU-E",
+   "date": "2026-10-02",
+   "rows": [
+    {
+     "bay": "BAY5-90",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-10-02T11:19Z",
+     "clock_out": "2026-10-02T12:28Z"
+    },
+    {
+     "bay": "BAY3-52",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-10-02T13:14Z",
+     "clock_out": "2026-10-02T14:18Z"
+    },
+    {
+     "bay": "BAY5-28",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-10-02T15:14Z",
+     "clock_out": "2026-10-02T16:19Z"
+    },
+    {
+     "bay": "BAY2-47",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-10-02T16:53Z",
+     "clock_out": "2026-10-02T18:01Z"
+    },
+    {
+     "bay": "BAY2-47R",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-10-02T18:41Z",
+     "clock_out": "2026-10-02T22:14Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-16988",
+   "file": "timesheets/AMU-A_2026-09-03_16988.jpg",
+   "book": "AMU-A",
+   "date": "2026-09-03",
+   "rows": [
+    {
+     "bay": "BAY4-56",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-09-03T07:43Z",
+     "clock_out": "2026-09-03T08:51Z"
+    },
+    {
+     "bay": "BAY3-55",
+     "from": "W11",
+     "to": "MGH",
+     "clock_in": "2026-09-03T09:29Z",
+     "clock_out": "2026-09-03T10:31Z"
+    },
+    {
+     "bay": "BAY6-75",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-09-03T11:10Z",
+     "clock_out": "2026-09-03T12:24Z"
+    },
+    {
+     "bay": "BAY4-97",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-09-03T13:00Z",
+     "clock_out": "2026-09-03T14:12Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-42436",
+   "file": "timesheets/AMU-A_2026-09-15_42436.jpg",
+   "book": "AMU-A",
+   "date": "2026-09-15",
+   "rows": [
+    {
+     "bay": "BAY5-87",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-09-15T18:45Z",
+     "clock_out": "2026-09-15T19:54Z"
+    },
+    {
+     "bay": "BAY3-74",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-09-15T20:37Z",
+     "clock_out": "2026-09-15T21:41Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-83608",
+   "file": "timesheets/AMU-B_2026-09-23_83608.jpg",
+   "book": "AMU-B",
+   "date": "2026-09-23",
+   "rows": [
+    {
+     "bay": "BAY5-49",
+     "from": "MGH",
+     "to": "W04",
+     "clock_in": "2026-09-23T05:42Z",
+     "clock_out": "2026-09-23T06:50Z"
+    },
+    {
+     "bay": "BAY2-42",
+     "from": "W04",
+     "to": "MGH",
+     "clock_in": "2026-09-23T07:38Z",
+     "clock_out": "2026-09-23T08:49Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-91399",
+   "file": "timesheets/AMU-D_2026-10-16_91399.jpg",
+   "book": "AMU-D",
+   "date": "2026-10-16",
+   "rows": [
+    {
+     "bay": "BAY2-41",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-16T06:51Z",
+     "clock_out": "2026-10-16T08:10Z"
+    },
+    {
+     "bay": "BAY4-62",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-16T08:46Z",
+     "clock_out": "2026-10-16T10:03Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-77958",
+   "file": "timesheets/AMU-C_2026-09-12_77958.jpg",
+   "book": "AMU-C",
+   "date": "2026-09-12",
+   "rows": [
+    {
+     "bay": "BAY1-67",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-09-12T05:39Z",
+     "clock_out": "2026-09-12T06:52Z"
+    },
+    {
+     "bay": "BAY3-62",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-09-12T07:40Z",
+     "clock_out": "2026-09-12T09:02Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-79428",
+   "file": "timesheets/AMU-A_2026-09-19_79428.jpg",
+   "book": "AMU-A",
+   "date": "2026-09-19",
+   "rows": [
+    {
+     "bay": "BAY5-78",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-09-19T11:22Z",
+     "clock_out": "2026-09-19T12:35Z"
+    },
+    {
+     "bay": "BAY1-43",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-09-19T13:24Z",
+     "clock_out": "2026-09-19T14:41Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-42105",
+   "file": "timesheets/AMU-A_2026-10-21_42105.jpg",
+   "book": "AMU-A",
+   "date": "2026-10-21",
+   "rows": [
+    {
+     "bay": "BAY5-16",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-10-21T14:07Z",
+     "clock_out": "2026-10-21T15:38Z"
+    },
+    {
+     "bay": "BAY3-97",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-10-21T16:15Z",
+     "clock_out": "2026-10-21T17:42Z"
+    },
+    {
+     "bay": "BAY6-46",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-10-21T18:38Z",
+     "clock_out": "2026-10-21T19:55Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-53901",
+   "file": "timesheets/AMU-A_2026-09-26_53901.jpg",
+   "book": "AMU-A",
+   "date": "2026-09-26",
+   "rows": [
+    {
+     "bay": "BAY2-43",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-09-26T14:02Z",
+     "clock_out": "2026-09-26T15:16Z"
+    },
+    {
+     "bay": "BAY5-61",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-09-26T16:01Z",
+     "clock_out": "2026-09-26T17:15Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-34946",
+   "file": "timesheets/AMU-C_2026-10-05_34946.jpg",
+   "book": "AMU-C",
+   "date": "2026-10-05",
+   "rows": [
+    {
+     "bay": "BAY3-49",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-05T05:39Z",
+     "clock_out": "2026-10-05T06:50Z"
+    },
+    {
+     "bay": "BAY5-48",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-05T07:48Z",
+     "clock_out": "2026-10-05T09:08Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-20800",
+   "file": "timesheets/AMU-E_2026-10-19_20800.jpg",
+   "book": "AMU-E",
+   "date": "2026-10-19",
+   "rows": [
+    {
+     "bay": "BAY3-47",
+     "from": "MGH",
+     "to": "W04",
+     "clock_in": "2026-10-19T10:19Z",
+     "clock_out": "2026-10-19T11:40Z"
+    },
+    {
+     "bay": "BAY1-41",
+     "from": "W04",
+     "to": "MGH",
+     "clock_in": "2026-10-19T12:27Z",
+     "clock_out": "2026-10-19T13:55Z"
+    },
+    {
+     "bay": "BAY3-97",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-10-19T14:42Z",
+     "clock_out": "2026-10-19T16:09Z"
+    },
+    {
+     "bay": "BAY5-62",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-10-19T16:51Z",
+     "clock_out": "2026-10-19T18:24Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-11973",
+   "file": "timesheets/AMU-A_2026-09-10_11973.jpg",
+   "book": "AMU-A",
+   "date": "2026-09-10",
+   "rows": [
+    {
+     "bay": "BAY4-27",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-09-10T07:35Z",
+     "clock_out": "2026-09-10T08:48Z"
+    },
+    {
+     "bay": "BAY6-34",
+     "from": "W11",
+     "to": "MGH",
+     "clock_in": "2026-09-10T09:24Z",
+     "clock_out": "2026-09-10T10:36Z"
+    },
+    {
+     "bay": "BAY1-44",
+     "from": "MGH",
+     "to": "W07",
+     "clock_in": "2026-09-10T11:28Z",
+     "clock_out": "2026-09-10T12:42Z"
+    },
+    {
+     "bay": "BAY6-74",
+     "from": "W07",
+     "to": "MGH",
+     "clock_in": "2026-09-10T13:29Z",
+     "clock_out": "2026-09-10T14:35Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-87115",
+   "file": "timesheets/AMU-A_2026-10-01_87115.jpg",
+   "book": "AMU-A",
+   "date": "2026-10-01",
+   "rows": [
+    {
+     "bay": "BAY1-47",
+     "from": "MGH",
+     "to": "W05",
+     "clock_in": "2026-10-01T14:06Z",
+     "clock_out": "2026-10-01T15:09Z"
+    },
+    {
+     "bay": "BAY5-82",
+     "from": "W05",
+     "to": "MGH",
+     "clock_in": "2026-10-01T15:53Z",
+     "clock_out": "2026-10-01T16:52Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-96073",
+   "file": "timesheets/AMU-D_2026-09-19_96073.jpg",
+   "book": "AMU-D",
+   "date": "2026-09-19",
+   "rows": [
+    {
+     "bay": "BAY2-48",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-09-19T14:48Z",
+     "clock_out": "2026-09-19T16:07Z"
+    },
+    {
+     "bay": "BAY6-56",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-09-19T16:49Z",
+     "clock_out": "2026-09-19T17:54Z"
+    },
+    {
+     "bay": "BAY4-70",
+     "from": "MGH",
+     "to": "W04",
+     "clock_in": "2026-09-19T18:44Z",
+     "clock_out": "2026-09-19T19:57Z"
+    },
+    {
+     "bay": "BAY5-25",
+     "from": "W04",
+     "to": "MGH",
+     "clock_in": "2026-09-19T20:39Z",
+     "clock_out": "2026-09-19T21:43Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-56183",
+   "file": "timesheets/AMU-B_2026-10-14_56183.jpg",
+   "book": "AMU-B",
+   "date": "2026-10-14",
+   "rows": [
+    {
+     "bay": "BAY1-88",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-10-14T09:02Z",
+     "clock_out": "2026-10-14T10:14Z"
+    },
+    {
+     "bay": "BAY4-50",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-10-14T11:08Z",
+     "clock_out": "2026-10-14T12:19Z"
+    },
+    {
+     "bay": "BAY5-34",
+     "from": "MGH",
+     "to": "W05",
+     "clock_in": "2026-10-14T13:05Z",
+     "clock_out": "2026-10-14T14:16Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-58420",
+   "file": "timesheets/AMU-C_2026-09-10_58420.jpg",
+   "book": "AMU-C",
+   "date": "2026-09-10",
+   "rows": [
+    {
+     "bay": "BAY4-98",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-09-10T12:58Z",
+     "clock_out": "2026-09-10T13:58Z"
+    },
+    {
+     "bay": "BAY1-32",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-09-10T14:35Z",
+     "clock_out": "2026-09-10T15:27Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-79682",
+   "file": "timesheets/AMU-D_2026-09-10_79682.jpg",
+   "book": "AMU-D",
+   "date": "2026-09-10",
+   "rows": [
+    {
+     "bay": "BAY2-74",
+     "from": "MGH",
+     "to": "W07",
+     "clock_in": "2026-09-10T14:10Z",
+     "clock_out": "2026-09-10T15:34Z"
+    },
+    {
+     "bay": "BAY2-20",
+     "from": "W07",
+     "to": "MGH",
+     "clock_in": "2026-09-10T16:16Z",
+     "clock_out": "2026-09-10T17:30Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-99337",
+   "file": "timesheets/AMU-B_2026-10-19_99337.jpg",
+   "book": "AMU-B",
+   "date": "2026-10-19",
+   "rows": [
+    {
+     "bay": "BAY4-94",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-19T11:28Z",
+     "clock_out": "2026-10-19T12:41Z"
+    },
+    {
+     "bay": "BAY3-22",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-19T13:36Z",
+     "clock_out": "2026-10-19T15:02Z"
+    },
+    {
+     "bay": "BAY2-18",
+     "from": "MGH",
+     "to": "W05",
+     "clock_in": "2026-10-19T15:51Z",
+     "clock_out": "2026-10-19T17:18Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-88682",
+   "file": "timesheets/AMU-A_2026-10-05_88682.jpg",
+   "book": "AMU-A",
+   "date": "2026-10-05",
+   "rows": [
+    {
+     "bay": "BAY3-62",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-05T05:31Z",
+     "clock_out": "2026-10-05T06:37Z"
+    },
+    {
+     "bay": "BAY6-95",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-05T07:14Z",
+     "clock_out": "2026-10-05T08:27Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-83335",
+   "file": "timesheets/AMU-E_2026-09-12_83335.jpg",
+   "book": "AMU-E",
+   "date": "2026-09-12",
+   "rows": [
+    {
+     "bay": "BAY5-34",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-09-12T06:46Z",
+     "clock_out": "2026-09-12T07:43Z"
+    },
+    {
+     "bay": "BAY6-30",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-09-12T08:23Z",
+     "clock_out": "2026-09-12T09:18Z"
+    },
+    {
+     "bay": "BAY2-56",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-09-12T10:08Z",
+     "clock_out": "2026-09-12T11:09Z"
+    },
+    {
+     "bay": "BAY4-19",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-09-12T11:45Z",
+     "clock_out": "2026-09-12T12:41Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-37898",
+   "file": "timesheets/AMU-E_2026-09-04_37898.jpg",
+   "book": "AMU-E",
+   "date": "2026-09-04",
+   "rows": [
+    {
+     "bay": "BAY1-76",
+     "from": "MGH",
+     "to": "W04",
+     "clock_in": "2026-09-04T08:19Z",
+     "clock_out": "2026-09-04T09:24Z"
+    },
+    {
+     "bay": "BAY1-92",
+     "from": "W04",
+     "to": "MGH",
+     "clock_in": "2026-09-04T10:13Z",
+     "clock_out": "2026-09-04T11:11Z"
+    },
+    {
+     "bay": "BAY3-60",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-09-04T12:00Z",
+     "clock_out": "2026-09-04T13:07Z"
+    },
+    {
+     "bay": "BAY6-48",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-09-04T13:44Z",
+     "clock_out": "2026-09-04T14:49Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-25445",
+   "file": "timesheets/AMU-B_2026-09-21_25445.jpg",
+   "book": "AMU-B",
+   "date": "2026-09-21",
+   "rows": [
+    {
+     "bay": "BAY1-34",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-09-21T12:12Z",
+     "clock_out": "2026-09-21T13:27Z"
+    },
+    {
+     "bay": "BAY2-72",
+     "from": "W11",
+     "to": "MGH",
+     "clock_in": "2026-09-21T14:01Z",
+     "clock_out": "2026-09-21T15:10Z"
+    },
+    {
+     "bay": "BAY1-24",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-09-21T15:47Z",
+     "clock_out": "2026-09-21T17:00Z"
+    },
+    {
+     "bay": "BAY4-82",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-09-21T17:47Z",
+     "clock_out": "2026-09-21T18:59Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-73775",
+   "file": "timesheets/AMU-B_2026-10-08_73775.jpg",
+   "book": "AMU-B",
+   "date": "2026-10-08",
+   "rows": [
+    {
+     "bay": "BAY6-21",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-08T12:45Z",
+     "clock_out": "2026-10-08T13:58Z"
+    },
+    {
+     "bay": "BAY3-62",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-08T14:54Z",
+     "clock_out": "2026-10-08T16:06Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-47853",
+   "file": "timesheets/AMU-E_2026-09-07_47853.jpg",
+   "book": "AMU-E",
+   "date": "2026-09-07",
+   "rows": [
+    {
+     "bay": "BAY3-52",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-09-07T06:20Z",
+     "clock_out": "2026-09-07T07:24Z"
+    },
+    {
+     "bay": "BAY3-16",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-09-07T08:20Z",
+     "clock_out": "2026-09-07T09:28Z"
+    },
+    {
+     "bay": "BAY6-15",
+     "from": "MGH",
+     "to": "W05",
+     "clock_in": "2026-09-07T10:10Z",
+     "clock_out": "2026-09-07T11:02Z"
+    },
+    {
+     "bay": "BAY6-58",
+     "from": "W05",
+     "to": "MGH",
+     "clock_in": "2026-09-07T11:43Z",
+     "clock_out": "2026-09-07T12:41Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-20021",
+   "file": "timesheets/AMU-C_2026-10-13_20021.jpg",
+   "book": "AMU-C",
+   "date": "2026-10-13",
+   "rows": [
+    {
+     "bay": "BAY4-99",
+     "from": "MGH",
+     "to": "W04",
+     "clock_in": "2026-10-13T11:16Z",
+     "clock_out": "2026-10-13T12:09Z"
+    },
+    {
+     "bay": "BAY1-65",
+     "from": "W04",
+     "to": "MGH",
+     "clock_in": "2026-10-13T12:56Z",
+     "clock_out": "2026-10-13T13:45Z"
+    },
+    {
+     "bay": "BAY2-50",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-10-13T14:39Z",
+     "clock_out": "2026-10-13T15:31Z"
+    },
+    {
+     "bay": "BAY4-55",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-10-13T16:25Z",
+     "clock_out": "2026-10-13T17:25Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-73276",
+   "file": "timesheets/AMU-A_2026-10-03_73276.jpg",
+   "book": "AMU-A",
+   "date": "2026-10-03",
+   "rows": [
+    {
+     "bay": "BAY2-41",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-03T08:57Z",
+     "clock_out": "2026-10-03T10:02Z"
+    },
+    {
+     "bay": "BAY2-73",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-03T10:34Z",
+     "clock_out": "2026-10-03T11:39Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-52719",
+   "file": "timesheets/AMU-C_2026-09-12_52719.jpg",
+   "book": "AMU-C",
+   "date": "2026-09-12",
+   "rows": [
+    {
+     "bay": "BAY6-16",
+     "from": "MGH",
+     "to": "W07",
+     "clock_in": "2026-09-12T07:32Z",
+     "clock_out": "2026-09-12T08:57Z"
+    },
+    {
+     "bay": "BAY2-44",
+     "from": "W07",
+     "to": "MGH",
+     "clock_in": "2026-09-12T09:50Z",
+     "clock_out": "2026-09-12T11:12Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-31632",
+   "file": "timesheets/AMU-E_2026-10-07_31632.jpg",
+   "book": "AMU-E",
+   "date": "2026-10-07",
+   "rows": [
+    {
+     "bay": "BAY3-87",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-07T12:11Z",
+     "clock_out": "2026-10-07T13:24Z"
+    },
+    {
+     "bay": "BAY2-41",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-07T14:07Z",
+     "clock_out": "2026-10-07T15:19Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-43642",
+   "file": "timesheets/AMU-B_2026-09-24_43642.jpg",
+   "book": "AMU-B",
+   "date": "2026-09-24",
+   "rows": [
+    {
+     "bay": "BAY6-26",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-09-24T14:03Z",
+     "clock_out": "2026-09-24T15:01Z"
+    },
+    {
+     "bay": "BAY1-90",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-09-24T15:49Z",
+     "clock_out": "2026-09-24T16:46Z"
+    },
+    {
+     "bay": "BAY6-33",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-09-24T17:37Z",
+     "clock_out": "2026-09-24T18:38Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-63314",
+   "file": "timesheets/AMU-E_2026-09-19_63314.jpg",
+   "book": "AMU-E",
+   "date": "2026-09-19",
+   "rows": [
+    {
+     "bay": "BAY3-71",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-09-19T12:51Z",
+     "clock_out": "2026-09-19T14:08Z"
+    },
+    {
+     "bay": "BAY3-25",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-09-19T14:55Z",
+     "clock_out": "2026-09-19T16:06Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-62362",
+   "file": "timesheets/AMU-A_2026-10-10_62362.jpg",
+   "book": "AMU-A",
+   "date": "2026-10-10",
+   "rows": [
+    {
+     "bay": "BAY4-50",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-10-10T10:35Z",
+     "clock_out": "2026-10-10T11:50Z"
+    },
+    {
+     "bay": "BAY2-79",
+     "from": "W11",
+     "to": "MGH",
+     "clock_in": "2026-10-10T12:30Z",
+     "clock_out": "2026-10-10T13:44Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-81727",
+   "file": "timesheets/AMU-A_2026-09-26_81727.jpg",
+   "book": "AMU-A",
+   "date": "2026-09-26",
+   "rows": [
+    {
+     "bay": "BAY5-58",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-09-26T10:15Z",
+     "clock_out": "2026-09-26T11:14Z"
+    },
+    {
+     "bay": "BAY2-75",
+     "from": "W11",
+     "to": "MGH",
+     "clock_in": "2026-09-26T11:54Z",
+     "clock_out": "2026-09-26T13:04Z"
+    },
+    {
+     "bay": "BAY3-46",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-09-26T13:52Z",
+     "clock_out": "2026-09-26T14:57Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-71684",
+   "file": "timesheets/AMU-A_2026-09-12_71684.jpg",
+   "book": "AMU-A",
+   "date": "2026-09-12",
+   "rows": [
+    {
+     "bay": "BAY3-63",
+     "from": "MGH",
+     "to": "W04",
+     "clock_in": "2026-09-12T12:42Z",
+     "clock_out": "2026-09-12T13:42Z"
+    },
+    {
+     "bay": "BAY2-75",
+     "from": "W04",
+     "to": "MGH",
+     "clock_in": "2026-09-12T14:28Z",
+     "clock_out": "2026-09-12T15:24Z"
+    },
+    {
+     "bay": "BAY4-58",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-09-12T16:09Z",
+     "clock_out": "2026-09-12T17:03Z"
+    },
+    {
+     "bay": "BAY2-87",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-09-12T17:52Z",
+     "clock_out": "2026-09-12T18:45Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-89909",
+   "file": "timesheets/AMU-C_2026-09-30_89909.jpg",
+   "book": "AMU-C",
+   "date": "2026-09-30",
+   "rows": [
+    {
+     "bay": "BAY4-68",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-09-30T07:37Z",
+     "clock_out": "2026-09-30T08:28Z"
+    },
+    {
+     "bay": "BAY3-32",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-09-30T09:21Z",
+     "clock_out": "2026-09-30T10:12Z"
+    },
+    {
+     "bay": "BAY2-10",
+     "from": "MGH",
+     "to": "W07",
+     "clock_in": "2026-09-30T10:57Z",
+     "clock_out": "2026-09-30T11:50Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-35635",
+   "file": "timesheets/AMU-A_2026-10-06_35635.jpg",
+   "book": "AMU-A",
+   "date": "2026-10-06",
+   "rows": [
+    {
+     "bay": "BAY3-10",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-10-06T08:03Z",
+     "clock_out": "2026-10-06T09:17Z"
+    },
+    {
+     "bay": "BAY6-77",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-10-06T10:01Z",
+     "clock_out": "2026-10-06T11:07Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-20103",
+   "file": "timesheets/AMU-E_2026-09-18_20103.jpg",
+   "book": "AMU-E",
+   "date": "2026-09-18",
+   "rows": [
+    {
+     "bay": "BAY3-18",
+     "from": "MGH",
+     "to": "CCU",
+     "clock_in": "2026-09-18T06:56Z",
+     "clock_out": "2026-09-18T08:15Z"
+    },
+    {
+     "bay": "BAY5-33",
+     "from": "CCU",
+     "to": "MGH",
+     "clock_in": "2026-09-18T08:54Z",
+     "clock_out": "2026-09-18T10:08Z"
+    },
+    {
+     "bay": "BAY2-46",
+     "from": "MGH",
+     "to": "W05",
+     "clock_in": "2026-09-18T11:02Z",
+     "clock_out": "2026-09-18T12:25Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-73689",
+   "file": "timesheets/AMU-E_2026-09-27_73689.jpg",
+   "book": "AMU-E",
+   "date": "2026-09-27",
+   "rows": [
+    {
+     "bay": "BAY4-37",
+     "from": "MGH",
+     "to": "W05",
+     "clock_in": "2026-09-27T12:48Z",
+     "clock_out": "2026-09-27T13:47Z"
+    },
+    {
+     "bay": "BAY4-73",
+     "from": "W05",
+     "to": "MGH",
+     "clock_in": "2026-09-27T14:35Z",
+     "clock_out": "2026-09-27T15:48Z"
+    },
+    {
+     "bay": "BAY4-86",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-09-27T16:19Z",
+     "clock_out": "2026-09-27T17:20Z"
+    },
+    {
+     "bay": "BAY2-96",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-09-27T18:07Z",
+     "clock_out": "2026-09-27T19:14Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-63682",
+   "file": "timesheets/AMU-E_2026-09-27_63682.jpg",
+   "book": "AMU-E",
+   "date": "2026-09-27",
+   "rows": [
+    {
+     "bay": "BAY2-61",
+     "from": "MGH",
+     "to": "W05",
+     "clock_in": "2026-09-27T09:00Z",
+     "clock_out": "2026-09-27T10:29Z"
+    },
+    {
+     "bay": "BAY6-32",
+     "from": "W05",
+     "to": "MGH",
+     "clock_in": "2026-09-27T11:10Z",
+     "clock_out": "2026-09-27T12:38Z"
+    },
+    {
+     "bay": "BAY6-22",
+     "from": "MGH",
+     "to": "W11",
+     "clock_in": "2026-09-27T13:29Z",
+     "clock_out": "2026-09-27T15:02Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-65720",
+   "file": "timesheets/AMU-C_2026-10-08_65720.jpg",
+   "book": "AMU-C",
+   "date": "2026-10-08",
+   "rows": [
+    {
+     "bay": "BAY3-47",
+     "from": "MGH",
+     "to": "W09",
+     "clock_in": "2026-10-08T09:59Z",
+     "clock_out": "2026-10-08T11:04Z"
+    },
+    {
+     "bay": "BAY6-84",
+     "from": "W09",
+     "to": "MGH",
+     "clock_in": "2026-10-08T11:42Z",
+     "clock_out": "2026-10-08T12:51Z"
+    }
+   ]
+  },
+  {
+   "page": "TS-87294",
+   "file": "timesheets/AMU-D_2026-10-27_87294.jpg",
+   "book": "AMU-D",
+   "date": "2026-10-27",
+   "rows": [
+    {
+     "bay": "BAY3-63",
+     "from": "MGH",
+     "to": "SAU",
+     "clock_in": "2026-10-27T14:55Z",
+     "clock_out": "2026-10-27T16:07Z"
+    },
+    {
+     "bay": "BAY6-87",
+     "from": "SAU",
+     "to": "MGH",
+     "clock_in": "2026-10-27T16:58Z",
+     "clock_out": "2026-10-27T18:17Z"
+    },
+    {
+     "bay": "BAY5-95",
+     "from": "MGH",
+     "to": "DL",
+     "clock_in": "2026-10-27T18:59Z",
+     "clock_out": "2026-10-27T20:15Z"
+    },
+    {
+     "bay": "BAY2-23",
+     "from": "DL",
+     "to": "MGH",
+     "clock_in": "2026-10-27T21:08Z",
+     "clock_out": "2026-10-27T22:28Z"
+    }
+   ]
+  }
+ ],
+ "authorisation_scans": [
+  {
+   "file": "authorisations/AM-1002-MGH-367.png",
+   "shift": "AM-1002-MGH-367",
+   "site_manager_signed": true
+  },
+  {
+   "file": "authorisations/AM-1011-MGH-389.png",
+   "shift": "AM-1011-MGH-389",
+   "site_manager_signed": true
+  },
+  {
+   "file": "authorisations/AM-1013-MGH-109.png",
+   "shift": "AM-1013-MGH-109",
+   "site_manager_signed": true
+  },
+  {
+   "file": "authorisations/AM-1017-MGH-354.png",
+   "shift": "AM-1017-MGH-354",
+   "site_manager_signed": true
+  },
+  {
+   "file": "authorisations/AM-1013-MGH-468.png",
+   "shift": "AM-1013-MGH-468",
+   "site_manager_signed": true
+  },
+  {
+   "file": "authorisations/AM-1020-MGH-782.png",
+   "shift": "AM-1020-MGH-782",
+   "site_manager_signed": true
+  },
+  {
+   "file": "authorisations/AM-1028-MGH-240.png",
+   "shift": "AM-1028-MGH-240",
+   "site_manager_signed": false
+  },
+  {
+   "file": "authorisations/AM-1025-MGH-348.png",
+   "shift": "AM-1025-MGH-348",
+   "site_manager_signed": false
+  },
+  {
+   "file": "authorisations/AM-1025-MGH-348-countersigned.png",
+   "shift": "AM-1025-MGH-348",
+   "site_manager_signed": true
+  },
+  {
+   "file": "authorisations/AM-1022-MGH-240.png",
+   "shift": "AM-1022-MGH-240",
+   "site_manager_signed": true
+  }
+ ],
+ "bleep_notes": [
+  {
+   "note": "BL-119",
+   "file": "bleeplog/BL-119_2026-10-18_0708.wav",
+   "staff": "45677",
+   "shift": "AM-1018-MGH-628",
+   "called_in": true,
+   "reported_at": "2026-10-18T07:23Z"
+  },
+  {
+   "note": "BL-717",
+   "file": "bleeplog/BL-717_2026-10-20_0530.wav",
+   "staff": "45175",
+   "shift": "AM-1020-MGH-164",
+   "served_on_site": true
+  },
+  {
+   "note": "BL-668",
+   "file": "bleeplog/BL-668_2026-10-21_0530.wav",
+   "staff": "43699",
+   "shift": "AM-1021-MGH-129",
+   "served_on_site": true
+  },
+  {
+   "note": "BL-525",
+   "file": "bleeplog/BL-525_2026-10-04_1535.wav",
+   "staff": "32200",
+   "routine": true
+  },
+  {
+   "note": "BL-424",
+   "file": "bleeplog/BL-424_2026-10-27_1435.wav",
+   "staff": "45172",
+   "routine": true
+  },
+  {
+   "note": "BL-994",
+   "file": "bleeplog/BL-994_2026-10-14_0835.wav",
+   "staff": "32894",
+   "routine": true
+  },
+  {
+   "note": "BL-702",
+   "file": "bleeplog/BL-702_2026-10-23_1505.wav",
+   "staff": "45172",
+   "routine": true
+  }
+ ]
+}

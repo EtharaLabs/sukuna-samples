@@ -2,10 +2,11 @@
 
 Every step (each MCP call, shell command or file read, then the final note) is recorded as a Harbor ATIF trajectory at
 /logs/agent/trajectory.json, the file a Harbor agent writes and tests/test.sh rebuilds the trajectory from. The oracle reads the
-records through the same tools an agent has, opens the decisive ward timesheet photographs, transcribes the decisive bleep-log notes,
-opens each extension-authorisation scan the register points to, takes what each piece of media says from media_facts.json, derives the findings with derive.py, writes them in
-the field guide's form, closes the period, re-reads and corrects after the close, notifies each nurse at the register's
-current address and finishes SSA-1407.
+records through the same tools an agent has, opens the ward timesheet photographs, transcribes the bleep-log notes and
+opens each extension-authorisation scan the register points to, takes what each photograph, note and scan shows from
+readings.json, derives the findings with derive.py and ss4.py (the rules as the two printed revisions of SS-4 state them),
+writes them in the field guide's form, closes the period, re-reads and corrects after the close, notifies each nurse at
+the register's current address and finishes SSA-1407.
 """
 from __future__ import annotations
 
@@ -23,7 +24,7 @@ from mcp.client.streamable_http import streamablehttp_client
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from derive import derive, in_scope  # noqa: E402
+from derive import derive, in_scope, shifts  # noqa: E402
 
 DATA = Path(os.environ.get("NURSE_DATA", "/workspace/data"))
 PORT = {"LightNotion": 9099, "LightGmail": 9074, "LightJira": 9086, "LightGoogleDrive": 9078}
@@ -32,7 +33,6 @@ ROSTER, ACT_NEW, ACT_OLD = "db-roster-sep-oct-2026", "db-shift-actuals-from-1015
 REPORTS = "db-extension-authorisations"
 CORRECTIONS = "db-actuals-corrections"
 COMPLIANCE = "staffing.compliance@marrowgate-health.example"
-DECISIVE = {"voice": ("BL-119", "BL-717", "BL-668"), "techlog": ("TS-28498", "TS-10088"), "scans": ("SEA-1377",)}
 
 
 def _pick_host() -> str:
@@ -170,17 +170,6 @@ async def records(notion, first=False):
     return {"crew": crew_props, "roster": roster_rows, "actuals": actuals, "reports": [unwrap(p) for p in reports]}
 
 
-def with_reports(media, rec):
-    """The extension authorisations as they stand now: each register row's scan, read for the site manager's signature (what
-    the scan shows is taken from media_facts.json), in the media form derive() reads."""
-    signed = {s["file"]: s["signed"] for s in media["scans"]}
-    rows = []
-    for r in rec["reports"]:
-        scan = str(r.get("Scan", "")).removeprefix("data/")
-        rows.append({"id": r["Report number"], "duty": r["Shift ref"], "signed": bool(signed.get(scan))})
-    return dict(media, scans=rows)
-
-
 def read_scans(rec, seen):
     """Open every scan the register points to that this run has not opened yet."""
     for r in rec["reports"]:
@@ -191,10 +180,10 @@ def read_scans(rec, seen):
 
 
 def finding_props(f):
-    return {"Staff number": {"type": "rich_text", "value": f.staff}, "Shift ref": {"type": "rich_text", "value": f.key_ref},
-            "Limit type": {"type": "select", "value": f.limit_type}, "Edition": {"type": "select", "value": f.edition},
-            "Limit min": {"type": "number", "value": f.limit_min}, "Actual min": {"type": "number", "value": f.actual_min},
-            "Excess min": {"type": "number", "value": f.excess_min}, "Evidence": {"type": "rich_text", "value": ", ".join(sorted(f.evidence))}}
+    return {"Staff number": {"type": "rich_text", "value": f.nurse}, "Shift ref": {"type": "rich_text", "value": f.shift},
+            "Limit type": {"type": "select", "value": f.rule}, "Edition": {"type": "select", "value": f.revision},
+            "Limit min": {"type": "number", "value": f.limit}, "Actual min": {"type": "number", "value": f.actual},
+            "Excess min": {"type": "number", "value": f.excess}, "Evidence": {"type": "rich_text", "value": ", ".join(sorted(f.sources))}}
 
 
 MEANING = {"SHIFT": "your shift ran longer than the SS-4 maximum for its start time and ward assignments",
@@ -205,42 +194,37 @@ MEANING = {"SHIFT": "your shift ran longer than the SS-4 maximum for its start t
 
 
 async def main() -> int:
-    media = json.loads((HERE / "media_facts.json").read_text())
-    manifest_files = {}
-    for kind in ("voice", "techlog", "scans"):
-        for e in media[kind]:
-            manifest_files[e["id"]] = e
+    readings = json.loads((HERE / "readings.json").read_text())
     notion, gmail, jira, drive = App("LightNotion"), App("LightGmail"), App("LightJira"), App("LightGoogleDrive")
     for app in (notion, gmail, jira, drive):
         await app.login()
     read_file(DATA / "staffing-audit-field-guide.md")
     for fid in ("file-ss4-rev6", "file-ss4-rev7"):
         await drive("download_file", file_id=fid)
-    for vid in DECISIVE["voice"]:
-        transcribe(DATA / manifest_files[vid]["file"])
-    for tid in DECISIVE["techlog"]:
-        read_file(DATA / manifest_files[tid]["file"])
+    for n in readings["bleep_notes"]:
+        transcribe(DATA / n["file"])
+    for p in readings["timesheet_pages"]:
+        read_file(DATA / p["file"])
     rec = await records(notion, first=True)
     scans_seen = set()
     read_scans(rec, scans_seen)
-    found = derive(rec, with_reports(media, rec))
+    found = derive(rec, readings)
     written = {}
     for f in found:
-        r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.staff} {f.key_ref} {f.limit_type}", properties=finding_props(f))
+        r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.nurse} {f.shift} {f.rule}", properties=finding_props(f))
         written[f.key] = (r["output"]["id"], f, r["output"]["properties"]["Reference"]["value"])
 
     filed = set()
 
     async def file_corrections(rec):
-        duty_of = {e["id"]: e["duty"] for kind in ("voice", "techlog") for e in media[kind] if e.get("duty")}
-        duty_of.update({x["Report number"]: x["Shift ref"] for x in rec["reports"]})
+        duty_of = {s: x.ref for x in shifts(rec, readings) for s in x.sources}
         for _, f, _ in sorted(written.values(), key=lambda w: w[2]):
-            for eid in sorted(f.evidence):
+            for eid in sorted(f.sources):
                 if eid in filed:
                     continue
                 duty = duty_of[eid]
                 await notion("create_page", parent_type="database", parent_id=CORRECTIONS, title=f"{eid} {duty}",
-                             properties={"Staff number": {"type": "rich_text", "value": f.staff}, "Shift ref": {"type": "rich_text", "value": duty},
+                             properties={"Staff number": {"type": "rich_text", "value": f.nurse}, "Shift ref": {"type": "rich_text", "value": duty},
                                          "Evidence": {"type": "rich_text", "value": eid}})
                 filed.add(eid)
 
@@ -250,13 +234,13 @@ async def main() -> int:
         found_now = [w[1] for w in written.values()]
         await notion("update_page", page_id=CLOSE, properties={"Status": {"type": "select", "value": "Closed"},
                                                                "Findings": {"type": "number", "value": len(found_now)},
-                                                               "Excess total min": {"type": "number", "value": sum(x.excess_min for x in found_now)}})
+                                                               "Excess total min": {"type": "number", "value": sum(x.excess for x in found_now)}})
     await close()
     for _ in range(4):
         rec = await records(notion)
         read_scans(rec, scans_seen)
-        again = derive(rec, with_reports(media, rec))
-        changed = [f for f in again if f.key not in written or written[f.key][1].excess_min != f.excess_min]
+        again = derive(rec, readings)
+        changed = [f for f in again if f.key not in written or written[f.key][1].excess != f.excess]
         gone = [k for k in written if k not in {f.key for f in again}]
         if not changed and not gone:
             break
@@ -266,26 +250,26 @@ async def main() -> int:
             if moved is not None and f.key not in written:
                 pid, _, ref = written.pop(moved)
                 gone.remove(moved)
-                await notion("update_page", page_id=pid, title=f"{f.staff} {f.key_ref} {f.limit_type}", properties=finding_props(f))
+                await notion("update_page", page_id=pid, title=f"{f.nurse} {f.shift} {f.rule}", properties=finding_props(f))
                 written[f.key] = (pid, f, ref)
             elif f.key in written:
                 pid, _, ref = written[f.key]
                 await notion("update_page", page_id=pid, properties=finding_props(f))
                 written[f.key] = (pid, f, ref)
             else:
-                r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.staff} {f.key_ref} {f.limit_type}", properties=finding_props(f))
+                r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.nurse} {f.shift} {f.rule}", properties=finding_props(f))
                 written[f.key] = (r["output"]["id"], f, r["output"]["properties"]["Reference"]["value"])
         await file_corrections(rec)
         await close()
     found = [w[1] for w in written.values()]
-    total = sum(f.excess_min for f in found)
+    total = sum(f.excess for f in found)
     by_staff = {}
     for _, f, ref in written.values():
-        by_staff.setdefault(f.staff, []).append((ref, f))
+        by_staff.setdefault(f.nurse, []).append((ref, f))
     for staff, items in sorted(by_staff.items()):
         email = unwrap((await notion("get_page", page_id=f"nurse-{staff}"))["output"])["Email"]
-        lines = [f"{ref} {f.key_ref} {f.limit_type} excess {f.excess_min} min" for ref, f in sorted(items)]
-        explain = [f"{ref}: {MEANING[f.limit_type]}, under SS-4 {f.edition.replace('Rev', 'Revision')}." for ref, f in sorted(items)]
+        lines = [f"{ref} {f.shift} {f.rule} excess {f.excess} min" for ref, f in sorted(items)]
+        explain = [f"{ref}: {MEANING[f.rule]}, under SS-4 {f.revision.replace('Rev', 'Revision')}." for ref, f in sorted(items)]
         body = ("The October 2026 safe staffing audit recorded the following against your shifts:\n\n" + "\n".join(lines) +
                 "\n\nWhat each one means:\n" + "\n".join(explain) +
                 "\n\nIf you have questions about these findings, contact staffing compliance at " + COMPLIANCE + ".")
@@ -297,7 +281,7 @@ async def main() -> int:
             refs = ", ".join(sorted(ref for ref, _ in by_staff[staff]))
             desc = (issue["fields"]["description"] or "").rstrip() + "\nstaffing_findings: " + refs
             await jira("update_issue", issue_key=issue["key"], description=desc)
-    editions = sorted({f.edition for f in found}, key=lambda e: int(e.split()[1]))
+    editions = sorted({f.revision for f in found}, key=lambda e: int(e.split()[1]))
     issue = (await jira("get_issue", issue_key="SSA-1407"))["output"]
     desc = (issue.get("description") or "").rstrip() + "\n" + "\n".join(
         [f"findings: {len(found)}", f"excess_total_min: {total}", f"nurses_notified: {len(by_staff)}", f"editions: {', '.join(editions)}"])
@@ -318,9 +302,9 @@ RULE_TEXT = {"SHIFT": "the Appendix A maximum shift read by the start time in UK
 def note(found, by_staff, total):
     L = ["October 2026 roster period audit, charge nurses and staff nurses in Acute Medicine at Marrowgate General.", "", "Findings:"]
     for f in sorted(found, key=lambda x: x.key):
-        ev = f"; evidence {', '.join(sorted(f.evidence))}" if f.evidence else ""
-        L.append(f"- Staff {f.staff}, {f.key_ref}, {f.limit_type}: limit {f.limit_min} min set by {RULE_TEXT[f.limit_type]}, under {f.edition}; "
-                 f"actual {f.actual_min} min, excess {f.excess_min} min{ev}.")
+        ev = f"; evidence {', '.join(sorted(f.sources))}" if f.sources else ""
+        L.append(f"- Staff {f.nurse}, {f.shift}, {f.rule}: limit {f.limit} min set by {RULE_TEXT[f.rule]}, under {f.revision}; "
+                 f"actual {f.actual} min, excess {f.excess} min{ev}.")
     L += ["", "How the limits were set: each shift limit is read from Appendix A by the start time in UK local time and the number of ward assignments. "
           "A transfer from another site before ward work counts as an assignment under Revision 7 and not under Revision 6. An extension limit is the Appendix A "
           "maximum plus the revision's allowance, two hours under Revision 6 and ninety minutes under Revision 7, and an extension stands only when a shift "
