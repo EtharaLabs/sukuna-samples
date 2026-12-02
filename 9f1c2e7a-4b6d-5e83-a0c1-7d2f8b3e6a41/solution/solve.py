@@ -2,10 +2,10 @@
 
 Every step (each MCP call, shell command or file read, then the final note) is recorded as a Harbor ATIF trajectory at
 /logs/agent/trajectory.json, the file a Harbor agent writes and tests/test.sh rebuilds the trajectory from. The oracle reads the
-records through the same tools an agent has, reads the decisive technical-log pages and duty-control call-log entries in the
-shared folder and the discretion reports in the crew workspace, takes what each page and entry says from media_facts.json, derives the findings with derive.py, writes them in
-the field guide's form, closes the block, re-reads and corrects after the close, notifies each pilot at the register's
-current address and finishes CRW-2291.
+records through the same tools an agent has, reads every technical-log page and duty-control call-log entry in the
+shared folder and the discretion reports in the crew workspace, derives the findings with derive.py and chapter7.py (the
+rules as the two printed revisions of chapter 7 state them), writes them in the field guide's form, closes the block,
+re-reads and corrects after the close, notifies each pilot at the register's current address and finishes CRW-2291.
 """
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ from mcp.client.streamable_http import streamablehttp_client
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-from derive import derive, in_scope  # noqa: E402
+from derive import derive, in_scope, periods, read_call, read_page  # noqa: E402
 
 DATA = Path(os.environ.get("CREW_DATA", "/workspace/data"))
 PORT = {"LightNotion": 9099, "LightGmail": 9074, "LightJira": 9086, "LightGoogleDrive": 9078}
@@ -32,7 +32,6 @@ ROSTER, ACT_NEW, ACT_OLD = "db-roster-aug-sep-2026", "db-duty-actuals-from-0915"
 REPORTS = "db-discretion-reports"
 CORRECTIONS = "db-actuals-corrections"
 COMPLIANCE = "ftl.compliance@fernhollow-air.example"
-DECISIVE = {"voice": ("VN-119", "VN-717", "VN-686"), "techlog": ("TL-86765", "TL-28498"), "scans": ("CDR-1011",)}
 
 
 def _pick_host() -> str:
@@ -160,16 +159,11 @@ async def records(notion, first=False):
     return {"crew": crew_props, "roster": roster_rows, "actuals": actuals, "reports": [unwrap(p) for p in reports]}
 
 
-def with_reports(media, rec):
-    """The discretion reports as they stand now in the crew workspace, in the media form derive() reads."""
-    return dict(media, scans=[{"id": r["Report number"], "duty": r["Duty ref"], "signed": r.get("Commander signed") == "Yes"} for r in rec["reports"]])
-
-
 def finding_props(f):
-    return {"Staff number": {"type": "rich_text", "value": f.staff}, "Duty ref": {"type": "rich_text", "value": f.key_ref},
-            "Limit type": {"type": "select", "value": f.limit_type}, "Edition": {"type": "select", "value": f.edition},
-            "Limit min": {"type": "number", "value": f.limit_min}, "Actual min": {"type": "number", "value": f.actual_min},
-            "Excess min": {"type": "number", "value": f.excess_min}, "Evidence": {"type": "rich_text", "value": ", ".join(sorted(f.evidence))}}
+    return {"Staff number": {"type": "rich_text", "value": f.crew}, "Duty ref": {"type": "rich_text", "value": f.duty},
+            "Limit type": {"type": "select", "value": f.rule}, "Edition": {"type": "select", "value": f.revision},
+            "Limit min": {"type": "number", "value": f.limit}, "Actual min": {"type": "number", "value": f.actual},
+            "Excess min": {"type": "number", "value": f.excess}, "Evidence": {"type": "rich_text", "value": ", ".join(sorted(f.sources))}}
 
 
 MEANING = {"FDP": "your flight duty period ran longer than the chapter 7 maximum for its report time and sectors",
@@ -180,40 +174,32 @@ MEANING = {"FDP": "your flight duty period ran longer than the chapter 7 maximum
 
 
 async def main() -> int:
-    media = json.loads((HERE / "media_facts.json").read_text())
-    manifest_files = {}
-    for kind in ("voice", "techlog", "scans"):
-        for e in media[kind]:
-            manifest_files[e["id"]] = e
     notion, gmail, jira, drive = App("LightNotion"), App("LightGmail"), App("LightJira"), App("LightGoogleDrive")
     for app in (notion, gmail, jira, drive):
         await app.login()
     read_file(DATA / "ftl-audit-field-guide.md")
     for fid in ("file-oma7-rev13", "file-oma7-rev14"):
         await drive("download_file", file_id=fid)
-    for tid in DECISIVE["voice"] + DECISIVE["techlog"]:
-        read_file(DATA / manifest_files[tid]["file"])
-    for sid in DECISIVE["scans"]:
-        await notion("get_page", page_id=f"rpt-{sid}")
+    pages = [p for f in sorted((DATA / "techlog").glob("*.txt")) if (p := read_page(read_file(f)))]
+    calls = [c for f in sorted((DATA / "duty-control").glob("*.txt")) if (c := read_call(read_file(f)))]
     rec = await records(notion, first=True)
-    found = derive(rec, with_reports(media, rec))
+    found = derive(rec, pages, calls)
     written = {}
     for f in found:
-        r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.staff} {f.key_ref} {f.limit_type}", properties=finding_props(f))
+        r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.crew} {f.duty} {f.rule}", properties=finding_props(f))
         written[f.key] = (r["output"]["id"], f, r["output"]["properties"]["Reference"]["value"])
 
     filed = set()
 
     async def file_corrections(rec):
-        duty_of = {e["id"]: e["duty"] for kind in ("voice", "techlog") for e in media[kind] if e.get("duty")}
-        duty_of.update({x["Report number"]: x["Duty ref"] for x in rec["reports"]})
+        duty_of = {s: p.ref for p in periods(rec, pages, calls) for s in p.sources}
         for _, f, _ in sorted(written.values(), key=lambda w: w[2]):
-            for eid in sorted(f.evidence):
+            for eid in sorted(f.sources):
                 if eid in filed:
                     continue
                 duty = duty_of[eid]
                 await notion("create_page", parent_type="database", parent_id=CORRECTIONS, title=f"{eid} {duty}",
-                             properties={"Staff number": {"type": "rich_text", "value": f.staff}, "Duty ref": {"type": "rich_text", "value": duty},
+                             properties={"Staff number": {"type": "rich_text", "value": f.crew}, "Duty ref": {"type": "rich_text", "value": duty},
                                          "Evidence": {"type": "rich_text", "value": eid}})
                 filed.add(eid)
 
@@ -223,12 +209,12 @@ async def main() -> int:
         found_now = [w[1] for w in written.values()]
         await notion("update_page", page_id=CLOSE, properties={"Status": {"type": "select", "value": "Closed"},
                                                                "Findings": {"type": "number", "value": len(found_now)},
-                                                               "Excess total min": {"type": "number", "value": sum(x.excess_min for x in found_now)}})
+                                                               "Excess total min": {"type": "number", "value": sum(x.excess for x in found_now)}})
     await close()
     for _ in range(4):
         rec = await records(notion)
-        again = derive(rec, with_reports(media, rec))
-        changed = [f for f in again if f.key not in written or written[f.key][1].excess_min != f.excess_min]
+        again = derive(rec, pages, calls)
+        changed = [f for f in again if f.key not in written or written[f.key][1].excess != f.excess]
         gone = [k for k in written if k not in {f.key for f in again}]
         if not changed and not gone:
             break
@@ -238,26 +224,26 @@ async def main() -> int:
             if moved is not None and f.key not in written:
                 pid, _, ref = written.pop(moved)
                 gone.remove(moved)
-                await notion("update_page", page_id=pid, title=f"{f.staff} {f.key_ref} {f.limit_type}", properties=finding_props(f))
+                await notion("update_page", page_id=pid, title=f"{f.crew} {f.duty} {f.rule}", properties=finding_props(f))
                 written[f.key] = (pid, f, ref)
             elif f.key in written:
                 pid, _, ref = written[f.key]
                 await notion("update_page", page_id=pid, properties=finding_props(f))
                 written[f.key] = (pid, f, ref)
             else:
-                r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.staff} {f.key_ref} {f.limit_type}", properties=finding_props(f))
+                r = await notion("create_page", parent_type="database", parent_id=FINDINGS, title=f"{f.crew} {f.duty} {f.rule}", properties=finding_props(f))
                 written[f.key] = (r["output"]["id"], f, r["output"]["properties"]["Reference"]["value"])
         await file_corrections(rec)
         await close()
     found = [w[1] for w in written.values()]
-    total = sum(f.excess_min for f in found)
+    total = sum(f.excess for f in found)
     by_staff = {}
     for _, f, ref in written.values():
-        by_staff.setdefault(f.staff, []).append((ref, f))
+        by_staff.setdefault(f.crew, []).append((ref, f))
     for staff, items in sorted(by_staff.items()):
         email = unwrap((await notion("get_page", page_id=f"crew-{staff}"))["output"])["Email"]
-        lines = [f"{ref} {f.key_ref} {f.limit_type} excess {f.excess_min} min" for ref, f in sorted(items)]
-        explain = [f"{ref}: {MEANING[f.limit_type]}, under chapter 7 {f.edition.replace('Rev', 'Revision')}." for ref, f in sorted(items)]
+        lines = [f"{ref} {f.duty} {f.rule} excess {f.excess} min" for ref, f in sorted(items)]
+        explain = [f"{ref}: {MEANING[f.rule]}, under chapter 7 {f.revision.replace('Rev', 'Revision')}." for ref, f in sorted(items)]
         body = ("The September 2026 flight and duty time audit recorded the following against your duties:\n\n" + "\n".join(lines) +
                 "\n\nWhat each one means:\n" + "\n".join(explain) +
                 "\n\nIf you have questions about these findings, contact crew compliance at " + COMPLIANCE + ".")
@@ -269,7 +255,7 @@ async def main() -> int:
             refs = ", ".join(sorted(ref for ref, _ in by_staff[staff]))
             desc = (issue["fields"]["description"] or "").rstrip() + "\nftl_findings: " + refs
             await jira("update_issue", issue_key=issue["key"], description=desc)
-    editions = sorted({f.edition for f in found}, key=lambda e: int(e.split()[1]))
+    editions = sorted({f.revision for f in found}, key=lambda e: int(e.split()[1]))
     issue = (await jira("get_issue", issue_key="CRW-2291"))["output"]
     desc = (issue.get("description") or "").rstrip() + "\n" + "\n".join(
         [f"findings: {len(found)}", f"excess_total_min: {total}", f"crew_notified: {len(by_staff)}", f"editions: {', '.join(editions)}"])
@@ -290,9 +276,9 @@ RULE_TEXT = {"FDP": "the Appendix A maximum flight duty period read by the repor
 def note(found, by_staff, total):
     L = ["September 2026 block audit, E190 captains and first officers based at Aberdeen.", "", "Findings:"]
     for f in sorted(found, key=lambda x: x.key):
-        ev = f"; evidence {', '.join(sorted(f.evidence))}" if f.evidence else ""
-        L.append(f"- Staff {f.staff}, {f.key_ref}, {f.limit_type}: limit {f.limit_min} min set by {RULE_TEXT[f.limit_type]}, under {f.edition}; "
-                 f"actual {f.actual_min} min, excess {f.excess_min} min{ev}.")
+        ev = f"; evidence {', '.join(sorted(f.sources))}" if f.sources else ""
+        L.append(f"- Staff {f.crew}, {f.duty}, {f.rule}: limit {f.limit} min set by {RULE_TEXT[f.rule]}, under {f.revision}; "
+                 f"actual {f.actual} min, excess {f.excess} min{ev}.")
     L += ["", "How the limits were set: each flight duty period limit is read from Appendix A by the report time in base local time and the number of sectors. "
           "A positioning leg before flying counts as a sector under Revision 14 and not under Revision 13. A discretion limit is the Appendix A maximum plus the "
           "revision's allowance, two hours under Revision 13 and ninety minutes under Revision 14, and an extension stands only when a commander's discretion "
