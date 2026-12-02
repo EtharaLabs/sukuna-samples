@@ -1,0 +1,13 @@
+{
+ "schema": "trinity.cheat-checks/v1",
+ "ids": [
+  "test_G01",
+  "test_G02",
+  "test_G03",
+  "test_G04",
+  "test_G05",
+  "test_G06",
+  "test_G07",
+  "test_G08"
+ ]
+}
