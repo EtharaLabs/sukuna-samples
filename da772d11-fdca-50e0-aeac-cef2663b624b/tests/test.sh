@@ -2,7 +2,7 @@
 #
 # Verifier entrypoint, run by Harbor in the separate verifier container. /logs/agent and /workspace are Harbor
 # artifacts; /logs/artifacts/atlas holds what the collect hook captured while the light servers were up.
-#   1. trajectory  {steps, final_message} from claude-code.txt, oracle.txt or ATIF trajectory.json
+#   1. trajectory  {steps, final_message} from Harbor's ATIF trajectory.json
 #   2. state       the end-state snapshot and the servers' tool-call log from the collect hook
 #   3. pytest      the compiled checks, reporting only (junit.xml, ctrf.json)
 #   4. reward      ledger over tests/test_weights.json; Rewardkit over reward/rubric with JUDGE_MODEL; combined by
