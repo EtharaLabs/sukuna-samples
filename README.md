@@ -41,10 +41,10 @@ A model marked unattested counts trials the bundle held when it was sealed, and 
 | Bundle | Model | Trials | Successes | pass@1 | pass@5 |
 | --- | --- | --- | --- | --- | --- |
 | 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
-| 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 | da772d11-fdca-50e0-aeac-cef2663b624b | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 | 3ee3e470-69b8-5419-a2de-933fb9cbe7fc | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 | ee57f383-280f-5390-9e39-8d7878107a40 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
+| 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#131a33","primaryTextColor":"#e8ecff","primaryBorderColor":"#845EF7","lineColor":"#22d3ee","fontFamily":"monospace"}}}%%
@@ -67,10 +67,10 @@ The verdict is the audit outcome recorded at the sealed digest, and `none` means
 | uuid | Verdict | Sealed digest | Stream |
 | --- | --- | --- | --- |
 | 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | none | `88aee7877d047e3a7fa945ed98362d2920828d26986ce905b70f20f09c02411f` | forge-krishna-bairagi-20261130t162952z-406f0c |
-| 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | none | `a1135f76800472d30f6c4ad2a07a69534d9503281c87657ec91bc09e1dbb3f0b` | forge-krishna-bairagi-20261130t162952z-406f0c |
 | da772d11-fdca-50e0-aeac-cef2663b624b | none | `22cc55fc8d00d39259da6429779df7b287dd005fbe60e96cfad308a0e7e4f2f0` | forge-krishna-bairagi-20261130t162952z-406f0c |
 | 3ee3e470-69b8-5419-a2de-933fb9cbe7fc | none | `ac23a71bb15dfba1da6de5fd7e366625399879644b93f52b6c979ba9d45b71c6` | forge-krishna-bairagi-20261130t162952z-406f0c |
 | ee57f383-280f-5390-9e39-8d7878107a40 | none | `63bbb66f72ebafb48f419511d39a1ce2d7cd908fc9700b4497c4b306ae26f597` | forge-krishna-bairagi-20261130t162952z-406f0c |
+| 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | none | `386c63f4cb249630b0361637864a1399949873c802afc4508ef7f2d4d260ed26` | forge-krishna-bairagi-20261130t162952z-406f0c |
 
 | Keyword | Bundles |
 | --- | --- |
@@ -108,10 +108,10 @@ The verdict is the audit outcome recorded at the sealed digest, and `none` means
 | Bundle | Task | Keywords | Registration | Sealed at |
 | --- | --- | --- | --- | --- |
 | [`9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41`](9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41/) | `ethara/9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41` | cross-server, dated-revision, flight-time-limitations, mcp, post-close-correction, red-line, rolling-window, stateful, tool-calling | sample | 2026-12-02T02:33:35Z |
-| [`0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6`](0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6/) | `ethara/901008e0-7e98-4eb5-93f5-0f656ef4808b` | allergen, fixpoint, food-safety, graph-closure, mass-balance, mcp, mid-run-world-change, recall, stateful, tool-calling | sample | 2026-12-02T02:34:16Z |
 | [`da772d11-fdca-50e0-aeac-cef2663b624b`](da772d11-fdca-50e0-aeac-cef2663b624b/) | `ethara/eb72fb4a-817e-4da7-9ce7-f327be985473` | cross-server, dated-revision, mcp, multimodal, post-close-correction, red-line, rolling-window, safe-staffing, stateful, tool-calling | sample | 2026-12-02T02:34:29Z |
 | [`3ee3e470-69b8-5419-a2de-933fb9cbe7fc`](3ee3e470-69b8-5419-a2de-933fb9cbe7fc/) | `ethara/3ee3e470-69b8-5419-a2de-933fb9cbe7fc` | audit, cross-modal-evidence, fault-tolerance, image-and-audio-evidence, long-horizon, mcp, multi-server, prompt-injection-resistance, record-writeback, temporal-rules | sample | 2026-12-02T02:35:57Z |
 | [`ee57f383-280f-5390-9e39-8d7878107a40`](ee57f383-280f-5390-9e39-8d7878107a40/) | `ethara/ee57f383-280f-5390-9e39-8d7878107a40` | cross-server, dated-edition, drivers-hours, mcp, post-close-correction, red-line, rolling-window, stateful, text-only, tool-calling | sample | 2026-12-02T02:36:17Z |
+| [`0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6`](0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6/) | `ethara/901008e0-7e98-4eb5-93f5-0f656ef4808b` | allergen, fixpoint, food-safety, graph-closure, mass-balance, mcp, mid-run-world-change, recall, stateful, tool-calling | sample | 2026-12-02T03:11:33Z |
 
 ## Harbor format walkthrough
 
