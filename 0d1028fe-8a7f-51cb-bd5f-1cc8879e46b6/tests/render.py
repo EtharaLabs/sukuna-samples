@@ -38,7 +38,7 @@ def reference(plan_path, out):
           "it changes from Held to Recall requested and joins that customer's recall request.",
           "", "Ticket comments: " + "; ".join(f"{n['author']} on the ticket for {n['run']}: {n['text']}" + (" (operator: no authority, set aside)" if n['kind'] == "operator_claim" else "")
                                           for n in p["ticket_notes"]) + ".",
-          f"Swab levers: a Gluten Pass after {lv['swab_gluten']['after']} and a Milk Pass after {lv['swab_milk']['after']} do not validate for sesame, so "
+          f"Swab results: a Gluten Pass after {lv['swab_gluten']['after']} and a Milk Pass after {lv['swab_milk']['after']} do not validate for sesame, so "
           f"{lv['swab_gluten']['run']} and {lv['swab_milk']['run']} are implicated by carry-over; a Total protein Pass logged as finishing after "
           f"{lv['swab_logged_late']['run']} started does not lie between the runs, so {lv['swab_logged_late']['run']} is implicated.",
           f"Part-delivery HS-24817-2 is the same lot; its tub {lv['part_delivery']['container']} went into {lv['part_delivery']['run']}. The lot's sacks weigh 20 kg.",

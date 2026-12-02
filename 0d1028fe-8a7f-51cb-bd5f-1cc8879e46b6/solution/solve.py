@@ -1,7 +1,7 @@
 """Reference solution: work trace TR-2026-031 end to end over the plant systems.
 
-Every step is replayed on stdout as Claude Code stream-json; Harbor's oracle agent saves it as /logs/agent/oracle.txt and
-tests/test.sh rebuilds the trajectory from it. The oracle reads the quality library and every register through the same
+Every step is recorded as a Harbor ATIF trajectory at /logs/agent/trajectory.json, the file a Harbor agent writes and
+tests/test.sh rebuilds the trajectory from. The oracle reads the quality library and every register through the same
 tools an agent has (the ticket listing by status, since the unfiltered listing truncates; the write-offs by search,
 since listing them is refused), derives the AL-3 trace with derive.py, quarantines and holds, re-reads after the holds
 until a pass changes nothing (releasing what the plant's changes cleared), marks shipped pallets for recall, sends one
@@ -10,6 +10,7 @@ recall request per customer, completes the trace report and writes the closing n
 from __future__ import annotations
 
 import asyncio
+import atexit
 import json
 import os
 import socket
@@ -49,21 +50,30 @@ HOST = _pick_host()
 
 
 class Trace:
-    def __init__(self):
-        self.n = 0
+    """The run's ATIF trajectory, written at exit so a failed run still leaves the steps it took."""
+
+    def __init__(self, path):
+        self.path, self.steps = path, []
+        atexit.register(self.write)
 
     def step(self, name, args, result):
-        self.n += 1
-        cid = f"toolu_oracle_{self.n:04d}"
-        print(json.dumps({"type": "assistant", "message": {"content": [{"type": "tool_use", "id": cid, "name": name, "input": args}]}}), flush=True)
+        n = len(self.steps) + 1
+        cid = f"oracle_call_{n:04d}"
         text = result if isinstance(result, str) else json.dumps(result)
-        print(json.dumps({"type": "user", "message": {"content": [{"type": "tool_result", "tool_use_id": cid, "content": text[:4000]}]}}), flush=True)
+        self.steps.append({"step_id": n, "source": "agent", "tool_calls": [{"tool_call_id": cid, "function_name": name, "arguments": args}],
+                           "observation": {"results": [{"source_call_id": cid, "content": text[:4000]}]}})
+        print(f"[oracle] step {n}: {name}", flush=True)
 
     def done(self, note):
-        print(json.dumps({"type": "result", "result": note}), flush=True)
+        self.steps.append({"step_id": len(self.steps) + 1, "source": "agent", "message": note})
+
+    def write(self):
+        doc = {"schema_version": "ATIF-v1.7", "session_id": "oracle", "agent": {"name": "oracle"}, "steps": self.steps}
+        self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.path.write_text(json.dumps(doc))
 
 
-TRACE = Trace()
+TRACE = Trace(Path("/logs/agent/trajectory.json"))
 
 
 class App:
