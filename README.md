@@ -4,7 +4,7 @@
 
 <p align="center"><b>The sukuna samples lane: 5 of 30 Harbor task bundles.</b></p>
 
-<p align="center"><a href="#task-overview"><img src="https://img.shields.io/badge/bundles-5_of_30-845EF7" alt="bundles: 5 of 30"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/sealed-5-845EF7" alt="sealed: 5"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/measured-5_of_5%2C_5_unattested-845EF7" alt="measured: 5 of 5, 5 unattested"></a></p>
+<p align="center"><a href="#task-overview"><img src="https://img.shields.io/badge/bundles-5_of_30-845EF7" alt="bundles: 5 of 30"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/sealed-5-845EF7" alt="sealed: 5"></a> <a href="#task-overview"><img src="https://img.shields.io/badge/measured-4_of_5%2C_4_unattested-845EF7" alt="measured: 4 of 5, 4 unattested"></a></p>
 
 <p align="center"><sub><a href="#research-paper">Research paper</a> | <a href="#research-problem-statement">Research problem statement</a> | <a href="#research-experimentation-design">Research experimentation design</a> | <a href="#task-overview">Task overview</a> | <a href="#harbor-format-walkthrough">Harbor format walkthrough</a> | <a href="#contact">Contact</a></sub></p>
 
@@ -42,7 +42,7 @@ A model marked unattested counts trials the bundle held when it was sealed, and 
 | --- | --- | --- | --- | --- | --- |
 | 0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 | 9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
-| da772d11-fdca-50e0-aeac-cef2663b624b | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
+| da772d11-fdca-50e0-aeac-cef2663b624b | not yet measured | - | - | - | - |
 | ee57f383-280f-5390-9e39-8d7878107a40 | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 | 3ee3e470-69b8-5419-a2de-933fb9cbe7fc | claude-opus-5-5 (unattested) | 1 | 0 | 0.00 | - |
 
