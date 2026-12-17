@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-48010    Aircraft G-FHEB    Crew 43538    Date 2026-08-23    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH243 | EDI | BHX | 07:33 | 08:56 | 1:23
-2 | FH955 | BHX | EDI | 09:42 | 11:00 | 1:18
-3 | FH160 | EDI | SYY | 11:44 | 13:02 | 1:18
-4 | FH247 | SYY | EDI | 13:52 | 15:14 | 1:22

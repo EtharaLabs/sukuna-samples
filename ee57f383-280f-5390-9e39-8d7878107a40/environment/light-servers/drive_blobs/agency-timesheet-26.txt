@@ -7,9 +7,9 @@ This record corroborates depot carriers. It is not a tachograph record and it
 does not govern driving, break or rest minutes.
 
 DATE        DUTY         SIGNED ON  SIGNED OFF  CORROBORATES
-2026-10-25  KD-2510-211  06:00      15:00       gate log and card download agree
-2026-10-25  KD-2510-566  22:30      03:30       gate log and card download agree
-2026-10-25  KD-2510-710  15:00      20:00       gate log and card download agree
-2026-10-25  KD-2510-755  15:00      20:00       gate log and card download agree
+2026-10-26  KD-2610-211  06:00      15:00       gate log and card download agree
+2026-10-26  KD-2610-220  06:00      15:00       gate log and card download agree
+2026-10-26  KD-2610-256  06:00      15:00       gate log and card download agree
+2026-10-26  KD-2610-265  06:00      15:00       gate log and card download agree
 
 Signed on behalf of the supplier: R. Pennycuick, account manager.

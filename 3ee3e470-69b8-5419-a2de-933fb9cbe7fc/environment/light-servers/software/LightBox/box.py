@@ -271,10 +271,6 @@ class BoxSession:
 
     # --- API methods -------------------------------------------------------
     def get_me(self) -> Dict[str, Any]:
-        if not self.users:
-            return {"status": "ok", "output": {"type": "user", "id": "11558731",
-                                               "name": "Pellworth Dispatch Desk",
-                                               "login": "dispatch@pellworth-coastal.co.uk"}}
         u = next((x for x in self.users if x["id"] == _ME), self.users[0])
         return {"status": "ok", "output": self._serialize_user(u)}
 

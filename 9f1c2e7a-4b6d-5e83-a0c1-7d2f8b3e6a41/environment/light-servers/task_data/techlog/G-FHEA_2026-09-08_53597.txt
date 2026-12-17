@@ -1,7 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-53597    Aircraft G-FHEA    Crew 40628    Date 2026-09-08    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH748 | EDI | MAN | 09:45 | 10:50 | 1:05
-2 | FH533 | MAN | EDI | 11:29 | 12:35 | 1:06
-3 | FH304 | EDI | LSI | 13:29 | 14:28 | 0:59

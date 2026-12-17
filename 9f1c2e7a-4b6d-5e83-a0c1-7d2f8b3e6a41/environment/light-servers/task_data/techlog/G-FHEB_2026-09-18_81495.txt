@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-81495    Aircraft G-FHEB    Crew 38571    Date 2026-09-18    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH629 | ABZ | BHD | 11:25 | 12:21 | 0:56
-2 | FH625 | BHD | ABZ | 13:06 | 00:11 | 11:05

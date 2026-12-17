@@ -2,7 +2,7 @@ import random
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import datetime
 
 WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
@@ -18,26 +18,6 @@ CORPUS_PATH = Path(__file__).resolve().parent / "corpus"
 
 def _to_bool(v) -> bool:
     return str(v).strip().lower() == "true"
-
-
-_CLOCK_FLOOR = datetime(2026, 11, 10, 9, 0, 0, tzinfo=timezone.utc)
-
-
-def _parse_iso_utc(value: Any) -> datetime | None:
-    if not isinstance(value, str):
-        return None
-    s = value.strip()
-    if "T" not in s:
-        return None
-    if s.endswith("Z"):
-        s = s[:-1] + "+00:00"
-    try:
-        dt = datetime.fromisoformat(s)
-    except ValueError:
-        return None
-    if dt.tzinfo is None:
-        return None
-    return dt.astimezone(timezone.utc).replace(microsecond=0)
 
 
 class NotionSession:
@@ -100,7 +80,6 @@ class NotionSession:
             # Seedless: world loaded verbatim from the frozen snapshot.
             restore_into(self, Path(__file__).resolve().parent / "world.pkl")
             self.os = connect_os(os_cfg)
-        self._init_clock()
 
     @staticmethod
     def _group_properties(rows):
@@ -122,35 +101,8 @@ class NotionSession:
         return {"pages": self.pages, "blocks": self.blocks, "comments": self.comments}
 
     # --- helpers -----------------------------------------------------------
-    def _init_clock(self) -> None:
-        max_dt = None
-        for p in getattr(self, "pages", []):
-            dt = _parse_iso_utc(p.get("last_edited_time", ""))
-            if dt is not None and (max_dt is None or dt > max_dt):
-                max_dt = dt
-        if max_dt is not None and max_dt >= _CLOCK_FLOOR:
-            init_dt = max_dt + timedelta(seconds=1)
-        else:
-            init_dt = _CLOCK_FLOOR
-        self._last_ts = init_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-
     def _now(self) -> str:
-        if not getattr(self, "_last_ts", None):
-            self._init_clock()
-        last_dt = _parse_iso_utc(self._last_ts) or _CLOCK_FLOOR
-        raw = None
-        if getattr(self, "os", None) is not None:
-            try:
-                raw = self.os.now()
-            except Exception:
-                raw = None
-        cand_dt = _parse_iso_utc(raw)
-        if cand_dt is not None and cand_dt > last_dt:
-            next_dt = cand_dt
-        else:
-            next_dt = last_dt + timedelta(seconds=1)
-        self._last_ts = next_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
-        return self._last_ts
+        return self.os.now()
 
     def uuid(self) -> str:
         alphabet = "0123456789abcdef"

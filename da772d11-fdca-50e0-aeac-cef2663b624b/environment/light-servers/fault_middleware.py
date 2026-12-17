@@ -1,4 +1,4 @@
-"""Task-local faults for the nurse staffing audit, installed into the Notion server process through sitecustomize.
+"""Task-local faults for the crew audit, installed into the Notion server process through sitecustomize.
 
 Three deterministic faults on LightNotion.query_database, read from the task's world data
 (_faults.json); without that file nothing is installed:

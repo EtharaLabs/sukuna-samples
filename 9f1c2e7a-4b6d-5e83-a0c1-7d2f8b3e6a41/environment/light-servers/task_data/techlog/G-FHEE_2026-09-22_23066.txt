@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-23066    Aircraft G-FHEE    Crew 49301    Date 2026-09-22    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH702 | ABZ | SOU | 06:45 | 07:45 | 1:00
-2 | FH252 | SOU | ABZ | 15:15 | 16:15 | 1:00
-3 | FH381 | ABZ | SYY | 16:45 | 17:45 | 1:00
-4 | FH410 | SYY | ABZ | 18:15 | 21:20 | 3:05

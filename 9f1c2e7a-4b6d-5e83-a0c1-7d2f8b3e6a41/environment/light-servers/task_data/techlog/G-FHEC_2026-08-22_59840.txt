@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-59840    Aircraft G-FHEC    Crew 49130    Date 2026-08-22    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH847 | ABZ | MAN | 22:29 | 23:37 | 1:08
-2 | FH296 | MAN | ABZ | 00:20 | 01:13 | 0:53

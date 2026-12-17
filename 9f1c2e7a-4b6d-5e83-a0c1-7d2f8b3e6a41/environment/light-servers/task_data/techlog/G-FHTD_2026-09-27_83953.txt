@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-83953    Aircraft G-FHTD    Crew 33641    Date 2026-09-27    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH786 | ABZ | NCL | 09:45 | 11:00 | 1:15
-2 | FH525 | NCL | ABZ | 11:38 | 12:48 | 1:10

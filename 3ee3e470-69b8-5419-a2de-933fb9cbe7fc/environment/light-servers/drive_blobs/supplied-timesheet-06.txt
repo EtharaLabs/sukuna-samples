@@ -9,7 +9,7 @@ not govern response, travel or wait minutes.
 DATE        INCIDENT        ON SITE  OFF SITE  CORROBORATES
 2026-10-20  CRN-2010-117    02:02    04:47     paging archive and telemetry agree
 2026-10-21  CRN-2110-110    00:27    02:55     paging archive and telemetry agree
+2026-10-21  CRN-2110-124    00:09    01:49     copied from the paging session log
 2026-10-22  CRN-2210-124    11:36    13:47     paging archive and telemetry agree
-2026-10-23  CRN-2310-110    23:23    02:07     paging archive and telemetry agree
 
 Signed for the supplier: H. Marchwood, account desk.

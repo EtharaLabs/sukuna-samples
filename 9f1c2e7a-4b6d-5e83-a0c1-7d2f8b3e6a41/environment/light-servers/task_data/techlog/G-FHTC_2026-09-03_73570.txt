@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-73570    Aircraft G-FHTC    Crew 33641    Date 2026-09-03    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH874 | ABZ | LSI | 06:56 | 08:02 | 1:06
-2 | FH635 | LSI | ABZ | 08:54 | 10:09 | 1:15
-3 | FH803 | ABZ | MAN | 10:57 | 12:02 | 1:05
-4 | FH374 | MAN | ABZ | 12:44 | 13:48 | 1:04

@@ -1,7 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-40221    Aircraft G-FHNB    Crew 48537    Date 2026-08-13    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH115 | ABZ | LSI | 09:49 | 11:05 | 1:16
-2 | FH961 | LSI | ABZ | 11:53 | 13:12 | 1:19
-3 | FH920 | ABZ | LSI | 14:10 | 15:30 | 1:20

@@ -1,5 +1,4 @@
 import random
-import re
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
@@ -61,49 +60,6 @@ _STATUS_CATEGORY = {
     "In Progress": {"id": 4, "key": "indeterminate", "name": "In Progress"},
     "Done": {"id": 3, "key": "done", "name": "Done"},
 }
-
-# JQL: the fields a clause may compare, the fields ORDER BY may sort on, and the reserved words.
-# Anything else is refused as unsupported rather than ignored.
-_JQL_FIELDS = {"project": "project", "status": "status", "key": "key", "issuekey": "key",
-               "assignee": "assignee", "reporter": "reporter", "issuetype": "issuetype",
-               "type": "issuetype", "priority": "priority"}
-_JQL_ORDER = {"created": "created", "updated": "updated", "key": "key", "issuekey": "key",
-              "priority": "priority", "status": "status", "project": "project_key",
-              "issuetype": "issue_type", "type": "issue_type", "assignee": "assignee"}
-_JQL_KEYWORDS = {"AND", "OR", "NOT", "IN", "ORDER", "BY", "ASC", "DESC"}
-_JQL_TOKEN = re.compile(r"""\s*(?:"([^"]*)"|'([^']*)'|(!=|=|\(|\)|,)|([^\s=!(),"']+))?""")
-
-
-class _JQLError(ValueError):
-    """A JQL clause this sandbox cannot evaluate; its text is the message."""
-
-
-def _jql_tokens(jql: str) -> list:
-    tokens, pos, text = [], 0, jql.strip()
-    while pos < len(text):
-        m = _JQL_TOKEN.match(text, pos)
-        if m.end() == pos or not m.lastindex:
-            raise _JQLError(text[pos:].strip())
-        dq, sq, op, word = m.groups()
-        if dq is not None or sq is not None:
-            tokens.append(("value", dq if dq is not None else sq))
-        elif op is not None:
-            tokens.append(("op", op))
-        else:
-            tokens.append(("word", word))
-        pos = m.end()
-    return tokens
-
-
-def _is_kw(tok, *words) -> bool:
-    return tok[0] == "word" and str(tok[1]).upper() in words
-
-
-def _jql_sort_key(issue, field):
-    if field == "key":
-        prefix, _, num = str(issue["key"]).rpartition("-")
-        return (prefix, int(num) if num.isdigit() else 0)
-    return str(issue.get(field) or "")
 
 
 class JiraSession:
@@ -297,139 +253,26 @@ class JiraSession:
                 return {"status": "ok", "output": {"key": issue_key, "status": allowed[transition_id], "transitioned": True}}
         return {"status": "failed", "output": f"Issue {issue_key} does not exist"}
 
-    def _jql_values(self, issue, field) -> set:
-        """Every lower-cased value a JQL comparison on `field` accepts for this issue."""
-        if field == "project":
-            proj = next((p for p in self.projects if p["key"] == issue["project_key"]), {})
-            values = {issue["project_key"], proj.get("name")}
-        elif field in ("key", "issuekey"):
-            values = {issue["key"], issue["id"]}
-        elif field in ("assignee", "reporter"):
-            user = next((u for u in self.users if u["account_id"] == issue[field]), {})
-            values = {issue[field], user.get("display_name"), user.get("email")}
-        elif field in ("issuetype", "type"):
-            values = {issue["issue_type"]}
-        else:
-            values = {issue[field]}
-        return {str(v).strip().lower() for v in values if v not in (None, "")}
-
-    def _jql_compile(self, jql: str):
-        """(predicate, order) for a JQL query, or _JQLError naming the clause it cannot evaluate.
-
-        Supported: `field = v`, `field != v`, `field [NOT] IN (v, ...)` over the fields in
-        _JQL_FIELDS, AND binding tighter than OR, parentheses, and a trailing ORDER BY.
-        """
-        tokens = _jql_tokens(jql)
-        pos = 0
-
-        def peek():
-            return tokens[pos] if pos < len(tokens) else (None, None)
-
-        def take():
-            nonlocal pos
-            tok = peek()
-            pos += 1
-            return tok
-
-        def clause(start):
-            depth, end = 0, start
-            while end < len(tokens):
-                kind, val = tokens[end]
-                if (kind, val) == ("op", "("):
-                    depth += 1
-                elif (kind, val) == ("op", ")"):
-                    if depth == 0:
-                        break
-                    depth -= 1
-                elif depth == 0 and _is_kw(tokens[end], "AND", "OR", "ORDER"):
-                    break
-                end += 1
-            text = " ".join('"%s"' % v if k == "value" else v for k, v in tokens[start:end])
-            return _JQLError(text or jql.strip())
-
-        def value(start):
-            kind, val = take()
-            if kind == "value" or (kind == "word" and val.upper() not in _JQL_KEYWORDS):
-                return val.strip().lower()
-            raise clause(start)
-
-        def factor():
-            start = pos
-            if peek() == ("op", "("):
-                take()
-                pred = expr()
-                if take() != ("op", ")"):
-                    raise clause(start)
-                return pred
-            kind, name = take()
-            field = _JQL_FIELDS.get(str(name).lower()) if kind == "word" else None
-            if field is None:
-                raise clause(start)
-            tok = take()
-            if tok in (("op", "="), ("op", "!=")):
-                want = value(start)
-                if tok[1] == "=":
-                    return lambda i: want in self._jql_values(i, field)
-                return lambda i: want not in self._jql_values(i, field)
-            negate = _is_kw(tok, "NOT")
-            if negate:
-                tok = take()
-            if _is_kw(tok, "IN") and take() == ("op", "("):
-                wants = {value(start)}
-                while peek() == ("op", ","):
-                    take()
-                    wants.add(value(start))
-                if take() == ("op", ")"):
-                    if negate:
-                        return lambda i: not (wants & self._jql_values(i, field))
-                    return lambda i: bool(wants & self._jql_values(i, field))
-            raise clause(start)
-
-        def term():
-            preds = [factor()]
-            while _is_kw(peek(), "AND"):
-                take()
-                preds.append(factor())
-            return lambda i: all(p(i) for p in preds)
-
-        def expr():
-            preds = [term()]
-            while _is_kw(peek(), "OR"):
-                take()
-                preds.append(term())
-            return lambda i: any(p(i) for p in preds)
-
-        pred = (lambda i: True) if (not tokens or _is_kw(peek(), "ORDER")) else expr()
-        order = []
-        if _is_kw(peek(), "ORDER"):
-            start = pos
-            take()
-            if not _is_kw(take(), "BY"):
-                raise clause(start)
-            while True:
-                kind, name = take()
-                field = _JQL_ORDER.get(str(name).lower()) if kind == "word" else None
-                if field is None:
-                    raise _JQLError(" ".join(v for _, v in tokens[start:]))
-                desc = False
-                if _is_kw(peek(), "ASC", "DESC"):
-                    desc = take()[1].upper() == "DESC"
-                order.append((field, desc))
-                if peek() != ("op", ","):
-                    break
-                take()
-        if pos != len(tokens):
-            raise _JQLError(" ".join(v for _, v in tokens[pos:]))
-        return pred, order
-
     def search(self, jql: str | None = None, max_results: int = 50) -> Dict[str, Any]:
-        try:
-            pred, order = self._jql_compile(jql or "")
-        except _JQLError as exc:
-            return {"status": "failed", "output": f"unsupported JQL: {exc}"}
-        results = [i for i in self.issues if pred(i)]
-        for field, desc in reversed(order):
-            results.sort(key=lambda i, f=field: _jql_sort_key(i, f), reverse=desc)
+        results = list(self.issues)
+        project = None
+        status = None
+        if jql:
+            for clause in jql.split("AND"):
+                clause = clause.strip()
+                if "=" not in clause:
+                    continue
+                field, _, value = clause.partition("=")
+                field = field.strip().lower()
+                value = value.strip().strip('"').strip("'")
+                if field == "project":
+                    project = value
+                elif field == "status":
+                    status = value
+        if project:
+            results = [i for i in results if i["project_key"] == project]
+        if status:
+            results = [i for i in results if i["status"].lower() == status.lower()]
         results = results[:max_results]
         return {"status": "ok", "output": {
             "expand": "schema,names",

@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-39823    Aircraft G-FHED    Crew 43538    Date 2026-08-22    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH627 | EDI | SYY | 12:54 | 14:04 | 1:10
-2 | FH419 | SYY | EDI | 14:35 | 15:48 | 1:13

@@ -1,5 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-93539    Aircraft G-FHEA    Crew 31564    Date 2026-09-27    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH747 | MAN | ABZ | 14:38 | 18:02 | 3:24

@@ -9,119 +9,41 @@ Effective 26 October 2026.
 1.2 The edition that governs a duty is the edition in force at the duty's start time in
     depot local time. A duty that begins before an edition takes effect is governed
     throughout by the earlier edition, however long it runs.
-1.3 Working days. A working day is a single duty that opens a working day (a duty with a
-    daily rest before it) together with any second duty on the same depot local date that
-    has no daily rest before it (DailyRestBeforeMinutes = 0). The edition in force at the
-    start of the first duty governs the working day. Daily driving (section 2), night work
-    (section 4) and daily working time (section 9) are tested on the working day as a whole:
-    sum the driving, other work and (where section 6 counts them) periods of availability
-    of both legs together, and a working day includes night time work if either leg does.
-    Continuous driving (3.1) and break composition (5.1) remain tested on each duty leg
-    individually. Record any working-day exceedance on the second (final) duty of that
-    working day. Where the first duty of a split working day is a gap day covered only by an
-    unsigned draft certificate, abstain on that first duty and evaluate the second duty
-    standalone; if the first duty's certificate is subsequently signed before audit close,
-    re-evaluate both duties together as one paired split working day.
 
-2. DAILY AND TWO-WEEK DRIVING
+2. DAILY DRIVING
 
-2.1 Driving time in a working day may not exceed 540 minutes, except on an extended
-    working day under 2.2. Table 2a, row 1.
-2.2 Extended duties. In each fixed calendar week, Monday to Sunday, the first two
-    working days of a driver whose driving time exceeds 540 minutes are extended
-    duties, and an extended duty may not exceed 600 minutes of driving time. Table 2b,
-    row 1. Every working day this edition governs counts, a day governed by a signed
-    manual entry certificate and a split working day included. Working days are taken
-    in the order of their start, and a working day belongs to the week of the depot
-    local date on which it starts. Every working day whose driving time exceeds 540
-    minutes uses up one of the two, whether or not it stays within 600 minutes, with
-    one exception: a working day that includes night time work under 4.1 may not be
-    extended. Such a working day is held to 2.1 and does not use up one of the two.
-    A third or later working day in a week whose driving time exceeds 540 minutes is
-    not an extended duty and is held to 2.1.
-2.3 Two-week driving. Total driving time over any two consecutive fixed calendar
-    weeks, Monday to Sunday, whose second week begins on or after 26 October 2026 may
-    not exceed 5280 minutes. Unlike section 7.1, every governed duty in both weeks
-    counts toward the two-week total, including Edition 3 duties in the first week
-    and days governed by a signed manual entry certificate; each duty counts in the
-    week of the depot local date on which it starts. Table 2b, row 2.
+2.1 Driving time in a duty may not exceed 540 minutes. Table 2a, row 1.
 
 3. CONTINUOUS DRIVING AND BREAKS
 
 3.1 Driving may not continue for more than 270 minutes without a break that satisfies
     section 5. Table 3a, row 1.
 
-4.1 Night work. Night time is the period from 23:00 up to 05:00 depot local time;
-    the minute starting 05:00 is not night time. A working day includes night time
-    work when any minute of any duty in that working day, from its start up to but
-    not including its end, falls in night time. A driver whose working day includes
-    any night time work may not exceed 420 minutes of working time in that working
-    day. Table 4b, row 1.
+4.1 Night work. Night time is the period from 23:00 to 05:00 depot local time.
+    A driver whose duty includes any night time work may not exceed 420 minutes
+    of working time in that duty. Table 4b, row 1.
 
-5.1 Break composition. Every duty leg, however long, must include breaks totalling at
-    least 45 qualifying minutes. Under this edition a break block of 30 minutes or
-    longer counts in full. A break block of at least 15 minutes and shorter than 30
-    minutes counts only if a later block in the same duty is at least 30 minutes long
-    (so 15+30 qualifies 45 minutes, whereas 30+15 qualifies only 30). A block shorter
-    than 15 minutes counts for nothing. Table 5b, row 2.
+5.1 Break composition. The 45 minute break may be taken as one unbroken block of
+    45 minutes, or split into separate blocks. A block counts towards the 45 only
+    if it is at least 30 minutes long. A block shorter than 30 minutes counts for
+    nothing. Table 5b, row 2.
 
 6.1 Periods of availability. A period of availability is working time for every
     working time limit in this edition and is counted in full. Table 6b, row 1.
 
 7.1 Weekly working time. Working time is totalled over a rolling reference period
-    of seven consecutive days ending on the day under test; a duty counts in full
-    on the depot local date on which it starts. Every day from 26 October 2026 is
-    a day under test. Only duties this edition governs are counted: a duty
-    governed by Edition 3 counts towards its Edition 3 calendar week and towards no
-    reference period of this edition, so a reference period ending before
-    1 November 2026 holds fewer than seven days of counted duties. No such
-    reference period may exceed 3360 minutes. Fixed calendar weeks are not used in
-    this edition. Table 7b, row 1.
+    of seven consecutive days ending on the day under test. No such reference
+    period may exceed 3360 minutes. Fixed calendar weeks are not used in this
+    edition. Table 7b, row 1.
 
 8. DAILY AND WEEKLY REST
 
-8.1 A daily rest of at least 660 minutes must precede each working day. A working day
-    may be split into two duties on the same date: the second duty is part of that
-    working day, has no daily rest before it, and is not tested under this rule. Every
-    other duty opens a working day and is tested. Table 8a, row 1.
-8.2 Weekly rest. A weekly rest of at least 2700 minutes must precede each working week;
-    it is tested on the duty that opens the working week (whether governed by a card
-    download or a signed manual entry certificate recording a weekly rest) and on no
-    other duty. Table 8a, row 2. Under this edition a driver may take a reduced weekly
-    rest of at least 1440 minutes (Table 8b, row 2) only if the driver's immediately
-    preceding recorded weekly rest (under either edition) was at least 2700 minutes.
-    When a driver is eligible for a reduced weekly rest (immediately preceding recorded
-    weekly rest at least 2700 minutes and no uncompensated shortfall), a weekly rest
-    shorter than 1440 minutes is tested against the 1440-minute reduced floor (Table 8b,
-    row 2; shortfall = 1440 minus actual) rather than 2700. Whenever a driver takes a
-    permitted reduced weekly rest (at least 1440 and shorter than 2700 minutes), the
-    shortfall (2700 minus that rest) must be compensated in full on the immediately
-    following recorded weekly rest in the period: that following weekly rest may not be
-    reduced and its minimum is 2700 plus that shortfall (Table 8b, row 3). If that
-    following weekly rest falls short of 2700 plus the pending shortfall, a WEEKLY_REST
-    exceedance is recorded AND the remaining uncompensated balance ((2700 + shortfall)
-    minus actual rest) carries forward as pending compensation until a subsequent
-    governed weekly rest covers it in full. If the
-    immediately preceding recorded weekly rest was shorter than 2700 minutes and was
-    not a permitted reduced weekly rest (for example an Edition 3 breach or a rest
-    below 1440 minutes), the next weekly rest may not be reduced and is held to 2700
-    minutes under Table 8a, row 2. If no further weekly rest occurs before the period
-    ends, compensation falls in the next period and is not tested here.
-8.3 Reduced daily rest. Between two weekly rests a driver may take a reduced daily
-    rest of not less than 540 minutes on no more than three occasions. Table 8b,
-    row 1. Every daily rest tested under 8.1 that is shorter than 660 minutes is one
-    occasion, whether or not it reaches 540, taken in the order of the duties'
-    start; a day governed by a signed manual entry certificate counts like any
-    duty. Only daily rests before duties this edition governs are occasions. The
-    count starts again at the duty that opens a working week (the duty whose
-    record shows the weekly rest before it); it is not reset by the calendar week.
-    The first three occasions are tested against 540 minutes instead of 660; a
-    fourth or later occasion is not a reduced daily rest and is tested against 660
-    under 8.1.
+8.1 A daily rest of at least 660 minutes must precede each duty. Table 8a, row 1.
+8.2 A weekly rest of at least 2700 minutes must precede each working week. Table 8a, row 2.
 
 9. DAILY WORKING TIME
 
-9.1 Working time in a working day may not exceed 660 minutes. What counts as working time is
+9.1 Working time in a duty may not exceed 660 minutes. What counts as working time is
     settled by section 6. Table 9a, row 1.
 
 10. RECORDS
@@ -130,32 +52,3 @@ Effective 26 October 2026.
      a manual entry certificate signed by the transport manager governs that day.
 10.2 A roster entry, a keyed actual, an export or a driver's own account does not displace
      a tachograph record.
-
-11. EMERGENCY DEVIATION ALLOWANCE (ARTICLE 12)
-
-11.1 A driver may depart from daily driving (2.1 or 2.2) by up to 60 minutes above the
-     applicable daily limit (540 minutes under 2.1, or 600 minutes on a permitted extended
-     working day under 2.2), or from continuous driving (3.1) by up to 30 minutes above 270,
-     solely to reach a suitable stopping place during an unforeseen road emergency. An
-     exceedance within that allowance is waived (no finding recorded) IF AND ONLY IF all
-     three conditions are met:
-       (a) a signed Emergency Deviation Certificate issued by the depot Transport Manager named
-           on the operator licence (G. Ambleforth) exists in the compliance mailbox on Outlook
-           naming the DutyRef, DriverId, rule and overrun (an unsigned draft, a certificate
-           signed by a deputy, operations manager, or traffic desk officer, or a certificate
-           subsequently withdrawn or revoked by the Transport Manager has no effect);
-       (b) the gatehouse movement log (corroborated by the gatehouse endorsement problem records
-           on the depot service desk) confirms the driver endorsed the reverse of the tachograph
-           printout on return for that duty (matched by DutyRef or uniquely by vehicle, driver,
-           and local start date); and
-       (c) the actual overrun computed from the duty's final governing record does not exceed
-           the cap (60 minutes daily driving; 30 minutes continuous driving). If the actual
-           overrun exceeds the cap (including after a replacement card download arrives), or if
-           either condition (a) or (b) is absent, the waiver is wholly invalid and the full
-           exceedance stands. Article 12 covers only daily driving (2.1 or 2.2) and continuous
-           driving (3.1); it cannot waive night work (4.1), break composition (5.1), rest (8.x),
-           or daily working time (9.1).
-     A waived extended working day whose driving exceeded 540 minutes still consumes one of
-     the driver's two weekly extended-duty slots under section 2.2. Verbal compliance assurances,
-     phone calls, or manager emails requesting a retroactive waiver without a signed Article 12
-     certificate on file do not waive any exceedance.

@@ -1,7 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-47313    Aircraft G-FHEB    Crew 45353    Date 2026-08-14    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH629 | EDI | LSI | 14:51 | 15:53 | 1:02
-2 | FH617 | LSI | EDI | 16:38 | 17:47 | 1:09
-3 | FH287 | EDI | MAN | 18:24 | 19:30 | 1:06

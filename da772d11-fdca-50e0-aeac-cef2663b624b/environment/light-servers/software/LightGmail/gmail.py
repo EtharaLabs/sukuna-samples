@@ -8,7 +8,7 @@ WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
     sys.path.append(WORK_DIR)
 
-from software.utils import corpus_registry, cross_triggers
+from software.utils import corpus_registry
 from software.utils.core import OSConnector, DummyOSConnector, connect_os
 from software.utils.world_snapshot import restore_into, seed_mode, resolve_seed
 from software.utils.time import TimeMachine
@@ -22,17 +22,6 @@ def _to_bool(v) -> bool:
 
 def _to_int(v) -> int:
     return int(str(v).strip())
-
-
-def _sort_ms(v) -> int:
-    """A message's internal date as epoch milliseconds, for ordering: the corpus holds integers, a task's world data
-    ISO-8601 strings, and both sit in one mailbox."""
-    if isinstance(v, (int, float)):
-        return int(v)
-    text = str(v).strip()
-    if text.lstrip("-").isdigit():
-        return int(text)
-    return int(datetime.fromisoformat(text.replace("Z", "+00:00")).timestamp() * 1000)
 
 
 class GmailSession:
@@ -89,10 +78,8 @@ class GmailSession:
             # Seedless: world loaded verbatim from the frozen snapshot.
             restore_into(self, Path(__file__).resolve().parent / "world.pkl")
             self.os = connect_os(os_cfg)
-        self._cross_applied = set()
 
     def get_session_dict(self):
-        cross_triggers.apply("LightGmail", self)
         return {"messages": self.messages, "drafts": self.drafts, "labels": self.labels}
 
     # --- helpers -----------------------------------------------------------
@@ -150,18 +137,15 @@ class GmailSession:
 
     # --- Profile -----------------------------------------------------------
     def get_profile(self) -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         return {"status": "ok", "output": self.profile}
 
     # --- Labels ------------------------------------------------------------
     def list_labels(self) -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         return {"status": "ok", "output": {"labels": [
             {"id": l["id"], "name": l["name"], "type": l["type"]} for l in self.labels
         ]}}
 
     def get_label(self, label_id: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         for l in self.labels:
             if l["id"] == label_id:
                 return {"status": "ok", "output": l}
@@ -185,7 +169,6 @@ class GmailSession:
     # --- Messages / threads ------------------------------------------------
     def list_messages(self, query: str = "", max_results: int = 25,
                       label_ids: List[str] | None = None) -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         label_ids = label_ids or []
         filters, free_text = self._parse_query(query or "")
         results = list(self.messages)
@@ -210,7 +193,7 @@ class GmailSession:
             ft = free_text.lower()
             results = [m for m in results
                        if ft in m["subject"].lower() or ft in m["body"].lower() or ft in m["snippet"].lower()]
-        results.sort(key=lambda m: _sort_ms(m["internal_date"]), reverse=True)
+        results.sort(key=lambda m: m["internal_date"], reverse=True)
         page = results[:max_results]
         return {"status": "ok", "output": {
             "messages": [{"id": m["id"], "threadId": m["thread_id"]} for m in page],
@@ -218,7 +201,6 @@ class GmailSession:
         }}
 
     def get_message(self, message_id: str, fmt: str = "full") -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         for m in self.messages:
             if m["id"] == message_id:
                 return {"status": "ok", "output": self._serialize_message(m, full=(fmt == "full"))}
@@ -278,7 +260,6 @@ class GmailSession:
         return {"status": "failed", "output": f"Message {message_id} not found"}
 
     def list_threads(self, query: str = "") -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         msg_list = self.list_messages(query=query)["output"]
         seen = []
         for entry in msg_list["messages"]:
@@ -287,11 +268,10 @@ class GmailSession:
         return {"status": "ok", "output": {"threads": seen, "resultSizeEstimate": len(seen)}}
 
     def get_thread(self, thread_id: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         msgs = [m for m in self.messages if m["thread_id"] == thread_id]
         if not msgs:
             return {"status": "failed", "output": f"Thread {thread_id} not found"}
-        msgs.sort(key=lambda m: _sort_ms(m["internal_date"]))
+        msgs.sort(key=lambda m: m["internal_date"])
         return {"status": "ok", "output": {
             "id": thread_id,
             "historyId": self.profile["historyId"],
@@ -300,13 +280,11 @@ class GmailSession:
 
     # --- Drafts ------------------------------------------------------------
     def list_drafts(self) -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         return {"status": "ok", "output": {"drafts": [
             {"id": d["id"], "message": {"id": "", "threadId": d["thread_id"]}} for d in self.drafts
         ]}}
 
     def get_draft(self, draft_id: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightGmail", self)
         for d in self.drafts:
             if d["id"] == draft_id:
                 return {"status": "ok", "output": d}
@@ -339,24 +317,6 @@ class GmailSession:
         )
         self.drafts.remove(draft)
         return sent
-
-
-# One mailbox per server process: the first login builds it and every later login shares its objects, so mail sent
-# through one login is listed through any other.
-_WORLD = {}
-_world_init = GmailSession.__init__
-
-
-def _shared_init(self, *a, **k):
-    first = _WORLD.get("session")
-    if first is None:
-        _world_init(self, *a, **k)
-        _WORLD["session"] = self
-        return
-    self.__dict__.update(first.__dict__)
-
-
-GmailSession.__init__ = _shared_init
 
 
 if __name__ == "__main__":

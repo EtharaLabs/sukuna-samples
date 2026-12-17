@@ -1,5 +1,0 @@
-{
-  "context_digest": "sha256:00408cc019e2157c41f6202eebcf6e3bafe3582de7a0e3e32e25e78adc73a1cc",
-  "image": "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-da772d11-fdca-50e0-aeac-cef2663b624b-main-ckpt16agy@sha256:b193685a33af6b21c9de3d5c380958199d6bad1599a795f3b3cea9a191f2d29e",
-  "schema": "trinity.image-lock/v1"
-}

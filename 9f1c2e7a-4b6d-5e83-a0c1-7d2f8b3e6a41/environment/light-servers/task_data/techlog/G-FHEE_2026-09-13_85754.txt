@@ -1,7 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-85754    Aircraft G-FHEE    Crew 44890    Date 2026-09-13    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH476 | EDI | LSI | 11:18 | 12:28 | 1:10
-2 | FH897 | LSI | EDI | 13:21 | 14:28 | 1:07
-3 | FH845 | EDI | KOI | 15:19 | 16:39 | 1:20

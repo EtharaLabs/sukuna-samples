@@ -64,9 +64,9 @@ class MicrosoftTeamsSession:
             "id": t["id"],
             "displayName": t["displayName"],
             "description": t["description"],
-            "visibility": t.get("visibility", "private"),
-            "isArchived": bool(t.get("isArchived", False)),
-            "webUrl": t.get("webUrl", ""),
+            "visibility": t["visibility"],
+            "isArchived": t["isArchived"],
+            "webUrl": t["webUrl"],
         }
 
     def _serialize_channel(self, c):
@@ -75,8 +75,8 @@ class MicrosoftTeamsSession:
             "displayName": c["displayName"],
             "description": c["description"],
             "membershipType": c["membershipType"],
-            "webUrl": c.get("webUrl", ""),
-            "createdDateTime": c.get("createdDateTime", ""),
+            "webUrl": c["webUrl"],
+            "createdDateTime": c["createdDateTime"],
         }
 
     def _serialize_message(self, m):
@@ -109,8 +109,7 @@ class MicrosoftTeamsSession:
 
     # --- API methods -------------------------------------------------------
     def list_joined_teams(self) -> Dict[str, Any]:
-        # A world file may omit membership and archive fields; a team without them is not one the user joined.
-        teams = [t for t in self.teams if self._ME in (t.get("member_ids") or []) and not t.get("isArchived", False)]
+        teams = [t for t in self.teams if self._ME in t["member_ids"] and not t["isArchived"]]
         return {"status": "ok", "output": {"value": [self._serialize_team(t) for t in teams]}}
 
     def get_team(self, team_id: str) -> Dict[str, Any]:

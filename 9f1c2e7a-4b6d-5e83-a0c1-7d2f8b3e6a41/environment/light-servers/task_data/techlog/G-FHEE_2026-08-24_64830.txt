@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-64830    Aircraft G-FHEE    Crew 45353    Date 2026-08-24    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH377 | EDI | BHX | 05:40 | 06:41 | 1:01
-2 | FH263 | BHX | EDI | 07:37 | 08:39 | 1:02
-3 | FH809 | EDI | BHD | 09:14 | 10:17 | 1:03
-4 | FH650 | BHD | EDI | 10:55 | 11:54 | 0:59

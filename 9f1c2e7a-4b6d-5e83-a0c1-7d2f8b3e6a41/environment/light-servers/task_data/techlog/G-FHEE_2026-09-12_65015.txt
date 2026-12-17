@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-65015    Aircraft G-FHEE    Crew 40408    Date 2026-09-12    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH155 | EDI | BHD | 11:15 | 12:23 | 1:08
-2 | FH649 | BHD | EDI | 13:11 | 14:29 | 1:18

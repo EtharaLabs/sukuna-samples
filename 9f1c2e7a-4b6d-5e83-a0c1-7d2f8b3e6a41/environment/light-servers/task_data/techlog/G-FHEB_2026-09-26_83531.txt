@@ -1,5 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-83531    Aircraft G-FHEB    Crew 47639    Date 2026-09-26    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH564 | EDI | MAN | 09:45 | 11:15 | 1:30

@@ -1,7 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-42376    Aircraft G-FHNA    Crew 38536    Date 2026-08-22    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH780 | ABZ | LSI | 05:27 | 06:32 | 1:05
-2 | FH201 | LSI | ABZ | 07:04 | 07:54 | 0:50
-3 | FH240 | ABZ | SOU | 08:47 | 09:50 | 1:03

@@ -1,9 +1,8 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 48 of 90. Times are depot local with the offset shown.
-Entries on this page: 30. Entries in the period: 2700.
+Entries on this page: 29. Entries in the period: 2600.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
-2026-10-26T06:00:00+00:00  OUT        BD-DRV-1377   XW72 CWH    KD-2610-139  North barrier
 2026-10-26T06:00:00+00:00  OUT        BD-DRV-1384   BH70 DMG    KD-2610-148  North barrier
 2026-10-26T06:00:00+00:00  OUT        BD-DRV-1391   FT73 FDF    KD-2610-157  Weighbridge lane
 2026-10-26T06:00:00+00:00  OUT        BD-DRV-1405   MR74 HLC    KD-2610-175  North barrier
@@ -30,6 +29,6 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-26T06:00:00+00:00  OUT        BD-DRV-1573   PY71 ZNK    KD-2610-391  Weighbridge lane
 2026-10-26T06:00:00+00:00  OUT        BD-DRV-1580   TK74 BFJ    KD-2610-400  North barrier
 2026-10-26T06:00:00+00:00  OUT        BD-DRV-1587   XW72 CWH    KD-2610-409  North barrier
-2026-10-26T06:00:00+00:00  OUT        BD-DRV-1601   FT73 FDF    KD-2610-427  North barrier
-2026-10-26T06:00:00+00:00  OUT        BD-DRV-1608   JF71 GVD    KD-2610-436  North barrier
-2026-10-26T08:30:00+00:00  IN         BD-DRV-1496   KJ72 PJV    KD-2510-292  Weighbridge lane
+2026-10-26T10:45:00+00:00  IN         BD-DRV-1335   MR74 HLC    KD-2610-085  North barrier
+2026-10-26T10:45:00+00:00  IN         BD-DRV-1377   XW72 CWH    KD-2610-139  North barrier
+2026-10-26T10:45:00+00:00  IN         BD-DRV-1419   HB70 XGM    KD-2610-193  North barrier

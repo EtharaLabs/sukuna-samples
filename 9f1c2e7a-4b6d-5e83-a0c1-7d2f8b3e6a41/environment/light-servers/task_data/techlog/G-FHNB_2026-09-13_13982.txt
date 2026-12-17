@@ -1,7 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-13982    Aircraft G-FHNB    Crew 39022    Date 2026-09-13    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH806 | ABZ | SYY | 09:51 | 11:07 | 1:16
-2 | FH423 | SYY | ABZ | 11:42 | 12:52 | 1:10
-3 | FH763 | ABZ | LSI | 13:30 | 14:49 | 1:19

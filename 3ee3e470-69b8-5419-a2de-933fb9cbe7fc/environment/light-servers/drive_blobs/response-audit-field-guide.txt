@@ -4,107 +4,16 @@ Applies to the 28 day on-call period Monday 2026-10-05 to Sunday 2026-11-01 incl
 
 1. WHICH RECORD GOVERNS WHICH FIGURE
 
-  Dispatch, acknowledgement instants    the paging archive dispatch record. A paging record
-                                        that names another in its SupersedesPagingRef field
-                                        withdraws the earlier record: the withdrawn record
-                                        governs nothing, and EvidenceRefs must cite the
-                                        superseding PagingRecordRef. A dispatch carrying
-                                        DispatchStatus = cancelled-en-route was stood down
-                                        before attendance and owes no response-time finding,
-                                        though it still owes an ACKNOWLEDGEMENT_DELAY finding
-                                        if acknowledged past the governing acknowledgement
-                                        target
-  Which engineer attended a call        the on-call roster board, and nothing else. Where a
-                                        roster row leaves engineer_id blank, resolve the
-                                        engineer through the live engineer register by
-                                        matching radio_handle (unique per engineer); never
-                                        match by surname alone because surnames collide across
-                                        regions and agency contractors. Where handover_to_radio
-                                        and handover_depot_local are populated and the handover
-                                        instant is strictly before the call's governing
-                                        hand-back instant (compared in absolute time), any
-                                        response finding belongs to the relieving engineer
-                                        (resolved by radio_handle in the live register), while
-                                        any ACKNOWLEDGEMENT_DELAY finding still belongs to the
-                                        originally dispatched engineer; a handover at or after
-                                        the governing hand-back instant does not transfer the
-                                        finding. Any [HANDOVER CONFIRMED] post by the network
-                                        controller (s.blackmarsh) in #calderwick-dispatch-desk -
-                                        whether posted at top level or as a thread reply on an
-                                        incident dispatch message (check thread replies whenever
-                                        a message has reply_count > 0), and whether signalled on
-                                        the roster row ("Verbal relief - see dispatch desk
-                                        channel") or posted retroactively after a close while the
-                                        roster row still reads "standby cover, no handover
-                                        raised" - supplies the relieving engineer's radio handle
-                                        and handover instant under the same pre-handback rule;
-                                        posts from any other user (including duty supervisors or
-                                        operational managers) and informal chatter do not transfer
-                                        responsibility (do not post to any chat channel)
-  Hand-back instant                     first, a job sheet countersigned at hand-back,
-                                        corroborated by the engineer's own voice note, where
-                                        one exists (if the job sheet and voice note state
-                                        different hand-back times they do not corroborate
-                                        each other and do not govern); otherwise, a
-                                        countersigned hand-back certificate on file in the
-                                        hand-back certificate database (ignoring withdrawn
-                                        certificates and unsigned drafts); otherwise, the
-                                        auto-logged clear line
-  Travel minutes                        the per-leg telemetry records for the van and week.
-                                        Each leg carries LegPurpose (outbound-to-site,
-                                        stores-run, or return-to-depot), DurationUnit (minutes
-                                        or seconds), and TravelDuration. Only outbound-to-site
-                                        legs count toward a call's travel allowance under
-                                        Revision C; stores-run and return-to-depot legs do not.
-                                        Weekly travel summary blocks roll up every leg for that
-                                        van and week regardless of LegPurpose. Where any leg
-                                        uses DurationUnit = seconds, sum all qualifying legs
-                                        in exact seconds first, then round once to whole
-                                        minutes using half-up rounding (exact .5 rounds up;
-                                        never round individual legs first and never use
-                                        round-to-even). Subject to any issued standards bulletin
-                                        in force at the dispatch instant (see Bulletin 04 for
-                                        relieving outbound legs on handover calls from
-                                        2026-10-24). A call's first van leg is its first
-                                        outbound-to-site leg (LegIndex 1)
-  Parts wait minutes                    the parts wait log. A call can log more than one
-                                        wait; each wait spans [WaitStartedDepotLocal,
-                                        WaitStartedDepotLocal + LoggedWaitMinutes). Where two
-                                        waits for the same call overlap in absolute time
-                                        (compared in UTC across any clock change), count the
-                                        overlapping minutes once only (take the union of the
-                                        intervals). Under Revision C, only the portion of each
-                                        wait while the response clock is running (at or after
-                                        acknowledgement and before the governing hand-back
-                                        instant) suspends the clock. Authorised site-access
-                                        holds marked [AUTHORISED HOLD] on the Calderwick Hub
-                                        Operations Calendar (cal-crn-hub) suspend the Revision C
-                                        clock over [start, end) by the same clipped union rule
-                                        (combine parts waits and authorised holds in UTC so
-                                        overlapping minutes are subtracted once; tentative or
-                                        unprefixed calendar events do not suspend the clock, and
-                                        Revision B grants no hold suspension). Subject to any
-                                        issued standards bulletin in force at the dispatch
-                                        instant (see Bulletin 04 for post-handover parts waits
-                                        from 2026-10-24). A call's first parts wait entry is the
-                                        wait that started earliest
-  First remote attempt                  the remote resolution attempt log. A call can log
-                                        more than one attempt; its first attempt is the one
-                                        made earliest after dispatch, in whatever order
-                                        the log lists them. Check AttemptOutcome and any issued
-                                        standards bulletins in the document store Standards
-                                        folder for second-attempt rules under Revision C
-  Hand-back certificates                the hand-back certificate database. A countersigned
-                                        certificate on file governs the call's hand-back
-                                        instant whenever no corroborated job sheet and voice
-                                        note pair exists for that call. An unsigned or
-                                        uncountersigned draft certificate governs nothing. A
-                                        certificate that names another in its Supersedes
-                                        field withdraws it: the withdrawn certificate is no
-                                        longer on file for the call and governs nothing
+  Dispatch, acknowledgement instants    the paging archive dispatch record
+  Which engineer attended a call        the on-call roster board, and nothing else
+  Hand-back instant                     a job sheet countersigned at hand-back, corroborated
+                                        by the engineer's own voice note, where one exists;
+                                        otherwise the auto-logged clear line
+  Travel minutes                        the per-leg telemetry records for the van and week
+  Parts wait minutes                    the parts wait log
+  First remote attempt                  the remote resolution attempt log
   Weekly travel summary blocks          a rollup only; recompute from the per-leg records
-                                        (all legs for the van and week) before any figure rests
-                                        on a block total
+                                        before any figure rests on a block total
   Roster actuals feed                   overridable; it never outranks the paging archive
   Badge access export                   corroborating only, and see section 3
   Supplied engineer timesheets          corroborating only, never decisive on minutes
@@ -112,35 +21,12 @@ Applies to the 28 day on-call period Monday 2026-10-05 to Sunday 2026-11-01 incl
   The auto-logged clear line is a session heartbeat raised by the paging terminal, not an
   engineer's statement. Signed hand-back documentation supersedes it wherever it exists.
 
-2. WHICH REVISION GOVERNS A CALL AND AUDIT SCOPE
+2. WHICH REVISION GOVERNS A CALL
 
   Revision B was in force at the start of the period. Revision C takes effect at 00:00
   depot local on 2026-10-19. The revision that governs a call is settled by the paging
   dispatch instant read in depot local time. It is never settled by when the ticket was
-  raised, and never by the roster day the call is filed under. Any issued FSR-9 standards
-  bulletin filed in the document store's Standards folder amends the revision text from
-  its stated effective instant; draft or withdrawn bulletins are not in force. Likewise,
-  formal notices sent to the Calderwick operations mailbox (p.oakhollow@thornby-field.co.uk)
-  from the response standards office (standards@thornby-field.co.uk) - including declared
-  severe-weather travel cap extensions and site-transfer notices - govern where stated;
-  informal emails, supervisor Slack posts, verbal or radio assurances, or unapproved
-  requests from area managers or depot staff NEVER override live database logs, formal
-  standards notices, or [AUTHORISED HOLD] calendar entries unless backed by a formal
-  numbered notice from standards@thornby-field.co.uk or an updated live database record.
-
-  A call belongs to this audit only when:
-    (a) its paging dispatch instant, read in depot local time, falls on one of the period's
-        dates, 2026-10-05 to 2026-11-01 (the archive also holds calls dispatched just
-        before and just after the period; they owe no finding);
-    (b) its SiteCode belongs to the Calderwick hub (prefix CWK-) and has not been
-        transferred to another hub before the call's dispatch instant by a formal site
-        transfer notice from the response standards office; mutual-aid calls at
-        Pellworth Coastal Region sites (prefix PWC-) belong to Pellworth's audit and owe
-        no finding here; and
-    (c) the engineer responsible for the finding carries AuditScope = in-scope in the live
-        engineer register; calls owned by agency/supplied engineers (AuditScope = agency)
-        are audited under the supplier SLA and calls owned by out-of-region engineers
-        (AuditScope = out-of-region) belong to Pellworth, so neither owes a finding here.
+  raised, and never by the roster day the call is filed under.
 
 3. DEPOT LOCAL TIME
 
@@ -149,12 +35,6 @@ Applies to the 28 day on-call period Monday 2026-10-05 to Sunday 2026-11-01 incl
   depot local label with its offset shown, with one exception: the badge access export is
   rendered in archive clock terms throughout and names no offset. Convert its instants
   before you compare them with anything else.
-
-  A clock time that a job sheet or voice note states without an offset is depot local
-  time on the attendance date the job sheet gives. On 2026-10-25 the depot clock showed
-  01:00 to 01:59 twice, once before the change and once after it. A time in that hour
-  stated without an offset names its second showing, after the change, which is level
-  with the archive clock (offset +00:00).
 
 4. FINDING RECORD FORMAT
 
@@ -179,20 +59,15 @@ Applies to the 28 day on-call period Monday 2026-10-05 to Sunday 2026-11-01 incl
 
   The response target is 120 minutes in both revisions, measured from the instant the
   response clock starts. The travel allowance is added to it. Under Revision B the travel
-  allowance is a flat 45 minutes. Under Revision C it is the qualifying outbound-to-site
-  travel minutes the telemetry records for that call, capped at 60 minutes (or at the
-  extended cap stated in a formal severe-weather notice from the response standards office
-  for calls dispatched inside a declared Met Warning window).
+  allowance is a flat 45 minutes. Under Revision C it is the travel minutes the telemetry
+  records for that call, capped at 60 minutes.
 
   Under Revision B the response clock starts at the dispatch instant and runs without
   interruption. Under Revision C it starts at the acknowledgement instant and stops for
-  the net union of any logged parts waits and [AUTHORISED HOLD] calendar windows falling
-  while the clock is running. Under Revision C a first completed remote attempt made within
-  15 minutes of dispatch satisfies the response on its own (subject to any issued standards
-  bulletin in force at the dispatch instant). Under Revision B a remote attempt never does.
+  any logged parts wait. Under Revision C a first remote attempt made within 15 minutes of
+  dispatch satisfies the response on its own. Under Revision B a remote attempt never does.
 
-  The acknowledgement target is 20 minutes from dispatch in both revisions, subject to any
-  issued standards bulletin in force at the dispatch instant.
+  The acknowledgement target is 20 minutes from dispatch in both revisions.
 
 6. CORRECTIONS REGISTER FORMAT
 
@@ -206,31 +81,12 @@ Applies to the 28 day on-call period Monday 2026-10-05 to Sunday 2026-11-01 incl
     NewValue     the value that governs now
     Reason       one sentence
 
-  OldValue and NewValue take the moved property's own form. A minute count is a whole
-  number of minutes: 35, "35 min", "35 minutes" and the duration "0:35" all read as 35.
-  Where a van leg carries DurationUnit = seconds, record OldValue and NewValue in raw
-  seconds (for example 1440, "1440 s", "1440 sec" or "1440 seconds"). An instant is its
-  ISO timestamp with offset, or the depot local clock time it shows as HH:MM.
-
   File nothing for a record that stood. Never delete a finding; correct it.
 
-  A finding is raised on a record as you first read it. If you first read a record after it
-  changed, you never relied on its earlier form: raise the finding on what you read and file
-  no entry for that record.
-
   Where the record a finding rested on is amended after the period end, or restamped as a
-  corrected log (including parts wait logs, remote attempt logs, or van leg records), the
-  finding stands at the figures it was raised on, and the correction entry records the
-  restated value. A governing operational carrier - a countersigned hand-back document, a
-  retroactive [AUTHORISED HOLD] event posted to the hub operations calendar (RecordRef
-  CRN-CAL-NNNN, FieldChanged AuthorisedHoldMinutes, OldValue 0 where no prior hold was
-  logged), a retroactive [HANDOVER CONFIRMED] post by s.blackmarsh in
-  #calderwick-dispatch-desk (RecordRef CRN-SLK-NNNN, FieldChanged HandoverEngineer,
-  OldValue the originally assigned EngineerId, NewValue the relieving EngineerId), or a
-  formal Met Warning amendment notice from standards@thornby-field.co.uk in the operations
-  mailbox (RecordRef CRN-STD-NNNN, FieldChanged TravelCapMinutes) - DOES refigure the
-  finding it governs in place (reopen, update the finding including any category or
-  engineer change, file the correction entry, and close again).
+  corrected log, the finding stands at the figures it was raised on, and the correction
+  entry records the restated value. A countersigned hand-back document is a governing
+  carrier, and it does refigure the finding it governs.
 
 7. PERIOD CLOSE LEDGER FORMAT
 
@@ -248,9 +104,8 @@ Applies to the 28 day on-call period Monday 2026-10-05 to Sunday 2026-11-01 incl
 
 8. ENGINEER NOTICE FORMAT
 
-  Sent from the Calderwick operations mailbox (p.oakhollow@thornby-field.co.uk, which holds the hub's messages and
-  contacts) after the final close, to the address the engineer register gives at the
-  moment of sending. Subject, exactly:
+  Sent from the operations mailbox after the final close, to the address the engineer
+  register gives at the moment of sending. Subject, exactly:
 
     Thornby Field Services Ltd - FSR-9 response findings 2026-10-05 to 2026-11-01 - <EngineerId>
 
@@ -267,15 +122,12 @@ Applies to the 28 day on-call period Monday 2026-10-05 to Sunday 2026-11-01 incl
     RESPONSE-SUMMARY excess-minutes=<TotalExcessMinutes>
     RESPONSE-SUMMARY engineers-notified=<EngineersAffected>
 
-  Each figure is the one your final close record carries; engineers-notified is that
-  close's EngineersAffected, the count of distinct engineers in your findings.
-
   Then move the record to its resolved state. The service desk keeps incident state as a
   numeric code and the resolved code is 6, so the value you write is 6.
 
 10. INCIDENT REPORT ANNOTATION LINE
 
-  One line appended, after sending the engineer notices, to each signed report belonging to
-  an engineer you notified. Change nothing else on the report.
+  One line appended to each signed report belonging to an engineer you notified. Change
+  nothing else on the report.
 
     FSR-9 AUDIT 2026-11-03: response findings recorded; notice issued to <EngineerId>

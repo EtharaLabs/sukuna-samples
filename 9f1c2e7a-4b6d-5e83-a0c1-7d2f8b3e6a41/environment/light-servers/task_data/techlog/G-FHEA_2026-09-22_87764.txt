@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-87764    Aircraft G-FHEA    Crew 49130    Date 2026-09-22    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH636 | ABZ | EDI | 08:55 | 11:25 | 2:30
-2 | FH769 | EDI | ABZ | 11:55 | 14:35 | 2:40

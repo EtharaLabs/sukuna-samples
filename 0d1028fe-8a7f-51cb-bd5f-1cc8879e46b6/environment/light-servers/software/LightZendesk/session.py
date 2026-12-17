@@ -7,15 +7,7 @@ except ImportError:
     from software.LightZendesk.zendesk import ZendeskSession
 
 
-# Every login shares the server's one world for its lifetime: a session id is only a token bound to it, and
-# logout ends the token, never the world.
-_WORLD = None
-
-
 class LightZendeskSession:
     def __init__(self, os_cfg: Dict[str, str], seed=None):
-        global _WORLD
         self.session_id = f"session_{uuid()}"
-        if _WORLD is None:
-            _WORLD = ZendeskSession(os_cfg=os_cfg, seed=seed)
-        self.zendesk_session = _WORLD
+        self.zendesk_session = ZendeskSession(os_cfg=os_cfg, seed=seed)

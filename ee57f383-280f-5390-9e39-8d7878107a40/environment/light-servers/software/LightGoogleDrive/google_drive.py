@@ -27,11 +27,6 @@ def _to_bool(v) -> bool:
     return str(v).strip().lower() == "true"
 
 
-def _plain_name(name: str) -> bool:
-    """A Drive file name is a bare name: no path separator and no parent reference."""
-    return "/" not in name and "\\" not in name and ".." not in name
-
-
 class GoogleDriveSession:
     """Deterministic sandbox for the Google Drive mock, ported from the FastAPI service."""
 
@@ -176,10 +171,7 @@ class GoogleDriveSession:
         mime_type = row.get("mime_type") or "application/octet-stream"
         if mime_type not in _TEXT_MIMES and mime_type != "application/pdf":
             return {"status": "failed", "output": f"Unsupported mime type {mime_type}"}
-        base = (CORPUS_PATH / "file_blobs").resolve()
-        blob = (base / name).resolve()
-        if base not in blob.parents:
-            return {"status": "failed", "output": f"File {file_id} not found"}
+        blob = CORPUS_PATH / "file_blobs" / name
         if not blob.exists():
             return {"status": "failed", "output": f"File {file_id} not found"}
         try:
@@ -198,8 +190,6 @@ class GoogleDriveSession:
                     owner_email: str = "amelia@orbit-labs.com", size: int = 0) -> Dict[str, Any]:
         if parent_id and not any(f["id"] == parent_id for f in self.files):
             return {"status": "failed", "output": f"Parent {parent_id} not found"}
-        if not _plain_name(name):
-            return {"status": "failed", "output": f"Invalid file name {name!r}: a name cannot contain '/', '\\' or '..'"}
         now = self._now()
         new_file = {
             "id": f"file-{self.uuid()}",
@@ -229,8 +219,6 @@ class GoogleDriveSession:
                     starred: bool | None = None, trashed: bool | None = None) -> Dict[str, Any]:
         for f in self.files:
             if f["id"] == file_id:
-                if name is not None and not _plain_name(name):
-                    return {"status": "failed", "output": f"Invalid file name {name!r}: a name cannot contain '/', '\\' or '..'"}
                 if name is not None:
                     f["name"] = name
                 if parent_id is not None:

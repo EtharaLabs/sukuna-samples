@@ -1,7 +1,6 @@
 # The build context is an allowlist: only what Dockerfile and light-servers/Dockerfile copy.
 *
 !state_capture.py
-!requirements.lock
 !light-servers/
 **/__pycache__
 **/*.pyc

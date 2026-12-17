@@ -1,18 +1,15 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 49 of 90. Times are depot local with the offset shown.
-Entries on this page: 30. Entries in the period: 2700.
+Entries on this page: 29. Entries in the period: 2600.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
-2026-10-26T09:00:00+00:00  IN         BD-DRV-1314   BH70 DMG    KD-2610-058  Weighbridge lane
-2026-10-26T10:45:00+00:00  IN         BD-DRV-1335   MR74 HLC    KD-2610-085  North barrier
-2026-10-26T10:45:00+00:00  IN         BD-DRV-1377   XW72 CWH    KD-2610-139  North barrier
-2026-10-26T10:45:00+00:00  IN         BD-DRV-1419   HB70 XGM    KD-2610-193  North barrier
 2026-10-26T10:45:00+00:00  IN         BD-DRV-1461   FT73 FDF    KD-2610-247  North barrier
 2026-10-26T10:45:00+00:00  IN         BD-DRV-1503   PY71 ZNK    KD-2610-301  North barrier
 2026-10-26T10:45:00+00:00  IN         BD-DRV-1538   JF71 GVD    KD-2610-346  North barrier
 2026-10-26T10:45:00+00:00  IN         BD-DRV-1580   TK74 BFJ    KD-2610-400  North barrier
-2026-10-26T14:38:00+00:00  SHUNT      BD-DRV-1538   JF71 GVD    KD-2610-746  Yard gate
+2026-10-26T14:16:00+00:00  SHUNT      BD-DRV-1461   FT73 FDF    KD-2610-647  Yard gate
 2026-10-26T15:00:00+00:00  IN         BD-DRV-1307   XW72 CWH    KD-2610-049  North barrier
+2026-10-26T15:00:00+00:00  IN         BD-DRV-1314   BH70 DMG    KD-2610-058  Weighbridge lane
 2026-10-26T15:00:00+00:00  IN         BD-DRV-1321   FT73 FDF    KD-2610-067  North barrier
 2026-10-26T15:00:00+00:00  IN         BD-DRV-1328   JF71 GVD    KD-2610-076  Weighbridge lane
 2026-10-26T15:00:00+00:00  IN         BD-DRV-1342   DP72 WPN    KD-2610-094  North barrier
@@ -33,3 +30,5 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-26T15:00:00+00:00  IN         BD-DRV-1489   HB70 XGM    KD-2610-283  Weighbridge lane
 2026-10-26T15:00:00+00:00  IN         BD-DRV-1510   TK74 BFJ    KD-2610-310  North barrier
 2026-10-26T15:00:00+00:00  IN         BD-DRV-1517   XW72 CWH    KD-2610-319  Weighbridge lane
+2026-10-26T15:00:00+00:00  IN         BD-DRV-1524   BH70 DMG    KD-2610-328  North barrier
+2026-10-26T15:00:00+00:00  IN         BD-DRV-1531   FT73 FDF    KD-2610-337  Weighbridge lane

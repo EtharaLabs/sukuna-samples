@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-27645    Aircraft G-FHTC    Crew 41412    Date 2026-09-18    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH592 | ABZ | SYY | 05:30 | 06:33 | 1:03
-2 | FH497 | SYY | ABZ | 07:21 | 08:21 | 1:00
-3 | FH119 | ABZ | SOU | 09:05 | 10:12 | 1:07
-4 | FH565 | SOU | ABZ | 10:46 | 11:43 | 0:57

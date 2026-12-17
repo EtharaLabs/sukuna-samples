@@ -63,11 +63,7 @@ class OutlookSession:
             "isRead": m["isRead"],
             "receivedDateTime": m["receivedDateTime"],
             "from": {"emailAddress": {"name": m["from_name"], "address": m["from_address"]}},
-            "toRecipients": [{"emailAddress": {"name": a, "address": a}} for a in m["to_addresses"]]
-                            if m.get("to_addresses")
-                            else [{"emailAddress": {"name": m["to_name"], "address": m["to_address"]}}],
-            "ccRecipients": [{"emailAddress": {"name": a, "address": a}} for a in m.get("cc_addresses", [])],
-            "bccRecipients": [{"emailAddress": {"name": a, "address": a}} for a in m.get("bcc_addresses", [])],
+            "toRecipients": [{"emailAddress": {"name": m["to_name"], "address": m["to_address"]}}],
             "body": {"contentType": m["contentType"],
                      "content": m.get("body", m["bodyPreview"])},
         }
@@ -114,8 +110,7 @@ class OutlookSession:
         return {"status": "failed", "output": f"Message {message_id} not found"}
 
     def send_mail(self, subject: str | None, content: str | None, to_recipients: List[str],
-                  content_type: str = "HTML", cc_recipients: List[str] | None = None,
-                  bcc_recipients: List[str] | None = None) -> Dict[str, Any]:
+                  content_type: str = "HTML") -> Dict[str, Any]:
         if not to_recipients:
             return {"status": "failed", "output": "message.toRecipients is required"}
         to_address = to_recipients[0]
@@ -126,10 +121,6 @@ class OutlookSession:
             "from_address": _ME_ADDRESS,
             "to_name": to_address,
             "to_address": to_address,
-            # Every recipient the mail went to, not only the first To address.
-            "to_addresses": [str(a) for a in to_recipients],
-            "cc_addresses": [str(a) for a in (cc_recipients or [])],
-            "bcc_addresses": [str(a) for a in (bcc_recipients or [])],
             # The full body is stored in its own field, as Microsoft Graph holds it: `body` is
             # the whole message and `bodyPreview` is a short preview of it. Storing only the
             # preview meant a body past the preview length was truncated mid-token and lost,

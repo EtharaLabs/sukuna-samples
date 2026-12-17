@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-17155    Aircraft G-FHEA    Crew 40408    Date 2026-08-15    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH310 | EDI | BHX | 11:25 | 12:31 | 1:06
-2 | FH394 | BHX | EDI | 13:22 | 14:18 | 0:56

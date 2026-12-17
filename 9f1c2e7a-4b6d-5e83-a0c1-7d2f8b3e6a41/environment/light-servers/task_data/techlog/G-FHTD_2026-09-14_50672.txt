@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-50672    Aircraft G-FHTD    Crew 39558    Date 2026-09-14    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH624 | ABZ | BHX | 14:49 | 15:54 | 1:05
-2 | FH509 | BHX | ABZ | 16:42 | 17:35 | 0:53
-3 | FH218 | ABZ | BHX | 18:19 | 19:20 | 1:01
-4 | FH303 | BHX | ABZ | 20:09 | 21:13 | 1:04

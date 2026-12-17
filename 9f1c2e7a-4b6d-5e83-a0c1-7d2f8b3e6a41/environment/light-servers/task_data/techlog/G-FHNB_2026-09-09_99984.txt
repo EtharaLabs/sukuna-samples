@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-99984    Aircraft G-FHNB    Crew 41864    Date 2026-09-09    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH656 | ABZ | LSI | 05:39 | 06:57 | 1:18
-2 | FH720 | LSI | ABZ | 07:38 | 08:54 | 1:16
-3 | FH505 | ABZ | SYY | 09:38 | 10:48 | 1:10
-4 | FH628 | SYY | ABZ | 11:29 | 12:47 | 1:18

@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-11116    Aircraft G-FHED    Crew 43538    Date 2026-09-06    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH133 | EDI | KOI | 10:00 | 11:29 | 1:29
-2 | FH602 | KOI | EDI | 12:12 | 13:41 | 1:29

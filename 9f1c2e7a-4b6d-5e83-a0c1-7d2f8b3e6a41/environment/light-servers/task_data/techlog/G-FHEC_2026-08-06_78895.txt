@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-78895    Aircraft G-FHEC    Crew 40408    Date 2026-08-06    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH196 | EDI | SOU | 11:46 | 13:00 | 1:14
-2 | FH429 | SOU | EDI | 13:36 | 14:36 | 1:00

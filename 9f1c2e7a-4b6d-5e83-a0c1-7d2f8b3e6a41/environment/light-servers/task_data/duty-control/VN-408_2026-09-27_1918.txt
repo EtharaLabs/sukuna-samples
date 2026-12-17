@@ -1,4 +1,0 @@
-Duty control call log VN-408
-Logged 2026-09-27 20:18 base local
-
-Post-flight positioning. Oran Thain, staff number 45677, duty reference E9-0927-ABZ-899. Positioned from EDI to ABZ after on-blocks, arriving 2026-09-27 20:08 base local.

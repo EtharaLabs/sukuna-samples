@@ -8,7 +8,7 @@ WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
     sys.path.append(WORK_DIR)
 
-from software.utils import corpus_registry, cross_triggers
+from software.utils import corpus_registry
 from software.utils.core import OSConnector, DummyOSConnector, connect_os
 from software.utils.world_snapshot import restore_into, seed_mode, resolve_seed
 from software.utils.time import TimeMachine
@@ -96,7 +96,6 @@ class ConfluenceSession:
             self.os = connect_os(os_cfg)
 
     def get_session_dict(self):
-        cross_triggers.apply("LightConfluence", self)
         return {"pages": self.pages}
 
     # --- helpers -----------------------------------------------------------
@@ -131,7 +130,6 @@ class ConfluenceSession:
 
     # --- Spaces ------------------------------------------------------------
     def list_spaces(self, limit: int = 25) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         return {"status": "ok", "output": {
             "results": [dict(s) for s in self.spaces[:limit]],
             "size": min(len(self.spaces), limit),
@@ -139,7 +137,6 @@ class ConfluenceSession:
         }}
 
     def get_space(self, space_key: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         s = self._find_space(space_key)
         if not s:
             return {"status": "failed", "output": f"No space with key: {space_key}"}
@@ -147,7 +144,6 @@ class ConfluenceSession:
 
     # --- Content (pages) ---------------------------------------------------
     def list_content(self, type: str = "page", space_key: str | None = None, limit: int = 25) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         results = [p for p in self.pages if p["type"] == type]
         if space_key:
             results = [p for p in results if p["space_key"] == space_key]
@@ -155,7 +151,6 @@ class ConfluenceSession:
         return {"status": "ok", "output": {"results": views, "size": len(views), "_links": {"base": self.BASE}}}
 
     def get_content(self, content_id: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         p = self._find_page(content_id)
         if not p:
             return {"status": "failed", "output": f"No content with id: {content_id}"}
@@ -184,7 +179,6 @@ class ConfluenceSession:
 
     def update_content(self, content_id: str, title: str | None = None, body: str | None = None,
                        version_number: int | None = None) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         page = self._find_page(content_id)
         if not page:
             return {"status": "failed", "output": f"No content with id: {content_id}"}
@@ -199,7 +193,6 @@ class ConfluenceSession:
         return {"status": "ok", "output": self._content_view(page)}
 
     def list_child_pages(self, content_id: str, limit: int = 25) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         if not self._find_page(content_id):
             return {"status": "failed", "output": f"No content with id: {content_id}"}
         children = [p for p in self.pages if p["parent_id"] == content_id and p["type"] == "page"]
@@ -207,7 +200,6 @@ class ConfluenceSession:
         return {"status": "ok", "output": {"results": views, "size": len(views), "_links": {"base": self.BASE}}}
 
     def list_labels(self, content_id: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         if not self._find_page(content_id):
             return {"status": "failed", "output": f"No content with id: {content_id}"}
         labels = [
@@ -217,7 +209,6 @@ class ConfluenceSession:
         return {"status": "ok", "output": {"results": labels, "size": len(labels)}}
 
     def list_comments(self, content_id: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         if not self._find_page(content_id):
             return {"status": "failed", "output": f"No content with id: {content_id}"}
         comments = [
@@ -234,7 +225,6 @@ class ConfluenceSession:
 
     # --- Search (simplified CQL) -------------------------------------------
     def search_content(self, cql: str) -> Dict[str, Any]:
-        cross_triggers.apply("LightConfluence", self)
         if not cql:
             return {"status": "failed", "output": "cql parameter is required"}
         results = list(self.pages)

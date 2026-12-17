@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-25278    Aircraft G-FHEA    Crew 39638    Date 2026-09-16    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH261 | ABZ | MAN | 15:10 | 18:52 | 3:42
-2 | FH407 | MAN | ABZ | 19:22 | 23:05 | 3:43

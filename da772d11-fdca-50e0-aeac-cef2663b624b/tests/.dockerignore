@@ -1,10 +1,5 @@
-*
-!claims_lib.py
-!ctrf_pytest_plugin.py
-!old_env.json
-!oracle.json
-!reward
-!test.sh
-!test_outputs.py
-!test_weights.json
-!.*.sh
+**/__pycache__
+**/*.pyc
+**/.DS_Store
+Dockerfile
+docker-compose.yaml

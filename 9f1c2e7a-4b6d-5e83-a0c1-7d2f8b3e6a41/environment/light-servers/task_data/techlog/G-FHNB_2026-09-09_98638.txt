@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-98638    Aircraft G-FHNB    Crew 48537    Date 2026-09-09    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH742 | ABZ | BHX | 05:25 | 06:22 | 0:57
-2 | FH439 | BHX | ABZ | 06:54 | 07:58 | 1:04
-3 | FH334 | ABZ | NCL | 08:39 | 09:45 | 1:06
-4 | FH431 | NCL | ABZ | 10:37 | 11:40 | 1:03

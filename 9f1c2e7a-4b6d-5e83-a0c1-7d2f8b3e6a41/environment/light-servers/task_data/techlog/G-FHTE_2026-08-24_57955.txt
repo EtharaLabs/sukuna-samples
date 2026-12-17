@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-57955    Aircraft G-FHTE    Crew 48325    Date 2026-08-24    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH789 | ABZ | KOI | 12:53 | 14:21 | 1:28
-2 | FH106 | KOI | ABZ | 15:14 | 16:44 | 1:30
-3 | FH914 | ABZ | SOU | 17:42 | 19:09 | 1:27
-4 | FH740 | SOU | ABZ | 19:50 | 21:11 | 1:21

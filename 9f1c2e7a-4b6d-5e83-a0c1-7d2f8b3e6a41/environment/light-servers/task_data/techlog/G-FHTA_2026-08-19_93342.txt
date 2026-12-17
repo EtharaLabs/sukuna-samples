@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-93342    Aircraft G-FHTA    Crew 33641    Date 2026-08-19    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH951 | ABZ | NCL | 14:46 | 15:52 | 1:06
-2 | FH870 | NCL | ABZ | 16:51 | 17:56 | 1:05

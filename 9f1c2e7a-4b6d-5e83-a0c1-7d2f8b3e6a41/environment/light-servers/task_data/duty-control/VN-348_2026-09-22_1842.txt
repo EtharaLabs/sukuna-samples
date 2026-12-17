@@ -1,4 +1,0 @@
-Duty control call log VN-348
-Logged 2026-09-22 19:42 base local
-
-Post-flight positioning. Sorcha Cheyne, staff number 44873, duty reference E9-0922-ABZ-459. Positioned from EDI to ABZ after on-blocks, arriving 2026-09-22 22:07 base local.

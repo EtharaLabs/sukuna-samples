@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-89238    Aircraft G-FHNC    Crew 38536    Date 2026-08-29    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH855 | ABZ | MAN | 07:35 | 08:36 | 1:01
-2 | FH256 | MAN | ABZ | 09:15 | 10:24 | 1:09

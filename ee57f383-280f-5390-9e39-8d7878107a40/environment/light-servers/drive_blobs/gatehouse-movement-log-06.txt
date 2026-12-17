@@ -1,12 +1,15 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 6 of 90. Times are depot local with the offset shown.
-Entries on this page: 30. Entries in the period: 2700.
+Entries on this page: 29. Entries in the period: 2600.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
+2026-10-13T10:45:00+01:00  IN         BD-DRV-1412   ZD74 VYP    KD-1310-184  North barrier
+2026-10-13T10:45:00+01:00  IN         BD-DRV-1454   KJ72 PJV    KD-1310-238  North barrier
 2026-10-13T10:45:00+01:00  IN         BD-DRV-1496   HB70 XGM    KD-1310-292  North barrier
 2026-10-13T10:45:00+01:00  IN         BD-DRV-1531   NV70 RZT    KD-1310-337  North barrier
 2026-10-13T10:45:00+01:00  IN         BD-DRV-1573   LM73 YXL    KD-1310-391  North barrier
-2026-10-13T14:28:00+01:00  SHUNT      BD-DRV-1496   HB70 XGM    KD-1310-692  Yard gate
+2026-10-13T14:00:00+01:00  SHUNT      BD-DRV-1531   NV70 RZT    KD-1310-737  Yard gate
+2026-10-13T14:04:00+01:00  SHUNT      BD-DRV-1412   ZD74 VYP    KD-1310-584  Yard gate
 2026-10-13T15:00:00+01:00  IN         BD-DRV-1300   CL71 MBX    KD-1310-040  North barrier
 2026-10-13T15:00:00+01:00  IN         BD-DRV-1307   GX74 NSW    KD-1310-049  Weighbridge lane
 2026-10-13T15:00:00+01:00  IN         BD-DRV-1314   KJ72 PJV    KD-1310-058  North barrier
@@ -29,7 +32,3 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-13T15:00:00+01:00  IN         BD-DRV-1482   ZD74 VYP    KD-1310-274  Weighbridge lane
 2026-10-13T15:00:00+01:00  IN         BD-DRV-1503   LM73 YXL    KD-1310-301  North barrier
 2026-10-13T15:00:00+01:00  IN         BD-DRV-1510   CL71 MBX    KD-1310-310  Weighbridge lane
-2026-10-13T15:00:00+01:00  IN         BD-DRV-1517   GX74 NSW    KD-1310-319  North barrier
-2026-10-13T15:00:00+01:00  IN         BD-DRV-1524   KJ72 PJV    KD-1310-328  Weighbridge lane
-2026-10-13T15:00:00+01:00  IN         BD-DRV-1545   WS71 THR    KD-1310-355  North barrier
-2026-10-13T15:00:00+01:00  IN         BD-DRV-1552   ZD74 VYP    KD-1310-364  Weighbridge lane

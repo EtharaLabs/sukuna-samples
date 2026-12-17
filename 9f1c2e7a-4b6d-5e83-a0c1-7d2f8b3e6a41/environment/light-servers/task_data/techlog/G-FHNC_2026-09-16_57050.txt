@@ -1,8 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-57050    Aircraft G-FHNC    Crew 48537    Date 2026-09-16    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH289 | ABZ | SYY | 09:48 | 10:59 | 1:11
-2 | FH487 | SYY | ABZ | 11:38 | 12:45 | 1:07
-3 | FH660 | ABZ | SYY | 13:31 | 14:36 | 1:05
-4 | FH232 | SYY | ABZ | 15:11 | 16:10 | 0:59

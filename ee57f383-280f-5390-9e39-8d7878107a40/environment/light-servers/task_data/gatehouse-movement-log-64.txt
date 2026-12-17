@@ -1,18 +1,8 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 64 of 90. Times are depot local with the offset shown.
-Entries on this page: 30. Entries in the period: 2700.
+Entries on this page: 29. Entries in the period: 2600.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
-2026-10-31T05:00:00+00:00  OUT        BD-DRV-1573   WS71 THR    KD-3110-391  Weighbridge lane
-2026-10-31T05:25:00+00:00  SHUNT      BD-DRV-1587   DP72 WPN    KD-3110-409  Yard gate
-2026-10-31T05:26:00+00:00  SHUNT      BD-DRV-1440   ZD74 VYP    KD-3110-220  Yard gate
-2026-10-31T05:27:00+00:00  SHUNT      BD-DRV-1300   ZD74 VYP    KD-3110-040  Yard gate
-2026-10-31T06:00:00+00:00  OUT        BD-DRV-1300   ZD74 VYP    KD-3110-040  Weighbridge lane
-2026-10-31T06:00:00+00:00  OUT        BD-DRV-1307   DP72 WPN    KD-3110-049  North barrier
-2026-10-31T06:00:00+00:00  OUT        BD-DRV-1321   LM73 YXL    KD-3110-067  North barrier
-2026-10-31T06:00:00+00:00  OUT        BD-DRV-1328   CL71 MBX    KD-3110-076  Weighbridge lane
-2026-10-31T06:00:00+00:00  OUT        BD-DRV-1335   GX74 NSW    KD-3110-085  North barrier
-2026-10-31T06:00:00+00:00  OUT        BD-DRV-1342   KJ72 PJV    KD-3110-094  Weighbridge lane
 2026-10-31T06:00:00+00:00  OUT        BD-DRV-1349   NV70 RZT    KD-3110-103  North barrier
 2026-10-31T06:00:00+00:00  OUT        BD-DRV-1356   SG73 SRS    KD-3110-112  North barrier
 2026-10-31T06:00:00+00:00  OUT        BD-DRV-1370   ZD74 VYP    KD-3110-130  Weighbridge lane
@@ -33,3 +23,12 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-31T06:00:00+00:00  OUT        BD-DRV-1489   NV70 RZT    KD-3110-283  Weighbridge lane
 2026-10-31T06:00:00+00:00  OUT        BD-DRV-1496   SG73 SRS    KD-3110-292  North barrier
 2026-10-31T06:00:00+00:00  OUT        BD-DRV-1503   WS71 THR    KD-3110-301  Weighbridge lane
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1517   DP72 WPN    KD-3110-319  North barrier
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1524   HB70 XGM    KD-3110-328  North barrier
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1531   LM73 YXL    KD-3110-337  Weighbridge lane
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1538   CL71 MBX    KD-3110-346  North barrier
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1545   GX74 NSW    KD-3110-355  Weighbridge lane
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1552   KJ72 PJV    KD-3110-364  North barrier
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1566   SG73 SRS    KD-3110-382  North barrier
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1573   WS71 THR    KD-3110-391  Weighbridge lane
+2026-10-31T06:00:00+00:00  OUT        BD-DRV-1580   ZD74 VYP    KD-3110-400  North barrier

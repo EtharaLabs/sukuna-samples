@@ -1,7 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-15790    Aircraft G-FHTF    Crew 41412    Date 2026-09-02    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH395 | ABZ | MAN | 14:09 | 15:13 | 1:04
-2 | FH230 | MAN | ABZ | 16:01 | 17:04 | 1:03
-3 | FH330 | ABZ | NCL | 17:59 | 19:10 | 1:11

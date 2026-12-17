@@ -1,8 +1,11 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 10 of 90. Times are depot local with the offset shown.
-Entries on this page: 30. Entries in the period: 2700.
+Entries on this page: 29. Entries in the period: 2600.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
+2026-10-14T15:00:00+01:00  IN         BD-DRV-1426   JF71 GVD    KD-1410-202  North barrier
+2026-10-14T15:00:00+01:00  IN         BD-DRV-1440   DP72 WPN    KD-1410-220  Weighbridge lane
+2026-10-14T15:00:00+01:00  IN         BD-DRV-1454   LM73 YXL    KD-1410-238  North barrier
 2026-10-14T15:00:00+01:00  IN         BD-DRV-1461   PY71 ZNK    KD-1410-247  Weighbridge lane
 2026-10-14T15:00:00+01:00  IN         BD-DRV-1468   TK74 BFJ    KD-1410-256  North barrier
 2026-10-14T15:00:00+01:00  IN         BD-DRV-1475   XW72 CWH    KD-1410-265  Weighbridge lane
@@ -16,9 +19,6 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-14T15:00:00+01:00  IN         BD-DRV-1559   FT73 FDF    KD-1410-373  Weighbridge lane
 2026-10-14T15:00:00+01:00  IN         BD-DRV-1573   MR74 HLC    KD-1410-391  North barrier
 2026-10-14T15:00:00+01:00  IN         BD-DRV-1587   HB70 XGM    KD-1410-409  Weighbridge lane
-2026-10-14T15:00:00+01:00  IN         BD-DRV-1594   LM73 YXL    KD-1410-418  Weighbridge lane
-2026-10-14T15:00:00+01:00  IN         BD-DRV-1601   PY71 ZNK    KD-1410-427  North barrier
-2026-10-14T15:00:00+01:00  IN         BD-DRV-1608   TK74 BFJ    KD-1410-436  North barrier
 2026-10-14T15:00:00+01:00  OUT        BD-DRV-1321   PY71 ZNK    KD-1410-467  Weighbridge lane
 2026-10-14T15:00:00+01:00  OUT        BD-DRV-1363   MR74 HLC    KD-1410-521  Weighbridge lane
 2026-10-14T15:00:00+01:00  OUT        BD-DRV-1405   XW72 CWH    KD-1410-575  Weighbridge lane
@@ -32,4 +32,3 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-14T20:00:00+01:00  IN         BD-DRV-1447   HB70 XGM    KD-1410-629  Weighbridge lane
 2026-10-14T20:00:00+01:00  IN         BD-DRV-1489   FT73 FDF    KD-1410-683  Weighbridge lane
 2026-10-14T20:00:00+01:00  IN         BD-DRV-1524   LM73 YXL    KD-1410-728  Weighbridge lane
-2026-10-14T20:00:00+01:00  IN         BD-DRV-1566   JF71 GVD    KD-1410-782  Weighbridge lane

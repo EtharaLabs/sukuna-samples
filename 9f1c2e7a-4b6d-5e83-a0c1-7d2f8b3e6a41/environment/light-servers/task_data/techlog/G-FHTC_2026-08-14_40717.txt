@@ -1,6 +1,0 @@
-FERNHOLLOW AIR TECHNICAL LOG
-Page TL-40717    Aircraft G-FHTC    Crew 41412    Date 2026-08-14    Times UTC
-
-Sector | Flight | From | To | Off-blocks | On-blocks | Block
-1 | FH569 | ABZ | BHX | 14:10 | 15:16 | 1:06
-2 | FH625 | BHX | ABZ | 16:01 | 17:10 | 1:09

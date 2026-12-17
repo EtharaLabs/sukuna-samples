@@ -1,16 +1,8 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 86 of 90. Times are depot local with the offset shown.
-Entries on this page: 30. Entries in the period: 2700.
+Entries on this page: 29. Entries in the period: 2600.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1356   BH70 DMG    KD-0711-112  Weighbridge lane
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1370   JF71 GVD    KD-0711-130  North barrier
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1377   MR74 HLC    KD-0711-139  Weighbridge lane
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1384   DP72 WPN    KD-0711-148  North barrier
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1391   HB70 XGM    KD-0711-157  Weighbridge lane
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1398   LM73 YXL    KD-0711-166  North barrier
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1405   PY71 ZNK    KD-0711-175  Weighbridge lane
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1419   XW72 CWH    KD-0711-193  North barrier
 2026-11-07T06:00:00+00:00  OUT        BD-DRV-1426   BH70 DMG    KD-0711-202  Weighbridge lane
 2026-11-07T06:00:00+00:00  OUT        BD-DRV-1433   FT73 FDF    KD-0711-211  North barrier
 2026-11-07T06:00:00+00:00  OUT        BD-DRV-1440   JF71 GVD    KD-0711-220  Weighbridge lane
@@ -32,4 +24,11 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-11-07T06:00:00+00:00  OUT        BD-DRV-1573   FT73 FDF    KD-0711-391  Weighbridge lane
 2026-11-07T06:00:00+00:00  OUT        BD-DRV-1580   JF71 GVD    KD-0711-400  North barrier
 2026-11-07T06:00:00+00:00  OUT        BD-DRV-1587   MR74 HLC    KD-0711-409  Weighbridge lane
-2026-11-07T06:00:00+00:00  OUT        BD-DRV-1594   DP72 WPN    KD-0711-418  North barrier
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1300   JF71 GVD    KD-0711-040  North barrier
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1307   MR74 HLC    KD-0711-049  Weighbridge lane
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1321   HB70 XGM    KD-0711-067  North barrier
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1328   LM73 YXL    KD-0711-076  Weighbridge lane
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1335   PY71 ZNK    KD-0711-085  North barrier
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1342   TK74 BFJ    KD-0711-094  Weighbridge lane
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1349   XW72 CWH    KD-0711-103  North barrier
+2026-11-07T15:00:00+00:00  IN         BD-DRV-1356   BH70 DMG    KD-0711-112  Weighbridge lane

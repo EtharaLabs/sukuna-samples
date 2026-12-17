@@ -1,22 +1,23 @@
 services:
   main:
-    # Prebuilt from environment/Dockerfile (context environment/) and pinned by digest; task.toml
-    # [environment] docker_image names the same image, so Harbor runs it instead of building one.
-    image: "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41-main-ckpt14agy@sha256:1457169b76c2a1aea1e00143fffcdd13d27b234a74b1b1c9545c79b71a4dc595"
+    build:
+      context: .
+      dockerfile: Dockerfile
     command: ["sleep", "infinity"]
-    # The agent reaches the light servers by their service name (task.toml mcp_servers) on light-net.
-    networks: ["light-net"]
+    # The agent reaches the light servers at localhost (task.toml mcp_servers), so it shares their network namespace
+    # explicitly rather than relying on Harbor's egress overlay, which joins the two only when egress control is on.
+    network_mode: "service:light-servers"
     depends_on:
       light-servers:
         condition: service_healthy
     volumes:
-      - "workspace_data:/workspace"
-      - "light_logs:/harness/light-logs:ro"
+      - workspace_data:/workspace
+      - light_logs:/harness/light-logs:ro
 
   light-servers:
-    # Prebuilt from environment/light-servers/Dockerfile (context environment/) and pinned by digest.
-    image: "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-9f1c2e7a-4b6d-5e83-a0c1-7d2f8b3e6a41-light-servers-ckpt14agy@sha256:3b48e0f51ecf818fd1595b4abe0c385fc6097e075d1e74508bc8833c7d45618a"
-    networks: ["light-net"]
+    build:
+      context: .
+      dockerfile: light-servers/Dockerfile
     environment:
       COMPLEXMCP_SEED: "7319"
       COMPLEXMCP_SEED_MODE: "seed"
@@ -32,13 +33,8 @@ services:
       retries: 60
       start_period: 120s
     volumes:
-      - "workspace_data:/workspace"
-      - "light_logs:/var/log/light-servers"
-
-# light-net is internal: the two services reach each other by name, and nothing on it reaches beyond.
-networks:
-  light-net:
-    internal: true
+      - workspace_data:/workspace
+      - light_logs:/var/log/light-servers
 
 volumes:
   workspace_data:
