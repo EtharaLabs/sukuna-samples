@@ -42,6 +42,6 @@ each of the five figures in kilograms. A decant moves stock between tubs and is 
 of it into other tubs, less its posted draws, less its write-offs. Its shortfall is the expected net less its net
 stores count.
 
-4.3 A tub whose shortfall is more than 2 kg cannot be accounted for, and is presumed to have gone into every blend made
-in the blend room between its first and last posted draw whose recipe uses the tub's ingredient. Each such blend is
-implicated under 2.3 and implicates further runs in turn.
+4.3 A tub whose shortfall is more than 2 kg cannot be accounted for, and is presumed to have gone into every blend
+whose recipe uses the tub's ingredient and whose start in the blend room lies between the tub's first and last posted
+draw, both included. Each such blend is implicated under 2.3 and implicates further runs in turn.

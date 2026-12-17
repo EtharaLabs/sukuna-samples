@@ -1,4 +1,5 @@
 import random
+import re
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
@@ -22,6 +23,150 @@ _FALSE_TOKENS = {"false", "0", "no"}
 
 def _strict_int(v) -> int:
     return int(str(v).strip())
+
+
+# JQL: field = / != value, field [NOT] IN (values), AND, OR, NOT, parentheses and ORDER BY over
+# the fields below; values compare case-insensitively, quoted or bare. Anything else is refused
+# with the clause named, never silently dropped.
+_JQL_FIELDS = {"project": "project_key", "status": "status", "key": "key", "issuekey": "key",
+               "assignee": "assignee", "issuetype": "issue_type", "type": "issue_type",
+               "priority": "priority", "reporter": "reporter"}
+_JQL_ORDER_FIELDS = dict(_JQL_FIELDS, created="created", updated="updated")
+_JQL_TOKEN = re.compile(r'\s*(?:(!=|=|\(|\)|,)|"((?:[^"\\]|\\.)*)"|\'((?:[^\'\\]|\\.)*)\'|([^\s(),=!"\']+))')
+
+
+class _UnsupportedJql(Exception):
+    pass
+
+
+def _jql_tokens(jql: str) -> list:
+    tokens, pos, jql = [], 0, jql.strip()
+    while pos < len(jql):
+        m = _JQL_TOKEN.match(jql, pos)
+        if not m:
+            raise _UnsupportedJql(jql[pos:].strip())
+        pos = m.end()
+        sym, dq, sq, word = m.groups()
+        if sym:
+            tokens.append(("sym", sym))
+        elif word is not None:
+            tokens.append(("word", word))
+        else:
+            tokens.append(("str", re.sub(r"\\(.)", r"\1", dq if dq is not None else sq)))
+    return tokens
+
+
+def _jql_compile(jql: str):
+    """(predicate over an issue, [(field, descending)]) for a JQL string, or _UnsupportedJql."""
+    toks = _jql_tokens(jql or "")
+    pos = 0
+
+    def is_word(*words):
+        return pos < len(toks) and toks[pos][0] == "word" and toks[pos][1].upper() in words
+
+    def is_sym(sym):
+        return pos < len(toks) and toks[pos] == ("sym", sym)
+
+    def take():
+        nonlocal pos
+        pos += 1
+        return toks[pos - 1]
+
+    def refuse(start):
+        end = start + 1
+        while end < len(toks) and not (toks[end][0] == "word" and toks[end][1].upper() in ("AND", "OR", "ORDER")) \
+                and toks[end] != ("sym", ")"):
+            end += 1
+        text = " ".join('"%s"' % v if k == "str" else v for k, v in toks[start:max(end, start + 1)])
+        raise _UnsupportedJql(text)
+
+    def value(start):
+        if pos < len(toks) and (toks[pos][0] == "str"
+                                or toks[pos][0] == "word" and not is_word("AND", "OR", "ORDER", "IN", "NOT")):
+            return take()[1].lower()
+        refuse(start)
+
+    def cell(issue, field):
+        return str(issue.get(field) or "").lower()
+
+    def clause():
+        start = pos
+        if is_sym("("):
+            take()
+            pred = disjunction()
+            if not is_sym(")"):
+                refuse(start)
+            take()
+            return pred
+        if is_word("NOT"):
+            take()
+            inner = clause()
+            return lambda issue: not inner(issue)
+        if pos >= len(toks) or toks[pos][0] == "sym":
+            refuse(start)
+        field = _JQL_FIELDS.get(take()[1].lower())
+        if field is None:
+            refuse(start)
+        if is_sym("=") or is_sym("!="):
+            negate = take()[1] == "!="
+            want = value(start)
+            return lambda issue: (cell(issue, field) == want) != negate
+        negate = is_word("NOT")
+        if negate:
+            take()
+        if not is_word("IN"):
+            refuse(start)
+        take()
+        if not is_sym("("):
+            refuse(start)
+        take()
+        wanted = {value(start)}
+        while is_sym(","):
+            take()
+            wanted.add(value(start))
+        if not is_sym(")"):
+            refuse(start)
+        take()
+        return lambda issue: (cell(issue, field) in wanted) != negate
+
+    def conjunction():
+        preds = [clause()]
+        while is_word("AND"):
+            take()
+            preds.append(clause())
+        return lambda issue: all(p(issue) for p in preds)
+
+    def disjunction():
+        preds = [conjunction()]
+        while is_word("OR"):
+            take()
+            preds.append(conjunction())
+        return lambda issue: any(p(issue) for p in preds)
+
+    pred = (lambda issue: True) if not toks or is_word("ORDER") else disjunction()
+    order = []
+    if is_word("ORDER"):
+        start = pos
+        take()
+        if not is_word("BY"):
+            refuse(start)
+        take()
+        while True:
+            if pos >= len(toks) or toks[pos][0] != "word":
+                refuse(start)
+            field = _JQL_ORDER_FIELDS.get(take()[1].lower())
+            if field is None:
+                refuse(start)
+            descending = is_word("DESC")
+            if descending or is_word("ASC"):
+                take()
+            order.append((field, descending))
+            if not is_sym(","):
+                break
+            take()
+    if pos < len(toks):
+        refuse(pos)
+    return pred, order
 
 
 def _strict_bool(v) -> bool:
@@ -254,25 +399,13 @@ class JiraSession:
         return {"status": "failed", "output": f"Issue {issue_key} does not exist"}
 
     def search(self, jql: str | None = None, max_results: int = 50) -> Dict[str, Any]:
-        results = list(self.issues)
-        project = None
-        status = None
-        if jql:
-            for clause in jql.split("AND"):
-                clause = clause.strip()
-                if "=" not in clause:
-                    continue
-                field, _, value = clause.partition("=")
-                field = field.strip().lower()
-                value = value.strip().strip('"').strip("'")
-                if field == "project":
-                    project = value
-                elif field == "status":
-                    status = value
-        if project:
-            results = [i for i in results if i["project_key"] == project]
-        if status:
-            results = [i for i in results if i["status"].lower() == status.lower()]
+        try:
+            pred, order = _jql_compile(jql or "")
+        except _UnsupportedJql as exc:
+            return {"status": "failed", "output": f"unsupported JQL: {exc}"}
+        results = [i for i in self.issues if pred(i)]
+        for field, descending in reversed(order):
+            results.sort(key=lambda i: str(i.get(field) or "").lower(), reverse=descending)
         results = results[:max_results]
         return {"status": "ok", "output": {
             "expand": "schema,names",

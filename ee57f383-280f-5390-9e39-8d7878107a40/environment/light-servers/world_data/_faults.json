@@ -9,6 +9,6 @@
  },
  "truncation": {
   "database": "db-kd-driver-register",
-  "rows_hidden": 3
+  "rows_hidden": 5
  }
 }

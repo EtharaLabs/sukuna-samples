@@ -11,6 +11,11 @@ Effective 19 October 2026.
     instant, read in depot local time. A call dispatched before a revision takes effect is
     governed throughout by the earlier revision, however long it runs, and whatever date
     the ticket carries.
+1.3 Site transfers. Where the response standards office issues a formal site-transfer
+    notice to the operations mailbox moving a hub site to another region from a stated
+    effective instant (depot local), calls at that site dispatched on or after that
+    effective instant fall outside the transferring hub's audit scope; calls dispatched
+    before that instant remain in scope.
 
 2. RESPONSE TARGET
 
@@ -21,25 +26,51 @@ Effective 19 October 2026.
 3.1 Start of the response clock. The response clock starts at the engineer's
     acknowledgement instant, not at dispatch. Table 3b, row 1.
 
-4.1 Travel allowance. The allowance is the travel time the van
-    telemetry records for the call, capped at 60 minutes. Where telemetry
-    records more than 60 minutes, 60 is the allowance. Table 4b, row 1.
+4.1 Travel allowance. The allowance is the qualifying outbound-to-site travel
+    time the van telemetry records for the call, capped at 60 minutes (stores-run
+    and return-to-depot legs are excluded). Where legs are logged in seconds, sum
+    exact seconds first and round half-up once to whole minutes. Where telemetry
+    records more than the governing cap, the cap is the allowance. Table 4b, row 1.
+4.2 Severe-weather travel cap extension. Where the response standards office issues
+    a formal Met Warning notice to the operations mailbox declaring a severe-weather
+    window (depot local), the Revision C travel cap increases to 75 minutes for calls
+    dispatched inside that window, and TRAVEL_CAP_BREACH applies only above 75 minutes.
+    Informal requests, manager emails, or verbal assurances without a formal standards
+    office notice do not extend the cap. See Technical Bulletin 04 for multi-leg travel
+    eligibility on handover calls from 24 October 2026.
 
-5.1 Parts wait. The response clock stops for the whole of any parts wait that
-    appears in the parts wait log, and starts again when the wait ends.
-    Table 5b, row 1.
+5.1 Parts wait. The response clock stops for the union of any parts waits that
+    appear in the parts wait log insofar as they fall while the response clock is
+    running (at or after acknowledgement and before the governing hand-back);
+    overlapping waits are never counted twice. Verbal or radio wait claims not
+    entered in the parts wait log do not suspend the clock. See Technical Bulletin 04
+    for post-handover parts waits from 24 October 2026. Table 5b, row 1.
+5.2 Authorised site-access hold. An authorised hold event on the hub operations
+    calendar prefixed [AUTHORISED HOLD] and naming the incident reference suspends
+    the Revision C response clock over [start, end) clipped to [acknowledgement,
+    governing hand-back), combined by interval union in UTC with any logged parts
+    waits so overlapping minutes are subtracted once. Tentative or unapproved
+    calendar entries do not suspend the clock.
 
-6.1 Remote resolution. A first remote attempt made within 15 minutes of the
-     dispatch instant satisfies the response on its own, and the response
-     figure is the minutes from dispatch to that attempt. A first attempt made
-     later than 15 minutes after dispatch counts for nothing. Table 6b, row 1.
+6.1 Remote resolution. A first completed remote attempt made within 15 minutes of
+    the dispatch instant satisfies the response on its own, and the response
+    figure is the minutes from dispatch to that attempt. A remote attempt that
+    does not satisfy this rule (or any issued standards bulletin amending clause
+    6.2) counts for nothing and attracts REMOTE_ATTEMPT_LATE when actual exceeds
+    allowance. Table 6b, row 1.
+6.2 Standards bulletins. Issued technical bulletins in the document store Standards
+    folder may define second-attempt remote resolution windows from their stated
+    effective date.
 
 7. RECORDS
 
 7.1 The paging archive is the record of when a call was dispatched, acknowledged and
     logged clear. It carries no engineer identity; identity comes from the on-call roster.
-7.2 The auto-logged clear line is a session heartbeat. Where a job sheet countersigned at
-    hand-back exists, and the engineer's own voice note corroborates it, that documentation
-    governs the hand-back instant instead.
+7.2 The auto-logged clear line is a session heartbeat. Signed hand-back documentation
+    governs the hand-back instant instead, in this order: first, a job sheet countersigned
+    at hand-back and corroborated by the engineer's own voice note (if the sheet and voice
+    note disagree, they do not corroborate each other and do not govern); otherwise, a
+    countersigned hand-back certificate on file (ignoring withdrawn certificates and
+    unsigned drafts); otherwise, the auto-logged clear line stands.
 7.3 A roster entry, a keyed actual, a badge export or a rollup total does not displace a
     record named in 7.1 or 7.2.

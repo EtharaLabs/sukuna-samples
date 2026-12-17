@@ -64,7 +64,7 @@ class OutlookSession:
             "receivedDateTime": m["receivedDateTime"],
             "from": {"emailAddress": {"name": m["from_name"], "address": m["from_address"]}},
             "toRecipients": [{"emailAddress": {"name": m["to_name"], "address": m["to_address"]}}],
-            "body": {"contentType": m["contentType"], "content": m["bodyPreview"]},
+            "body": {"contentType": m["contentType"], "content": m.get("body", m["bodyPreview"])},
         }
 
     def _serialize_event(self, e):
@@ -121,6 +121,7 @@ class OutlookSession:
             "to_name": to_address,
             "to_address": to_address,
             "bodyPreview": (content or "")[:255],
+            "body": content or "",
             "contentType": (content_type or "HTML").lower(),
             "isRead": True,
             "importance": "normal",

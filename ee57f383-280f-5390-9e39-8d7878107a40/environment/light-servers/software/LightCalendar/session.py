@@ -5,8 +5,16 @@ try:                                             # app-runtime: own dir on sys.p
 except ImportError:                              # in-process grader: package import
     from software.LightCalendar.calendar_data import CalendarSession
 
+# One world per server process: every login binds to it, and logout drops
+# only the token, so the agent's writes survive a new login.
+_WORLD = None
+
+
 class LightCalendarSession:
     def __init__(self, os_cfg: Dict[str, str]
     , seed=None):
         self.session_id = f"session_{uuid()}"
-        self.calendar_session = CalendarSession(os_cfg=os_cfg, seed=seed)
+        global _WORLD
+        if _WORLD is None:
+            _WORLD = CalendarSession(os_cfg=os_cfg, seed=seed)
+        self.calendar_session = _WORLD

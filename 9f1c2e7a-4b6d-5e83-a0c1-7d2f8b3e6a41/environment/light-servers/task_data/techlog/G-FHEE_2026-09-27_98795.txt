@@ -1,0 +1,7 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-98795    Aircraft G-FHEE    Crew 45172    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH591-RTS | ABZ | ABZ | 12:35 | 13:17 | 0:42
+2 | FH591 | ABZ | BHD | 13:42 | 14:52 | 1:10
+3 | FH952 | BHD | ABZ | 15:32 | 16:46 | 1:14

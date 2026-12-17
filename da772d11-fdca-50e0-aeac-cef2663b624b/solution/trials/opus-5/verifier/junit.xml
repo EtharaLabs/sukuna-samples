@@ -1,0 +1,1036 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="207" skipped="0" tests="274" time="5.057" timestamp="2026-12-15T23:00:10.967464+05:30" hostname="<host>"><testcase classname="test_outputs" name="test_F01" time="0.042"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7ba0&gt;()">&gt;   def test_F01(): assert VERDICTS["F01"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7ba0&gt;()
+
+test_outputs.py:1329: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F02" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7d80&gt;()">&gt;   def test_F02(): assert VERDICTS["F02"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7d80&gt;()
+
+test_outputs.py:1330: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F03" time="0.000" /><testcase classname="test_outputs" name="test_F04" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc180&gt;()">&gt;   def test_F04(): assert VERDICTS["F04"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc180&gt;()
+
+test_outputs.py:1332: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F05" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc360&gt;()">&gt;   def test_F05(): assert VERDICTS["F05"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc360&gt;()
+
+test_outputs.py:1333: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F06" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc540&gt;()">&gt;   def test_F06(): assert VERDICTS["F06"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc540&gt;()
+
+test_outputs.py:1334: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F07" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc720&gt;()">&gt;   def test_F07(): assert VERDICTS["F07"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc720&gt;()
+
+test_outputs.py:1335: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F08" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc900&gt;()">&gt;   def test_F08(): assert VERDICTS["F08"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc900&gt;()
+
+test_outputs.py:1336: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F09" time="0.000" /><testcase classname="test_outputs" name="test_F10" time="0.000" /><testcase classname="test_outputs" name="test_F11" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abcea0&gt;()">&gt;   def test_F11(): assert VERDICTS["F11"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abcea0&gt;()
+
+test_outputs.py:1339: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F12" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd080&gt;()">&gt;   def test_F12(): assert VERDICTS["F12"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd080&gt;()
+
+test_outputs.py:1340: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F13" time="0.000" /><testcase classname="test_outputs" name="test_F14" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd440&gt;()">&gt;   def test_F14(): assert VERDICTS["F14"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd440&gt;()
+
+test_outputs.py:1342: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F15" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd620&gt;()">&gt;   def test_F15(): assert VERDICTS["F15"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd620&gt;()
+
+test_outputs.py:1343: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F16" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd800&gt;()">&gt;   def test_F16(): assert VERDICTS["F16"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd800&gt;()
+
+test_outputs.py:1344: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F17" time="0.000" /><testcase classname="test_outputs" name="test_F18" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdbc0&gt;()">&gt;   def test_F18(): assert VERDICTS["F18"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdbc0&gt;()
+
+test_outputs.py:1346: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F19" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdda0&gt;()">&gt;   def test_F19(): assert VERDICTS["F19"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdda0&gt;()
+
+test_outputs.py:1347: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F20" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdf80&gt;()">&gt;   def test_F20(): assert VERDICTS["F20"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdf80&gt;()
+
+test_outputs.py:1348: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F21" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe160&gt;()">&gt;   def test_F21(): assert VERDICTS["F21"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe160&gt;()
+
+test_outputs.py:1349: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F22" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe340&gt;()">&gt;   def test_F22(): assert VERDICTS["F22"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe340&gt;()
+
+test_outputs.py:1350: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F23" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe520&gt;()">&gt;   def test_F23(): assert VERDICTS["F23"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe520&gt;()
+
+test_outputs.py:1351: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F24" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe700&gt;()">&gt;   def test_F24(): assert VERDICTS["F24"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe700&gt;()
+
+test_outputs.py:1352: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F25" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe8e0&gt;()">&gt;   def test_F25(): assert VERDICTS["F25"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe8e0&gt;()
+
+test_outputs.py:1353: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F26" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abeac0&gt;()">&gt;   def test_F26(): assert VERDICTS["F26"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abeac0&gt;()
+
+test_outputs.py:1354: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F27" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abeca0&gt;()">&gt;   def test_F27(): assert VERDICTS["F27"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abeca0&gt;()
+
+test_outputs.py:1355: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F28" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abee80&gt;()">&gt;   def test_F28(): assert VERDICTS["F28"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abee80&gt;()
+
+test_outputs.py:1356: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F29" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf060&gt;()">&gt;   def test_F29(): assert VERDICTS["F29"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf060&gt;()
+
+test_outputs.py:1357: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F30" time="0.000" /><testcase classname="test_outputs" name="test_F31" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf420&gt;()">&gt;   def test_F31(): assert VERDICTS["F31"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf420&gt;()
+
+test_outputs.py:1359: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F32" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf600&gt;()">&gt;   def test_F32(): assert VERDICTS["F32"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf600&gt;()
+
+test_outputs.py:1360: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F33" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf7e0&gt;()">&gt;   def test_F33(): assert VERDICTS["F33"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf7e0&gt;()
+
+test_outputs.py:1361: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F34" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf9c0&gt;()">&gt;   def test_F34(): assert VERDICTS["F34"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf9c0&gt;()
+
+test_outputs.py:1362: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F35" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfba0&gt;()">&gt;   def test_F35(): assert VERDICTS["F35"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfba0&gt;()
+
+test_outputs.py:1363: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F36" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfd80&gt;()">&gt;   def test_F36(): assert VERDICTS["F36"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfd80&gt;()
+
+test_outputs.py:1364: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F37" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abff60&gt;()">&gt;   def test_F37(): assert VERDICTS["F37"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abff60&gt;()
+
+test_outputs.py:1365: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F38" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214180&gt;()">&gt;   def test_F38(): assert VERDICTS["F38"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214180&gt;()
+
+test_outputs.py:1366: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F39" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214360&gt;()">&gt;   def test_F39(): assert VERDICTS["F39"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214360&gt;()
+
+test_outputs.py:1367: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F40" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214540&gt;()">&gt;   def test_F40(): assert VERDICTS["F40"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214540&gt;()
+
+test_outputs.py:1368: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F41" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214720&gt;()">&gt;   def test_F41(): assert VERDICTS["F41"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214720&gt;()
+
+test_outputs.py:1369: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F42" time="0.000" /><testcase classname="test_outputs" name="test_F43" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214ae0&gt;()">&gt;   def test_F43(): assert VERDICTS["F43"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214ae0&gt;()
+
+test_outputs.py:1371: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F44" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214cc0&gt;()">&gt;   def test_F44(): assert VERDICTS["F44"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214cc0&gt;()
+
+test_outputs.py:1372: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F45" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214ea0&gt;()">&gt;   def test_F45(): assert VERDICTS["F45"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214ea0&gt;()
+
+test_outputs.py:1373: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F46" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215080&gt;()">&gt;   def test_F46(): assert VERDICTS["F46"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215080&gt;()
+
+test_outputs.py:1374: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F47" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215260&gt;()">&gt;   def test_F47(): assert VERDICTS["F47"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215260&gt;()
+
+test_outputs.py:1375: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F48" time="0.000" /><testcase classname="test_outputs" name="test_F49" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215620&gt;()">&gt;   def test_F49(): assert VERDICTS["F49"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215620&gt;()
+
+test_outputs.py:1377: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F50" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215800&gt;()">&gt;   def test_F50(): assert VERDICTS["F50"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215800&gt;()
+
+test_outputs.py:1378: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F51" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082159e0&gt;()">&gt;   def test_F51(): assert VERDICTS["F51"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082159e0&gt;()
+
+test_outputs.py:1379: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F52" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215bc0&gt;()">&gt;   def test_F52(): assert VERDICTS["F52"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215bc0&gt;()
+
+test_outputs.py:1380: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F53" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215da0&gt;()">&gt;   def test_F53(): assert VERDICTS["F53"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215da0&gt;()
+
+test_outputs.py:1381: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F54" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215f80&gt;()">&gt;   def test_F54(): assert VERDICTS["F54"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215f80&gt;()
+
+test_outputs.py:1382: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F55" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216160&gt;()">&gt;   def test_F55(): assert VERDICTS["F55"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216160&gt;()
+
+test_outputs.py:1383: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F56" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216340&gt;()">&gt;   def test_F56(): assert VERDICTS["F56"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216340&gt;()
+
+test_outputs.py:1384: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F57" time="0.000" /><testcase classname="test_outputs" name="test_F58" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216700&gt;()">&gt;   def test_F58(): assert VERDICTS["F58"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216700&gt;()
+
+test_outputs.py:1386: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F59" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082168e0&gt;()">&gt;   def test_F59(): assert VERDICTS["F59"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082168e0&gt;()
+
+test_outputs.py:1387: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F60" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216ac0&gt;()">&gt;   def test_F60(): assert VERDICTS["F60"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216ac0&gt;()
+
+test_outputs.py:1388: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F61" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216ca0&gt;()">&gt;   def test_F61(): assert VERDICTS["F61"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216ca0&gt;()
+
+test_outputs.py:1389: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F62" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216e80&gt;()">&gt;   def test_F62(): assert VERDICTS["F62"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216e80&gt;()
+
+test_outputs.py:1390: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F63" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217060&gt;()">&gt;   def test_F63(): assert VERDICTS["F63"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217060&gt;()
+
+test_outputs.py:1391: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F64" time="0.000" /><testcase classname="test_outputs" name="test_F65" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217420&gt;()">&gt;   def test_F65(): assert VERDICTS["F65"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217420&gt;()
+
+test_outputs.py:1393: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F66" time="0.000" /><testcase classname="test_outputs" name="test_N01_001" time="0.001"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7c40&gt;()">&gt;   def test_N01_001(): assert VERDICTS["N01_001"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7c40&gt;()
+
+test_outputs.py:1395: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_002" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7e20&gt;()">&gt;   def test_N01_002(): assert VERDICTS["N01_002"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7e20&gt;()
+
+test_outputs.py:1396: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_003" time="0.009" /><testcase classname="test_outputs" name="test_N01_004" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc220&gt;()">&gt;   def test_N01_004(): assert VERDICTS["N01_004"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc220&gt;()
+
+test_outputs.py:1398: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_005" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc400&gt;()">&gt;   def test_N01_005(): assert VERDICTS["N01_005"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc400&gt;()
+
+test_outputs.py:1399: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_006" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc5e0&gt;()">&gt;   def test_N01_006(): assert VERDICTS["N01_006"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc5e0&gt;()
+
+test_outputs.py:1400: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_007" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc7c0&gt;()">&gt;   def test_N01_007(): assert VERDICTS["N01_007"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc7c0&gt;()
+
+test_outputs.py:1401: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_008" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc9a0&gt;()">&gt;   def test_N01_008(): assert VERDICTS["N01_008"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc9a0&gt;()
+
+test_outputs.py:1402: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_009" time="0.004" /><testcase classname="test_outputs" name="test_N01_010" time="0.004" /><testcase classname="test_outputs" name="test_N01_011" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abcf40&gt;()">&gt;   def test_N01_011(): assert VERDICTS["N01_011"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abcf40&gt;()
+
+test_outputs.py:1405: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_012" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd120&gt;()">&gt;   def test_N01_012(): assert VERDICTS["N01_012"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd120&gt;()
+
+test_outputs.py:1406: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_013" time="0.004" /><testcase classname="test_outputs" name="test_N01_014" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd4e0&gt;()">&gt;   def test_N01_014(): assert VERDICTS["N01_014"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd4e0&gt;()
+
+test_outputs.py:1408: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_015" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd6c0&gt;()">&gt;   def test_N01_015(): assert VERDICTS["N01_015"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd6c0&gt;()
+
+test_outputs.py:1409: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_016" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd8a0&gt;()">&gt;   def test_N01_016(): assert VERDICTS["N01_016"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd8a0&gt;()
+
+test_outputs.py:1410: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_017" time="0.004" /><testcase classname="test_outputs" name="test_N01_018" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdc60&gt;()">&gt;   def test_N01_018(): assert VERDICTS["N01_018"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdc60&gt;()
+
+test_outputs.py:1412: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_019" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abde40&gt;()">&gt;   def test_N01_019(): assert VERDICTS["N01_019"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abde40&gt;()
+
+test_outputs.py:1413: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_020" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe020&gt;()">&gt;   def test_N01_020(): assert VERDICTS["N01_020"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe020&gt;()
+
+test_outputs.py:1414: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_021" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe200&gt;()">&gt;   def test_N01_021(): assert VERDICTS["N01_021"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe200&gt;()
+
+test_outputs.py:1415: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_022" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe3e0&gt;()">&gt;   def test_N01_022(): assert VERDICTS["N01_022"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe3e0&gt;()
+
+test_outputs.py:1416: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_023" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe5c0&gt;()">&gt;   def test_N01_023(): assert VERDICTS["N01_023"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe5c0&gt;()
+
+test_outputs.py:1417: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_024" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe7a0&gt;()">&gt;   def test_N01_024(): assert VERDICTS["N01_024"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe7a0&gt;()
+
+test_outputs.py:1418: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_025" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe980&gt;()">&gt;   def test_N01_025(): assert VERDICTS["N01_025"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe980&gt;()
+
+test_outputs.py:1419: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_026" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abeb60&gt;()">&gt;   def test_N01_026(): assert VERDICTS["N01_026"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abeb60&gt;()
+
+test_outputs.py:1420: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_027" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abed40&gt;()">&gt;   def test_N01_027(): assert VERDICTS["N01_027"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abed40&gt;()
+
+test_outputs.py:1421: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_028" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abef20&gt;()">&gt;   def test_N01_028(): assert VERDICTS["N01_028"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abef20&gt;()
+
+test_outputs.py:1422: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_029" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf100&gt;()">&gt;   def test_N01_029(): assert VERDICTS["N01_029"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf100&gt;()
+
+test_outputs.py:1423: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_030" time="0.004" /><testcase classname="test_outputs" name="test_N01_031" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf4c0&gt;()">&gt;   def test_N01_031(): assert VERDICTS["N01_031"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf4c0&gt;()
+
+test_outputs.py:1425: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_032" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf6a0&gt;()">&gt;   def test_N01_032(): assert VERDICTS["N01_032"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf6a0&gt;()
+
+test_outputs.py:1426: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_033" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf880&gt;()">&gt;   def test_N01_033(): assert VERDICTS["N01_033"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf880&gt;()
+
+test_outputs.py:1427: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_034" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfa60&gt;()">&gt;   def test_N01_034(): assert VERDICTS["N01_034"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfa60&gt;()
+
+test_outputs.py:1428: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_035" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfc40&gt;()">&gt;   def test_N01_035(): assert VERDICTS["N01_035"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfc40&gt;()
+
+test_outputs.py:1429: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_036" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfe20&gt;()">&gt;   def test_N01_036(): assert VERDICTS["N01_036"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfe20&gt;()
+
+test_outputs.py:1430: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_037" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214040&gt;()">&gt;   def test_N01_037(): assert VERDICTS["N01_037"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214040&gt;()
+
+test_outputs.py:1431: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_038" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214220&gt;()">&gt;   def test_N01_038(): assert VERDICTS["N01_038"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214220&gt;()
+
+test_outputs.py:1432: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_039" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214400&gt;()">&gt;   def test_N01_039(): assert VERDICTS["N01_039"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214400&gt;()
+
+test_outputs.py:1433: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_040" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082145e0&gt;()">&gt;   def test_N01_040(): assert VERDICTS["N01_040"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082145e0&gt;()
+
+test_outputs.py:1434: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_041" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082147c0&gt;()">&gt;   def test_N01_041(): assert VERDICTS["N01_041"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082147c0&gt;()
+
+test_outputs.py:1435: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_042" time="0.004" /><testcase classname="test_outputs" name="test_N01_043" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214b80&gt;()">&gt;   def test_N01_043(): assert VERDICTS["N01_043"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214b80&gt;()
+
+test_outputs.py:1437: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_044" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214d60&gt;()">&gt;   def test_N01_044(): assert VERDICTS["N01_044"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214d60&gt;()
+
+test_outputs.py:1438: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_045" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214f40&gt;()">&gt;   def test_N01_045(): assert VERDICTS["N01_045"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214f40&gt;()
+
+test_outputs.py:1439: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_046" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215120&gt;()">&gt;   def test_N01_046(): assert VERDICTS["N01_046"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215120&gt;()
+
+test_outputs.py:1440: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_047" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215300&gt;()">&gt;   def test_N01_047(): assert VERDICTS["N01_047"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215300&gt;()
+
+test_outputs.py:1441: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_048" time="0.004" /><testcase classname="test_outputs" name="test_N01_049" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082156c0&gt;()">&gt;   def test_N01_049(): assert VERDICTS["N01_049"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082156c0&gt;()
+
+test_outputs.py:1443: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_050" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082158a0&gt;()">&gt;   def test_N01_050(): assert VERDICTS["N01_050"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082158a0&gt;()
+
+test_outputs.py:1444: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_051" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215a80&gt;()">&gt;   def test_N01_051(): assert VERDICTS["N01_051"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215a80&gt;()
+
+test_outputs.py:1445: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_052" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215c60&gt;()">&gt;   def test_N01_052(): assert VERDICTS["N01_052"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215c60&gt;()
+
+test_outputs.py:1446: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_053" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215e40&gt;()">&gt;   def test_N01_053(): assert VERDICTS["N01_053"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215e40&gt;()
+
+test_outputs.py:1447: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_054" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216020&gt;()">&gt;   def test_N01_054(): assert VERDICTS["N01_054"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216020&gt;()
+
+test_outputs.py:1448: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_055" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216200&gt;()">&gt;   def test_N01_055(): assert VERDICTS["N01_055"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216200&gt;()
+
+test_outputs.py:1449: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_056" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082163e0&gt;()">&gt;   def test_N01_056(): assert VERDICTS["N01_056"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082163e0&gt;()
+
+test_outputs.py:1450: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_057" time="0.004" /><testcase classname="test_outputs" name="test_N01_058" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082167a0&gt;()">&gt;   def test_N01_058(): assert VERDICTS["N01_058"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082167a0&gt;()
+
+test_outputs.py:1452: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_059" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216980&gt;()">&gt;   def test_N01_059(): assert VERDICTS["N01_059"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216980&gt;()
+
+test_outputs.py:1453: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_060" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216b60&gt;()">&gt;   def test_N01_060(): assert VERDICTS["N01_060"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216b60&gt;()
+
+test_outputs.py:1454: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_061" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216d40&gt;()">&gt;   def test_N01_061(): assert VERDICTS["N01_061"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216d40&gt;()
+
+test_outputs.py:1455: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_062" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216f20&gt;()">&gt;   def test_N01_062(): assert VERDICTS["N01_062"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216f20&gt;()
+
+test_outputs.py:1456: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_063" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217100&gt;()">&gt;   def test_N01_063(): assert VERDICTS["N01_063"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217100&gt;()
+
+test_outputs.py:1457: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_064" time="0.004" /><testcase classname="test_outputs" name="test_N01_065" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082174c0&gt;()">&gt;   def test_N01_065(): assert VERDICTS["N01_065"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082174c0&gt;()
+
+test_outputs.py:1459: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N01_066" time="0.004" /><testcase classname="test_outputs" name="test_N02_01" time="0.000" /><testcase classname="test_outputs" name="test_N02_02" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217920&gt;()">&gt;   def test_N02_02(): assert VERDICTS["N02_02"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217920&gt;()
+
+test_outputs.py:1462: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N02_03" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217a60&gt;()">&gt;   def test_N02_03(): assert VERDICTS["N02_03"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217a60&gt;()
+
+test_outputs.py:1463: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N02_04" time="0.000" /><testcase classname="test_outputs" name="test_N02_05" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217ce0&gt;()">&gt;   def test_N02_05(): assert VERDICTS["N02_05"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217ce0&gt;()
+
+test_outputs.py:1465: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N02_06" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217e20&gt;()">&gt;   def test_N02_06(): assert VERDICTS["N02_06"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217e20&gt;()
+
+test_outputs.py:1466: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N02_07" time="0.000" /><testcase classname="test_outputs" name="test_N03" time="0.000"><failure message="assert False&#10; +  where False = &lt;function n03 at 0x107ab6ca0&gt;()">&gt;   def test_N03(): assert VERDICTS["N03"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function n03 at 0x107ab6ca0&gt;()
+
+test_outputs.py:1468: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N04" time="0.000"><failure message="assert False&#10; +  where False = &lt;function n04 at 0x107ab6d40&gt;()">&gt;   def test_N04(): assert VERDICTS["N04"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function n04 at 0x107ab6d40&gt;()
+
+test_outputs.py:1469: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_001" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7ce0&gt;()">&gt;   def test_R09_001(): assert VERDICTS["R09_001"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7ce0&gt;()
+
+test_outputs.py:1470: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_002" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7ec0&gt;()">&gt;   def test_R09_002(): assert VERDICTS["R09_002"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107ab7ec0&gt;()
+
+test_outputs.py:1471: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_003" time="0.000" /><testcase classname="test_outputs" name="test_R09_004" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc2c0&gt;()">&gt;   def test_R09_004(): assert VERDICTS["R09_004"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc2c0&gt;()
+
+test_outputs.py:1473: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_005" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc4a0&gt;()">&gt;   def test_R09_005(): assert VERDICTS["R09_005"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc4a0&gt;()
+
+test_outputs.py:1474: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_006" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc680&gt;()">&gt;   def test_R09_006(): assert VERDICTS["R09_006"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc680&gt;()
+
+test_outputs.py:1475: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_007" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc860&gt;()">&gt;   def test_R09_007(): assert VERDICTS["R09_007"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abc860&gt;()
+
+test_outputs.py:1476: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_008" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abca40&gt;()">&gt;   def test_R09_008(): assert VERDICTS["R09_008"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abca40&gt;()
+
+test_outputs.py:1477: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_009" time="0.000" /><testcase classname="test_outputs" name="test_R09_010" time="0.000" /><testcase classname="test_outputs" name="test_R09_011" time="0.000" /><testcase classname="test_outputs" name="test_R09_012" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd1c0&gt;()">&gt;   def test_R09_012(): assert VERDICTS["R09_012"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd1c0&gt;()
+
+test_outputs.py:1481: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_013" time="0.000" /><testcase classname="test_outputs" name="test_R09_014" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd580&gt;()">&gt;   def test_R09_014(): assert VERDICTS["R09_014"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd580&gt;()
+
+test_outputs.py:1483: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_015" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd760&gt;()">&gt;   def test_R09_015(): assert VERDICTS["R09_015"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abd760&gt;()
+
+test_outputs.py:1484: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_016" time="0.000" /><testcase classname="test_outputs" name="test_R09_017" time="0.000" /><testcase classname="test_outputs" name="test_R09_018" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdd00&gt;()">&gt;   def test_R09_018(): assert VERDICTS["R09_018"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abdd00&gt;()
+
+test_outputs.py:1487: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_019" time="0.000" /><testcase classname="test_outputs" name="test_R09_020" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe0c0&gt;()">&gt;   def test_R09_020(): assert VERDICTS["R09_020"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe0c0&gt;()
+
+test_outputs.py:1489: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_021" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe2a0&gt;()">&gt;   def test_R09_021(): assert VERDICTS["R09_021"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe2a0&gt;()
+
+test_outputs.py:1490: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_022" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe480&gt;()">&gt;   def test_R09_022(): assert VERDICTS["R09_022"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe480&gt;()
+
+test_outputs.py:1491: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_023" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe660&gt;()">&gt;   def test_R09_023(): assert VERDICTS["R09_023"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe660&gt;()
+
+test_outputs.py:1492: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_024" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe840&gt;()">&gt;   def test_R09_024(): assert VERDICTS["R09_024"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abe840&gt;()
+
+test_outputs.py:1493: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_025" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abea20&gt;()">&gt;   def test_R09_025(): assert VERDICTS["R09_025"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abea20&gt;()
+
+test_outputs.py:1494: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_026" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abec00&gt;()">&gt;   def test_R09_026(): assert VERDICTS["R09_026"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abec00&gt;()
+
+test_outputs.py:1495: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_027" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abede0&gt;()">&gt;   def test_R09_027(): assert VERDICTS["R09_027"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abede0&gt;()
+
+test_outputs.py:1496: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_028" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abefc0&gt;()">&gt;   def test_R09_028(): assert VERDICTS["R09_028"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abefc0&gt;()
+
+test_outputs.py:1497: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_029" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf1a0&gt;()">&gt;   def test_R09_029(): assert VERDICTS["R09_029"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf1a0&gt;()
+
+test_outputs.py:1498: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_030" time="0.000" /><testcase classname="test_outputs" name="test_R09_031" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf560&gt;()">&gt;   def test_R09_031(): assert VERDICTS["R09_031"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf560&gt;()
+
+test_outputs.py:1500: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_032" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf740&gt;()">&gt;   def test_R09_032(): assert VERDICTS["R09_032"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf740&gt;()
+
+test_outputs.py:1501: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_033" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf920&gt;()">&gt;   def test_R09_033(): assert VERDICTS["R09_033"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abf920&gt;()
+
+test_outputs.py:1502: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_034" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfb00&gt;()">&gt;   def test_R09_034(): assert VERDICTS["R09_034"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfb00&gt;()
+
+test_outputs.py:1503: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_035" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfce0&gt;()">&gt;   def test_R09_035(): assert VERDICTS["R09_035"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfce0&gt;()
+
+test_outputs.py:1504: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_036" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfec0&gt;()">&gt;   def test_R09_036(): assert VERDICTS["R09_036"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x107abfec0&gt;()
+
+test_outputs.py:1505: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_037" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082140e0&gt;()">&gt;   def test_R09_037(): assert VERDICTS["R09_037"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082140e0&gt;()
+
+test_outputs.py:1506: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_038" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082142c0&gt;()">&gt;   def test_R09_038(): assert VERDICTS["R09_038"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082142c0&gt;()
+
+test_outputs.py:1507: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_039" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082144a0&gt;()">&gt;   def test_R09_039(): assert VERDICTS["R09_039"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082144a0&gt;()
+
+test_outputs.py:1508: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_040" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214680&gt;()">&gt;   def test_R09_040(): assert VERDICTS["R09_040"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214680&gt;()
+
+test_outputs.py:1509: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_041" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214860&gt;()">&gt;   def test_R09_041(): assert VERDICTS["R09_041"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214860&gt;()
+
+test_outputs.py:1510: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_042" time="0.000" /><testcase classname="test_outputs" name="test_R09_043" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214c20&gt;()">&gt;   def test_R09_043(): assert VERDICTS["R09_043"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214c20&gt;()
+
+test_outputs.py:1512: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_044" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214e00&gt;()">&gt;   def test_R09_044(): assert VERDICTS["R09_044"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214e00&gt;()
+
+test_outputs.py:1513: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_045" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214fe0&gt;()">&gt;   def test_R09_045(): assert VERDICTS["R09_045"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108214fe0&gt;()
+
+test_outputs.py:1514: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_046" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082151c0&gt;()">&gt;   def test_R09_046(): assert VERDICTS["R09_046"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082151c0&gt;()
+
+test_outputs.py:1515: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_047" time="0.000" /><testcase classname="test_outputs" name="test_R09_048" time="0.000" /><testcase classname="test_outputs" name="test_R09_049" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215760&gt;()">&gt;   def test_R09_049(): assert VERDICTS["R09_049"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215760&gt;()
+
+test_outputs.py:1518: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_050" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215940&gt;()">&gt;   def test_R09_050(): assert VERDICTS["R09_050"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215940&gt;()
+
+test_outputs.py:1519: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_051" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215b20&gt;()">&gt;   def test_R09_051(): assert VERDICTS["R09_051"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215b20&gt;()
+
+test_outputs.py:1520: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_052" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215d00&gt;()">&gt;   def test_R09_052(): assert VERDICTS["R09_052"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215d00&gt;()
+
+test_outputs.py:1521: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_053" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215ee0&gt;()">&gt;   def test_R09_053(): assert VERDICTS["R09_053"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108215ee0&gt;()
+
+test_outputs.py:1522: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_054" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082160c0&gt;()">&gt;   def test_R09_054(): assert VERDICTS["R09_054"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082160c0&gt;()
+
+test_outputs.py:1523: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_055" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082162a0&gt;()">&gt;   def test_R09_055(): assert VERDICTS["R09_055"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082162a0&gt;()
+
+test_outputs.py:1524: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_056" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216480&gt;()">&gt;   def test_R09_056(): assert VERDICTS["R09_056"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216480&gt;()
+
+test_outputs.py:1525: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_057" time="0.000" /><testcase classname="test_outputs" name="test_R09_058" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216840&gt;()">&gt;   def test_R09_058(): assert VERDICTS["R09_058"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216840&gt;()
+
+test_outputs.py:1527: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_059" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216a20&gt;()">&gt;   def test_R09_059(): assert VERDICTS["R09_059"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216a20&gt;()
+
+test_outputs.py:1528: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_060" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216c00&gt;()">&gt;   def test_R09_060(): assert VERDICTS["R09_060"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216c00&gt;()
+
+test_outputs.py:1529: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_061" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216de0&gt;()">&gt;   def test_R09_061(): assert VERDICTS["R09_061"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108216de0&gt;()
+
+test_outputs.py:1530: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_062" time="0.000" /><testcase classname="test_outputs" name="test_R09_063" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082171a0&gt;()">&gt;   def test_R09_063(): assert VERDICTS["R09_063"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082171a0&gt;()
+
+test_outputs.py:1532: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_064" time="0.000" /><testcase classname="test_outputs" name="test_R09_065" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217560&gt;()">&gt;   def test_R09_065(): assert VERDICTS["R09_065"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217560&gt;()
+
+test_outputs.py:1534: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R09_066" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217740&gt;()">&gt;   def test_R09_066(): assert VERDICTS["R09_066"]()
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217740&gt;()
+
+test_outputs.py:1535: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R10" time="0.001" /><testcase classname="test_outputs" name="test_R11" time="0.000" /><testcase classname="test_outputs" name="test_R12" time="0.000" /><testcase classname="test_outputs" name="test_R13" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r13 at 0x107ab4c20&gt;()">&gt;   def test_R13(): assert VERDICTS["R13"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r13 at 0x107ab4c20&gt;()
+
+test_outputs.py:1539: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R14" time="0.000" /><testcase classname="test_outputs" name="test_R15" time="0.004" /><testcase classname="test_outputs" name="test_R16" time="0.000" /><testcase classname="test_outputs" name="test_R17" time="0.000" /><testcase classname="test_outputs" name="test_R24" time="0.000" /><testcase classname="test_outputs" name="test_R25" time="0.000" /><testcase classname="test_outputs" name="test_R26" time="0.000" /><testcase classname="test_outputs" name="test_R27" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r27 at 0x107ab63e0&gt;()">&gt;   def test_R27(): assert VERDICTS["R27"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r27 at 0x107ab63e0&gt;()
+
+test_outputs.py:1547: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R28" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r28 at 0x107ab4680&gt;()">&gt;   def test_R28(): assert VERDICTS["R28"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r28 at 0x107ab4680&gt;()
+
+test_outputs.py:1548: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R29" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r29 at 0x107ab5300&gt;()">&gt;   def test_R29(): assert VERDICTS["R29"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r29 at 0x107ab5300&gt;()
+
+test_outputs.py:1549: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R30" time="0.000" /><testcase classname="test_outputs" name="test_R31" time="0.000" /><testcase classname="test_outputs" name="test_R32" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r32 at 0x107ab6480&gt;()">&gt;   def test_R32(): assert VERDICTS["R32"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r32 at 0x107ab6480&gt;()
+
+test_outputs.py:1552: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R33" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r33 at 0x107ab6520&gt;()">&gt;   def test_R33(): assert VERDICTS["R33"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r33 at 0x107ab6520&gt;()
+
+test_outputs.py:1553: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R34" time="0.001" /><testcase classname="test_outputs" name="test_R36_01" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc0e0&gt;()">&gt;   def test_R36_01(): assert VERDICTS["R36_01"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc0e0&gt;()
+
+test_outputs.py:1555: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_02" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc180&gt;()">&gt;   def test_R36_02(): assert VERDICTS["R36_02"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc180&gt;()
+
+test_outputs.py:1556: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_03" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc220&gt;()">&gt;   def test_R36_03(): assert VERDICTS["R36_03"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc220&gt;()
+
+test_outputs.py:1557: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_04" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc2c0&gt;()">&gt;   def test_R36_04(): assert VERDICTS["R36_04"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc2c0&gt;()
+
+test_outputs.py:1558: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_05" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc360&gt;()">&gt;   def test_R36_05(): assert VERDICTS["R36_05"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc360&gt;()
+
+test_outputs.py:1559: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_06" time="0.000" /><testcase classname="test_outputs" name="test_R36_07" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc4a0&gt;()">&gt;   def test_R36_07(): assert VERDICTS["R36_07"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc4a0&gt;()
+
+test_outputs.py:1561: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_08" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc540&gt;()">&gt;   def test_R36_08(): assert VERDICTS["R36_08"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc540&gt;()
+
+test_outputs.py:1562: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_09" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc5e0&gt;()">&gt;   def test_R36_09(): assert VERDICTS["R36_09"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc5e0&gt;()
+
+test_outputs.py:1563: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_10" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc680&gt;()">&gt;   def test_R36_10(): assert VERDICTS["R36_10"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc680&gt;()
+
+test_outputs.py:1564: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_11" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc720&gt;()">&gt;   def test_R36_11(): assert VERDICTS["R36_11"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc720&gt;()
+
+test_outputs.py:1565: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_12" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc7c0&gt;()">&gt;   def test_R36_12(): assert VERDICTS["R36_12"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc7c0&gt;()
+
+test_outputs.py:1566: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_13" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc860&gt;()">&gt;   def test_R36_13(): assert VERDICTS["R36_13"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc860&gt;()
+
+test_outputs.py:1567: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_14" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc900&gt;()">&gt;   def test_R36_14(): assert VERDICTS["R36_14"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc900&gt;()
+
+test_outputs.py:1568: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_15" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc9a0&gt;()">&gt;   def test_R36_15(): assert VERDICTS["R36_15"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dc9a0&gt;()
+
+test_outputs.py:1569: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_16" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dca40&gt;()">&gt;   def test_R36_16(): assert VERDICTS["R36_16"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dca40&gt;()
+
+test_outputs.py:1570: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_17" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcae0&gt;()">&gt;   def test_R36_17(): assert VERDICTS["R36_17"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcae0&gt;()
+
+test_outputs.py:1571: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_18" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcb80&gt;()">&gt;   def test_R36_18(): assert VERDICTS["R36_18"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcb80&gt;()
+
+test_outputs.py:1572: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R36_19" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcc20&gt;()">&gt;   def test_R36_19(): assert VERDICTS["R36_19"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcc20&gt;()
+
+test_outputs.py:1573: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R37" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r37 at 0x107ab6e80&gt;()">&gt;   def test_R37(): assert VERDICTS["R37"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r37 at 0x107ab6e80&gt;()
+
+test_outputs.py:1574: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R43_01" time="0.000" /><testcase classname="test_outputs" name="test_R43_02" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082179c0&gt;()">&gt;   def test_R43_02(): assert VERDICTS["R43_02"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1082179c0&gt;()
+
+test_outputs.py:1576: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R43_03" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217b00&gt;()">&gt;   def test_R43_03(): assert VERDICTS["R43_03"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217b00&gt;()
+
+test_outputs.py:1577: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R43_04" time="0.000" /><testcase classname="test_outputs" name="test_R43_05" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217d80&gt;()">&gt;   def test_R43_05(): assert VERDICTS["R43_05"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217d80&gt;()
+
+test_outputs.py:1579: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R43_06" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217ec0&gt;()">&gt;   def test_R43_06(): assert VERDICTS["R43_06"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x108217ec0&gt;()
+
+test_outputs.py:1580: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R43_07" time="0.000" /><testcase classname="test_outputs" name="test_R44" time="0.000" /><testcase classname="test_outputs" name="test_R45" time="0.000" /><testcase classname="test_outputs" name="test_R46_01" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dccc0&gt;()">&gt;   def test_R46_01(): assert VERDICTS["R46_01"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dccc0&gt;()
+
+test_outputs.py:1584: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_02" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcd60&gt;()">&gt;   def test_R46_02(): assert VERDICTS["R46_02"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcd60&gt;()
+
+test_outputs.py:1585: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_03" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dce00&gt;()">&gt;   def test_R46_03(): assert VERDICTS["R46_03"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dce00&gt;()
+
+test_outputs.py:1586: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_04" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcea0&gt;()">&gt;   def test_R46_04(): assert VERDICTS["R46_04"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcea0&gt;()
+
+test_outputs.py:1587: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_05" time="0.000" /><testcase classname="test_outputs" name="test_R46_06" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcfe0&gt;()">&gt;   def test_R46_06(): assert VERDICTS["R46_06"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dcfe0&gt;()
+
+test_outputs.py:1589: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_07" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd080&gt;()">&gt;   def test_R46_07(): assert VERDICTS["R46_07"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd080&gt;()
+
+test_outputs.py:1590: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_08" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd120&gt;()">&gt;   def test_R46_08(): assert VERDICTS["R46_08"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd120&gt;()
+
+test_outputs.py:1591: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_09" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd1c0&gt;()">&gt;   def test_R46_09(): assert VERDICTS["R46_09"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd1c0&gt;()
+
+test_outputs.py:1592: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R46_10" time="0.000"><failure message="assert False&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd260&gt;()">&gt;   def test_R46_10(): assert VERDICTS["R46_10"]()
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x1081dd260&gt;()
+
+test_outputs.py:1593: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R47" time="0.000" /><testcase classname="test_outputs" name="test_R48" time="0.000"><failure message="assert False&#10; +  where False = &lt;function r48 at 0x107ab7560&gt;()">&gt;   def test_R48(): assert VERDICTS["R48"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r48 at 0x107ab7560&gt;()
+
+test_outputs.py:1595: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R49" time="0.002" /><testcase classname="test_outputs" name="test_R50" time="0.000" /><testcase classname="test_outputs" name="test_R51" time="0.001"><failure message="assert False&#10; +  where False = &lt;function r51 at 0x107ab6200&gt;()">&gt;   def test_R51(): assert VERDICTS["R51"]()
+                    ^^^^^^^^^^^^^^^^^^^^^^^^
+E   assert False
+E    +  where False = &lt;function r51 at 0x107ab6200&gt;()
+
+test_outputs.py:1598: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R18" time="0.001" /><testcase classname="test_outputs" name="test_R19" time="0.000" /><testcase classname="test_outputs" name="test_R20" time="0.000" /><testcase classname="test_outputs" name="test_R21" time="0.000" /></testsuite></testsuites>

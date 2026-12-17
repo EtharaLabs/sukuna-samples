@@ -1,0 +1,43 @@
+{
+    "task": {
+        "path": "ds/0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6",
+        "source": "ds"
+    },
+    "trial_name": "0d1028fe-8a7f-51cb-bd5f-1cc8879e__uQZnMNE",
+    "trials_dir": "jobs/agy-0d1028fe-r10",
+    "verifier_timeout_multiplier": 4.0,
+    "agent_setup_timeout_multiplier": 4.0,
+    "environment_build_timeout_multiplier": 3.0,
+    "agent": {
+        "name": "claude-code",
+        "model_name": "claude-opus-5",
+        "kwargs": {
+            "reasoning_effort": "max"
+        },
+        "env": {
+            "ANTHROPIC_API_KEY": "***",
+            "ANTHROPIC_BASE_URL": "***",
+            "CLAUDE_CODE_USE_BEDROCK": "0",
+            "UV_CONCURRENT_DOWNLOADS": "1",
+            "UV_HTTP_TIMEOUT": "120",
+            "UV_HTTP_RETRIES": "8",
+            "UV_LINK_MODE": "copy"
+        }
+    },
+    "environment": {
+        "type": "docker",
+        "extra_docker_compose": [
+            "***"
+        ]
+    },
+    "verifier": {
+        "env": {
+            "JUDGE_MODEL": "gpt-5.6-sol",
+            "JUDGE_TRANSPORT": "codex",
+            "CODEX_AUTH_B64": "***",
+            "CLAUDE_CODE_OAUTH_TOKEN": "",
+            "ATLAS_END_ENV": "/logs/artifacts/atlas/end_env.json"
+        }
+    },
+    "job_id": "44e5ffe8-fd07-439b-8c0e-f383e0d9f2cf"
+}

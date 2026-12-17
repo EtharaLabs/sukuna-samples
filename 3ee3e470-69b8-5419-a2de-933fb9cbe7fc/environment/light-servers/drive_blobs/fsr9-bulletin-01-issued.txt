@@ -1,0 +1,18 @@
+Field Service Response Code FSR-9 - Technical Bulletin 01 (ISSUED)
+
+Issued by the Thornby Field Services Ltd response standards office.
+Status: ISSUED AND IN FORCE.
+Effective: 00:00 depot local on Monday 26 October 2026 (2026-10-26T00:00:00+00:00).
+Applies to: Calderwick Regional Network Operations under FSR-9 Revision C.
+
+AMENDMENT TO CLAUSE 2.2 (ACKNOWLEDGEMENT TARGET)
+
+  For every priority-one call whose paging dispatch instant falls at or after 00:00 depot
+  local on 2026-10-26, the acknowledgement target under Clause 2.2 is tightened from
+  20 minutes to 15 minutes from the dispatch instant.
+
+  Priority-two and priority-three calls are unchanged and retain the 20 minute
+  acknowledgement target. All calls dispatched before 00:00 depot local on 2026-10-26
+  retain the 20 minute acknowledgement target regardless of severity.
+
+Signed: Response Standards Office, Thornby Field Services Ltd.

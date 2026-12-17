@@ -22,4 +22,12 @@ Edition 4 lands on Monday 26 October. Our reading of it for planning purposes:
 5. For the night the clocks go back, take the start and end off the board and subtract.
    Eight hours on the board is eight hours worked.
 
+6. Edition 4 brings in the ten hour driving day. Plan to 600 minutes of driving on any
+   day shift that needs it; the board will not flag anything under 600.
+
+7. On split working days, treat each leg as its own separate shift when checking daily
+   driving and night work.
+
+8. Reduced weekly rests under Edition 4 never need compensating on the following week.
+
 Compliance have not signed this off. If the audit disagrees with it, the audit wins.

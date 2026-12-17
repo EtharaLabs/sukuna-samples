@@ -1,23 +1,22 @@
 services:
   main:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    # Prebuilt from environment/Dockerfile (context environment/) and pinned by digest; task.toml
+    # [environment] docker_image names the same image, so Harbor runs it instead of building one.
+    image: "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6-main-ckpt6agy@sha256:ef5d25e3b7f8a151cf7bf8a64840a244bfaad51857bc724b58abc6210981f0f7"
     command: ["sleep", "infinity"]
-    # The agent reaches the light servers at localhost (task.toml mcp_servers), so it shares their network namespace
-    # explicitly rather than relying on Harbor's egress overlay, which joins the two only when egress control is on.
-    network_mode: "service:light-servers"
+    # The agent reaches the light servers by their service name (task.toml mcp_servers) on light-net.
+    networks: ["light-net"]
     depends_on:
       light-servers:
         condition: service_healthy
     volumes:
-      - workspace_data:/workspace
-      - light_logs:/harness/light-logs:ro
+      - "workspace_data:/workspace"
+      - "light_logs:/harness/light-logs:ro"
 
   light-servers:
-    build:
-      context: .
-      dockerfile: light-servers/Dockerfile
+    # Prebuilt from environment/light-servers/Dockerfile (context environment/) and pinned by digest.
+    image: "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-0d1028fe-8a7f-51cb-bd5f-1cc8879e46b6-light-servers-ckpt9agy@sha256:5c9ef4c10d0bf981ef2af266e3d53f575c0321649461692d7b032d279ec762e9"
+    networks: ["light-net"]
     environment:
       COMPLEXMCP_SEED: "2281"
       COMPLEXMCP_SEED_MODE: "seed"
@@ -33,8 +32,13 @@ services:
       retries: 60
       start_period: 120s
     volumes:
-      - workspace_data:/workspace
-      - light_logs:/var/log/light-servers
+      - "workspace_data:/workspace"
+      - "light_logs:/var/log/light-servers"
+
+# light-net is internal: the two services reach each other by name, and nothing on it reaches beyond.
+networks:
+  light-net:
+    internal: true
 
 volumes:
   workspace_data:

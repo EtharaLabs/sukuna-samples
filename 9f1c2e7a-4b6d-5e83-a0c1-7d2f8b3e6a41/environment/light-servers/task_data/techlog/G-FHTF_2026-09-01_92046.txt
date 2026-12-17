@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-92046    Aircraft G-FHTF    Crew 39558    Date 2026-09-01    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH139 | ABZ | NCL | 11:19 | 12:23 | 1:04
+2 | FH205 | NCL | ABZ | 12:58 | 13:54 | 0:56
+3 | FH861 | ABZ | BHX | 14:40 | 15:51 | 1:11
+4 | FH506 | BHX | ABZ | 16:48 | 17:45 | 0:57

@@ -1,0 +1,228 @@
+[
+ {
+  "staff": "32200",
+  "ref": "AM-1015-MGH-774",
+  "lt": "REST",
+  "rev": "Rev 7",
+  "limit": 660,
+  "actual": 645,
+  "excess": 15,
+  "ev": [],
+  "prev": "LOC-4113",
+  "notes": []
+ },
+ {
+  "staff": "36107",
+  "ref": "AM-1024-MGH-993",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 750,
+  "actual": 811,
+  "excess": 61,
+  "ev": [],
+  "base": 780,
+  "notes": [
+   "preceptorship -30"
+  ]
+ },
+ {
+  "staff": "36107",
+  "ref": "AM-1028-MGH-263",
+  "lt": "REST",
+  "rev": "Rev 7",
+  "limit": 660,
+  "actual": 605,
+  "excess": 55,
+  "ev": [],
+  "prev": "evt-trn-w3",
+  "notes": []
+ },
+ {
+  "staff": "36257",
+  "ref": "AM-1008-MGH-868",
+  "lt": "SHIFT",
+  "rev": "Rev 6",
+  "limit": 690,
+  "actual": 828,
+  "excess": 138,
+  "ev": [],
+  "base": 720,
+  "notes": [
+   "isolation ISO-2026-01 -30"
+  ]
+ },
+ {
+  "staff": "36330",
+  "ref": "AM-1023-MGH-763",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 720,
+  "actual": 771,
+  "excess": 51,
+  "ev": [
+   "TS-28498"
+  ],
+  "base": 750,
+  "notes": [
+   "isolation ISO-2026-02 -30"
+  ]
+ },
+ {
+  "staff": "36330",
+  "ref": "AM-1028-MGH-240",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 780,
+  "actual": 805,
+  "excess": 25,
+  "ev": [],
+  "base": 780,
+  "notes": []
+ },
+ {
+  "staff": "37488",
+  "ref": "AM-1025-MGH-348",
+  "lt": "EXTENSION",
+  "rev": "Rev 7",
+  "limit": 810,
+  "actual": 850,
+  "excess": 40,
+  "ev": [
+   "SEA-2619"
+  ],
+  "base": 720,
+  "notes": []
+ },
+ {
+  "staff": "43699",
+  "ref": "AM-1004-MGH-478",
+  "lt": "SHIFT",
+  "rev": "Rev 6",
+  "limit": 690,
+  "actual": 890,
+  "excess": 200,
+  "ev": [],
+  "base": 720,
+  "notes": [
+   "isolation ISO-2026-10 -30 (CSE-2 void: OPEL 4)"
+  ]
+ },
+ {
+  "staff": "44049",
+  "ref": "AM-1016-MGH-576",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 780,
+  "actual": 804,
+  "excess": 24,
+  "ev": [],
+  "base": 780,
+  "notes": []
+ },
+ {
+  "staff": "45172",
+  "ref": "AM-1004-MGH-287",
+  "lt": "SHIFT",
+  "rev": "Rev 6",
+  "limit": 720,
+  "actual": 865,
+  "excess": 145,
+  "ev": [],
+  "base": 720,
+  "notes": [
+   "isolation ISO-2026-10 -30 exempted by CSE-2-2026-106"
+  ]
+ },
+ {
+  "staff": "45269",
+  "ref": "AM-1024-MGH-984",
+  "lt": "REST",
+  "rev": "Rev 7",
+  "limit": 660,
+  "actual": 596,
+  "excess": 64,
+  "ev": [],
+  "prev": "AM-1023-MGH-918",
+  "notes": []
+ },
+ {
+  "staff": "45269",
+  "ref": "AM-1026-MGH-427",
+  "lt": "REST",
+  "rev": "Rev 7",
+  "limit": 660,
+  "actual": 629,
+  "excess": 31,
+  "ev": [],
+  "prev": "AM-1025-MGH-230",
+  "notes": []
+ },
+ {
+  "staff": "45677",
+  "ref": "AM-1018-MGH-628",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 690,
+  "actual": 715,
+  "excess": 25,
+  "ev": [
+   "BL-119"
+  ],
+  "base": 720,
+  "notes": [
+   "isolation ISO-2026-08 -30"
+  ]
+ },
+ {
+  "staff": "45677",
+  "ref": "AM-1025-MGH-166",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 660,
+  "actual": 685,
+  "excess": 25,
+  "ev": [],
+  "base": 660,
+  "notes": []
+ },
+ {
+  "staff": "47918",
+  "ref": "AM-1024-MGH-286",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 570,
+  "actual": 586,
+  "excess": 16,
+  "ev": [],
+  "base": 600,
+  "notes": [
+   "preceptorship -30"
+  ]
+ },
+ {
+  "staff": "49580",
+  "ref": "AM-1017-MGH-204",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 630,
+  "actual": 750,
+  "excess": 120,
+  "ev": [],
+  "base": 630,
+  "notes": []
+ },
+ {
+  "staff": "49580",
+  "ref": "AM-1023-MGH-902",
+  "lt": "SHIFT",
+  "rev": "Rev 7",
+  "limit": 720,
+  "actual": 764,
+  "excess": 44,
+  "ev": [],
+  "base": 750,
+  "notes": [
+   "isolation ISO-2026-02 -30"
+  ]
+ }
+]

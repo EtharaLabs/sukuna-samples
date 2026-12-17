@@ -9,6 +9,7 @@ WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
     sys.path.append(WORK_DIR)
 
+from software.utils import cross_triggers
 from software.utils.core import OSConnector, DummyOSConnector, connect_os
 from software.utils.world_snapshot import restore_into, seed_mode, resolve_seed
 from software.utils.time import TimeMachine
@@ -47,6 +48,7 @@ class ServicenowSession:
             self.os = connect_os(os_cfg)
 
     def get_session_dict(self):
+        cross_triggers.apply("LightServiceNow", self)
         return {"incidents": self.incidents}
 
     # --- helpers -----------------------------------------------------------
@@ -88,9 +90,11 @@ class ServicenowSession:
     # --- Incidents ---------------------------------------------------------
     def list_incidents(self, sysparm_query: str | None = None,
                        sysparm_limit: int | None = None) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         return {"status": "ok", "output": self._apply_query(self.incidents, sysparm_query, sysparm_limit)}
 
     def get_incident(self, sys_id: str) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         rec = self._find(self.incidents, sys_id)
         if not rec:
             return {"status": "failed", "output": f"Incident {sys_id} not found"}
@@ -127,6 +131,7 @@ class ServicenowSession:
                         priority: str | None = None, impact: str | None = None,
                         urgency: str | None = None, category: str | None = None,
                         assigned_to: str | None = None) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         rec = self._find(self.incidents, sys_id)
         if not rec:
             return {"status": "failed", "output": f"Incident {sys_id} not found"}
@@ -151,9 +156,11 @@ class ServicenowSession:
     # --- Change requests ---------------------------------------------------
     def list_change_requests(self, sysparm_query: str | None = None,
                              sysparm_limit: int | None = None) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         return {"status": "ok", "output": self._apply_query(self.changes, sysparm_query, sysparm_limit)}
 
     def get_change_request(self, sys_id: str) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         rec = self._find(self.changes, sys_id)
         if not rec:
             return {"status": "failed", "output": f"Change request {sys_id} not found"}
@@ -162,9 +169,11 @@ class ServicenowSession:
     # --- Problems ----------------------------------------------------------
     def list_problems(self, sysparm_query: str | None = None,
                       sysparm_limit: int | None = None) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         return {"status": "ok", "output": self._apply_query(self.problems, sysparm_query, sysparm_limit)}
 
     def get_problem(self, sys_id: str) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         rec = self._find(self.problems, sys_id)
         if not rec:
             return {"status": "failed", "output": f"Problem {sys_id} not found"}
@@ -173,9 +182,11 @@ class ServicenowSession:
     # --- Users -------------------------------------------------------------
     def list_users(self, sysparm_query: str | None = None,
                    sysparm_limit: int | None = None) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         return {"status": "ok", "output": self._apply_query(self.users, sysparm_query, sysparm_limit)}
 
     def get_user(self, sys_id: str) -> Dict[str, Any]:
+        cross_triggers.apply("LightServiceNow", self)
         rec = self._find(self.users, sys_id)
         if not rec:
             return {"status": "failed", "output": f"User {sys_id} not found"}

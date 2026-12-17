@@ -1,0 +1,2 @@
+- [Kestrel Fold trace sources](kestrel-fold-trace-sources.md) — registers under-report via query_database; use search + direct page probes
+- [Kestrel Fold live record churn](kestrel-fold-live-record-churn.md) — records change mid-task; re-read and diff per-record, never trust cached snapshots

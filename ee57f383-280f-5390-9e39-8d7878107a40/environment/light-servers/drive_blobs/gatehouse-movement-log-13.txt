@@ -1,9 +1,8 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 13 of 90. Times are depot local with the offset shown.
-Entries on this page: 29. Entries in the period: 2600.
+Entries on this page: 30. Entries in the period: 2700.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
-2026-10-15T15:00:00+01:00  IN         BD-DRV-1342   CL71 MBX    KD-1510-094  North barrier
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1349   GX74 NSW    KD-1510-103  Weighbridge lane
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1363   BH70 DMG    KD-1510-121  North barrier
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1370   FT73 FDF    KD-1510-130  Weighbridge lane
@@ -25,9 +24,12 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1538   VN70 KTZ    KD-1510-346  Weighbridge lane
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1545   YZ73 LKY    KD-1510-355  North barrier
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1552   CL71 MBX    KD-1510-364  Weighbridge lane
-2026-10-15T15:00:00+01:00  IN         BD-DRV-1566   KJ72 PJV    KD-1510-382  North barrier
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1580   FT73 FDF    KD-1510-400  Weighbridge lane
 2026-10-15T15:00:00+01:00  IN         BD-DRV-1587   JF71 GVD    KD-1510-409  North barrier
+  EMERGENCY PRINTOUT ENDORSED: KD-1510-409 (BD-DRV-1587) - driver signed tachograph reverse on return (M1 J24 emergency carriageway closure).
+2026-10-15T15:00:00+01:00  IN         BD-DRV-1594   MR74 HLC    KD-1510-418  North barrier
+2026-10-15T15:00:00+01:00  IN         BD-DRV-1601   RC72 JCB    KD-1510-427  Weighbridge lane
+2026-10-15T15:00:00+01:00  IN         BD-DRV-1608   VN70 KTZ    KD-1510-436  Weighbridge lane
 2026-10-15T15:00:00+01:00  OUT        BD-DRV-1314   MR74 HLC    KD-1510-458  Weighbridge lane
 2026-10-15T15:00:00+01:00  OUT        BD-DRV-1356   KJ72 PJV    KD-1510-512  Weighbridge lane
 2026-10-15T15:00:00+01:00  OUT        BD-DRV-1398   VN70 KTZ    KD-1510-566  Weighbridge lane

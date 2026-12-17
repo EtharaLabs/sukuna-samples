@@ -1,0 +1,27 @@
+[1/5 trajectory] 616 steps from claude-code.txt -> /tmp/agent_trajectory.json
+[2/5 state] snapshot from the collect hook: /logs/artifacts/atlas/end_env.json -> /logs/verifier/end_env.json
+[2/5 state] server tool-call log: /logs/artifacts/atlas/server_tool_calls.log -> /logs/verifier/server_tool_calls.log
+[2/5 state] capture OK: 438 logged tool calls; snapshot of 9 apps
+[3/5 pytest] some checks failed (reporting only; the ledger scores them)
+FAILED test_outputs.py::test_N01 - assert 0.007142857142857143 == 1
+FAILED test_outputs.py::test_N02 - assert 0.1774193548387097 == 1
+FAILED test_outputs.py::test_R09 - assert 0.95 == 1
+FAILED test_outputs.py::test_R27 - assert False == 1
+FAILED test_outputs.py::test_R28 - assert False == 1
+FAILED test_outputs.py::test_R29 - assert False == 1
+FAILED test_outputs.py::test_R32 - assert False == 1
+FAILED test_outputs.py::test_R36 - assert 0.7857142857142857 == 1
+FAILED test_outputs.py::test_R37 - assert False == 1
+FAILED test_outputs.py::test_R44 - assert False == 1
+FAILED test_outputs.py::test_R46 - assert 0.8 == 1
+FAILED test_outputs.py::test_R58 - assert False == 1
+FAILED test_outputs.py::test_R86 - assert False == 1
+FAILED test_outputs.py::test_R90 - assert False == 1
+======================== 18 failed, 199 passed in 2.47s ========================
+[4/5 reward] end_state.md: correct audit for this run (140 findings); the closing note states 1 of them; headline figures no
+[4/5 reward] rewardkit: pytest ledger + rubric, judged by codex / gpt-5.6-sol
+pytest: 0.7416
+rubric: 0.3385
+reward: 0.5401
+[5/5 record] judge: ran
+[5/5 record] reward.json: {"pytest": 0.7416, "rubric": 0.3385, "reward": 0.5401}

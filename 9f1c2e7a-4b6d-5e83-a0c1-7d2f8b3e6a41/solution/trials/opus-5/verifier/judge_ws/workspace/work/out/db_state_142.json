@@ -1,0 +1,1280 @@
+{
+ "31279|E9-0909-ABZ-908|WEEKLY_REST": {
+  "Reference": "FTL-00001",
+  "id": "page-4c93e13c66bf",
+  "Edition": "Rev 13",
+  "Limit min": 10080,
+  "Actual min": 11134,
+  "Excess min": 1054,
+  "Evidence": ""
+ },
+ "31279|2026-09-18|DUTY_14D": {
+  "Reference": "FTL-00002",
+  "id": "page-4be0f60cbd94",
+  "Edition": "Rev 14",
+  "Limit min": 6600,
+  "Actual min": 6628,
+  "Excess min": 28,
+  "Evidence": ""
+ },
+ "31279|E9-0922-ABZ-570|REST": {
+  "Reference": "FTL-00003",
+  "id": "page-d336f04ee8cc",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 670,
+  "Excess min": 50,
+  "Evidence": "PFH731"
+ },
+ "31279|E9-0923-ABZ-749|DISCRETION": {
+  "Reference": "FTL-00004",
+  "id": "page-6950a56d26c0",
+  "Edition": "Rev 14",
+  "Limit min": 780,
+  "Actual min": 795,
+  "Excess min": 15,
+  "Evidence": ""
+ },
+ "31279|E9-0926-ABZ-445|DISCRETION": {
+  "Reference": "FTL-00005",
+  "id": "page-5ef7d8ec6851",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 665,
+  "Excess min": 35,
+  "Evidence": ""
+ },
+ "31279|E9-0927-ABZ-942|REST": {
+  "Reference": "FTL-00006",
+  "id": "page-cad3030938ac",
+  "Edition": "Rev 14",
+  "Limit min": 785,
+  "Actual min": 765,
+  "Excess min": 20,
+  "Evidence": "CDR-3844"
+ },
+ "31527|E9-0911-ABZ-625|REST": {
+  "Reference": "FTL-00007",
+  "id": "page-aa215674d445",
+  "Edition": "Rev 13",
+  "Limit min": 720,
+  "Actual min": 665,
+  "Excess min": 55,
+  "Evidence": ""
+ },
+ "31527|E9-0924-ABZ-902|FDP": {
+  "Reference": "FTL-00008",
+  "id": "page-97484e30d1cf",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 840,
+  "Excess min": 120,
+  "Evidence": ""
+ },
+ "31564|E9-0906-ABZ-611|FDP": {
+  "Reference": "FTL-00009",
+  "id": "page-a593499bf3c9",
+  "Edition": "Rev 13",
+  "Limit min": 660,
+  "Actual min": 686,
+  "Excess min": 26,
+  "Evidence": "TL-99480"
+ },
+ "31564|E9-0910-ABZ-982|FDP": {
+  "Reference": "FTL-00010",
+  "id": "page-5155266a644b",
+  "Edition": "Rev 13",
+  "Limit min": 780,
+  "Actual min": 816,
+  "Excess min": 36,
+  "Evidence": ""
+ },
+ "31564|E9-0917-ABZ-862|WEEKLY_REST": {
+  "Reference": "FTL-00011",
+  "id": "page-8d8b6aaab300",
+  "Edition": "Rev 14",
+  "Limit min": 10080,
+  "Actual min": 10455,
+  "Excess min": 375,
+  "Evidence": ""
+ },
+ "31564|E9-0918-ABZ-404|FDP": {
+  "Reference": "FTL-00012",
+  "id": "page-48bea995323a",
+  "Edition": "Rev 14",
+  "Limit min": 585,
+  "Actual min": 615,
+  "Excess min": 30,
+  "Evidence": ""
+ },
+ "31564|E9-0919-ABZ-508|REST": {
+  "Reference": "FTL-00013",
+  "id": "page-36ef3c16a88d",
+  "Edition": "Rev 14",
+  "Limit min": 960,
+  "Actual min": 880,
+  "Excess min": 80,
+  "Evidence": ""
+ },
+ "31564|E9-0920-ABZ-168|FDP": {
+  "Reference": "FTL-00014",
+  "id": "page-34094af8d397",
+  "Edition": "Rev 14",
+  "Limit min": 705,
+  "Actual min": 755,
+  "Excess min": 50,
+  "Evidence": ""
+ },
+ "31564|E9-0921-ABZ-802|FDP": {
+  "Reference": "FTL-00015",
+  "id": "page-b5d8ad96167f",
+  "Edition": "Rev 14",
+  "Limit min": 570,
+  "Actual min": 590,
+  "Excess min": 20,
+  "Evidence": "VN-374"
+ },
+ "31564|E9-0924-ABZ-428|FDP": {
+  "Reference": "FTL-00016",
+  "id": "page-ad621057f698",
+  "Edition": "Rev 14",
+  "Limit min": 570,
+  "Actual min": 595,
+  "Excess min": 25,
+  "Evidence": ""
+ },
+ "31564|E9-0926-ABZ-954|REST": {
+  "Reference": "FTL-00017",
+  "id": "page-093d82a778bd",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 625,
+  "Excess min": 95,
+  "Evidence": "VN-634"
+ },
+ "31564|E9-0927-ABZ-678|DISCRETION": {
+  "Reference": "FTL-00018",
+  "id": "page-bc850ef254c8",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 772,
+  "Excess min": 22,
+  "Evidence": "TL-46850,TL-93539,VN-853"
+ },
+ "31564|E9-0928-ABZ-369|REST": {
+  "Reference": "FTL-00019",
+  "id": "page-770c5253d9e2",
+  "Edition": "Rev 14",
+  "Limit min": 854,
+  "Actual min": 824,
+  "Excess min": 30,
+  "Evidence": "CDR-2884,TL-46850,TL-93539,VN-853"
+ },
+ "32319|E9-0909-ABZ-106|WEEKLY_REST": {
+  "Reference": "FTL-00020",
+  "id": "page-214796b7cec0",
+  "Edition": "Rev 13",
+  "Limit min": 10080,
+  "Actual min": 10715,
+  "Excess min": 635,
+  "Evidence": ""
+ },
+ "32319|E9-0922-ABZ-987|FDP": {
+  "Reference": "FTL-00021",
+  "id": "page-d6396239bf61",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 682,
+  "Excess min": 52,
+  "Evidence": ""
+ },
+ "32894|E9-0908-ABZ-731|REST": {
+  "Reference": "FTL-00022",
+  "id": "page-57b9f4c0530b",
+  "Edition": "Rev 13",
+  "Limit min": 990,
+  "Actual min": 900,
+  "Excess min": 90,
+  "Evidence": ""
+ },
+ "32894|E9-0914-ABZ-349|FDP": {
+  "Reference": "FTL-00023",
+  "id": "page-d9063aee291f",
+  "Edition": "Rev 14",
+  "Limit min": 660,
+  "Actual min": 677,
+  "Excess min": 17,
+  "Evidence": ""
+ },
+ "32894|2026-09-17|DUTY_7D": {
+  "Reference": "FTL-00024",
+  "id": "page-08f3ce905fe6",
+  "Edition": "Rev 14",
+  "Limit min": 3600,
+  "Actual min": 3624,
+  "Excess min": 24,
+  "Evidence": "PFH733"
+ },
+ "32894|E9-0917-ABZ-136|FDP": {
+  "Reference": "FTL-00025",
+  "id": "page-d48b9d0623c9",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 741,
+  "Excess min": 21,
+  "Evidence": ""
+ },
+ "32894|E9-0923-ABZ-910|DISCRETION": {
+  "Reference": "FTL-00026",
+  "id": "page-0914a4705312",
+  "Edition": "Rev 14",
+  "Limit min": 780,
+  "Actual min": 788,
+  "Excess min": 8,
+  "Evidence": ""
+ },
+ "32894|E9-0924-ABZ-733|REST": {
+  "Reference": "FTL-00027",
+  "id": "page-e88c6d0f3c30",
+  "Edition": "Rev 14",
+  "Limit min": 886,
+  "Actual min": 867,
+  "Excess min": 19,
+  "Evidence": "CDR-3977"
+ },
+ "32894|E9-0925-ABZ-959|FDP": {
+  "Reference": "FTL-00028",
+  "id": "page-17c67b6f0f33",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 755,
+  "Excess min": 35,
+  "Evidence": "VN-221"
+ },
+ "32894|E9-0927-ABZ-495|FDP": {
+  "Reference": "FTL-00029",
+  "id": "page-a0bf55e2d79f",
+  "Edition": "Rev 14",
+  "Limit min": 660,
+  "Actual min": 690,
+  "Excess min": 30,
+  "Evidence": "VN-468"
+ },
+ "35947|2026-09-12|DUTY_7D": {
+  "Reference": "FTL-00030",
+  "id": "page-8f501696e7e9",
+  "Edition": "Rev 13",
+  "Limit min": 3600,
+  "Actual min": 3628,
+  "Excess min": 28,
+  "Evidence": "VN-249"
+ },
+ "35947|2026-09-15|FLIGHT_28D": {
+  "Reference": "FTL-00031",
+  "id": "page-971fb9e114ad",
+  "Edition": "Rev 14",
+  "Limit min": 5400,
+  "Actual min": 5514,
+  "Excess min": 114,
+  "Evidence": ""
+ },
+ "36107|E9-0918-ABZ-577|FDP": {
+  "Reference": "FTL-00032",
+  "id": "page-3ff5b4662620",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 636,
+  "Excess min": 6,
+  "Evidence": ""
+ },
+ "36107|E9-0920-ABZ-185|FDP": {
+  "Reference": "FTL-00033",
+  "id": "page-decdcf49e639",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 758,
+  "Excess min": 38,
+  "Evidence": "CDR-7231"
+ },
+ "36107|E9-0921-ABZ-193|FDP": {
+  "Reference": "FTL-00034",
+  "id": "page-294cc2f0d795",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 655,
+  "Excess min": 25,
+  "Evidence": "VN-708"
+ },
+ "36107|E9-0924-ABZ-403|FDP": {
+  "Reference": "FTL-00035",
+  "id": "page-565f09f3c3d4",
+  "Edition": "Rev 14",
+  "Limit min": 780,
+  "Actual min": 830,
+  "Excess min": 50,
+  "Evidence": ""
+ },
+ "36107|E9-0926-ABZ-294|DISCRETION": {
+  "Reference": "FTL-00036",
+  "id": "page-90c2458f0f5b",
+  "Edition": "Rev 14",
+  "Limit min": 870,
+  "Actual min": 888,
+  "Excess min": 18,
+  "Evidence": "CDR-4023"
+ },
+ "36330|E9-0918-ABZ-579|REST": {
+  "Reference": "FTL-00037",
+  "id": "page-7db3d14e7ab6",
+  "Edition": "Rev 14",
+  "Limit min": 2160,
+  "Actual min": 960,
+  "Excess min": 1200,
+  "Evidence": ""
+ },
+ "36330|E9-0920-ABZ-965|FDP": {
+  "Reference": "FTL-00038",
+  "id": "page-40a1ffe135b9",
+  "Edition": "Rev 14",
+  "Limit min": 690,
+  "Actual min": 720,
+  "Excess min": 30,
+  "Evidence": "VN-211"
+ },
+ "36330|E9-0920-ABZ-965|REST": {
+  "Reference": "FTL-00039",
+  "id": "page-e1b4897cecd7",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 680,
+  "Excess min": 40,
+  "Evidence": ""
+ },
+ "36330|E9-0923-ABZ-816|FDP": {
+  "Reference": "FTL-00040",
+  "id": "page-38c686a68f91",
+  "Edition": "Rev 14",
+  "Limit min": 780,
+  "Actual min": 795,
+  "Excess min": 15,
+  "Evidence": "TL-86765"
+ },
+ "36330|E9-0926-ABZ-612|DISCRETION": {
+  "Reference": "FTL-00041",
+  "id": "page-bba6135bc00d",
+  "Edition": "Rev 14",
+  "Limit min": 690,
+  "Actual min": 705,
+  "Excess min": 15,
+  "Evidence": "PFH741,TL-68435"
+ },
+ "36330|E9-0927-ABZ-803|REST": {
+  "Reference": "FTL-00042",
+  "id": "page-3e86dfd5b54c",
+  "Edition": "Rev 14",
+  "Limit min": 930,
+  "Actual min": 890,
+  "Excess min": 40,
+  "Evidence": "CDR-9546,PFH741,TL-68435"
+ },
+ "37488|E9-0915-ABZ-153|REST": {
+  "Reference": "FTL-00043",
+  "id": "page-78223893d686",
+  "Edition": "Rev 13",
+  "Limit min": 831,
+  "Actual min": 728,
+  "Excess min": 103,
+  "Evidence": ""
+ },
+ "37712|E9-0901-ABZ-562|FDP": {
+  "Reference": "FTL-00044",
+  "id": "page-5fccdb619644",
+  "Edition": "Rev 13",
+  "Limit min": 780,
+  "Actual min": 787,
+  "Excess min": 7,
+  "Evidence": ""
+ },
+ "37712|E9-0908-ABZ-247|FDP": {
+  "Reference": "FTL-00045",
+  "id": "page-617894aa2d0e",
+  "Edition": "Rev 13",
+  "Limit min": 765,
+  "Actual min": 787,
+  "Excess min": 22,
+  "Evidence": "TL-12816,VN-179"
+ },
+ "37712|E9-0917-ABZ-515|FDP": {
+  "Reference": "FTL-00046",
+  "id": "page-8d6609aa2561",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 774,
+  "Excess min": 24,
+  "Evidence": "PFH730"
+ },
+ "37712|E9-0921-ABZ-932|FDP": {
+  "Reference": "FTL-00047",
+  "id": "page-2a9c471fdbb0",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 770,
+  "Excess min": 20,
+  "Evidence": ""
+ },
+ "38571|E9-0901-ABZ-235|WEEKLY_REST": {
+  "Reference": "FTL-00048",
+  "id": "page-31d981d9f232",
+  "Edition": "Rev 13",
+  "Limit min": 10080,
+  "Actual min": 11497,
+  "Excess min": 1417,
+  "Evidence": ""
+ },
+ "38571|E9-0917-ABZ-820|REST": {
+  "Reference": "FTL-00049",
+  "id": "page-6b1326e15dce",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 660,
+  "Excess min": 60,
+  "Evidence": ""
+ },
+ "38571|E9-0918-ABZ-844|FDP": {
+  "Reference": "FTL-00050",
+  "id": "page-bf3453595474",
+  "Edition": "Rev 14",
+  "Limit min": 780,
+  "Actual min": 821,
+  "Excess min": 41,
+  "Evidence": ""
+ },
+ "38571|E9-0922-ABZ-273|DISCRETION": {
+  "Reference": "FTL-00051",
+  "id": "page-80851a78b7f7",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 765,
+  "Excess min": 15,
+  "Evidence": ""
+ },
+ "38571|E9-0925-ABZ-958|REST": {
+  "Reference": "FTL-00052",
+  "id": "page-c1e38c3f91bc",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 660,
+  "Excess min": 60,
+  "Evidence": ""
+ },
+ "39638|2026-09-01|DUTY_7D": {
+  "Reference": "FTL-00053",
+  "id": "page-7d85e897c570",
+  "Edition": "Rev 13",
+  "Limit min": 3600,
+  "Actual min": 3732,
+  "Excess min": 132,
+  "Evidence": ""
+ },
+ "39638|E9-0906-ABZ-537|FDP": {
+  "Reference": "FTL-00054",
+  "id": "page-43d4decf8a5f",
+  "Edition": "Rev 13",
+  "Limit min": 720,
+  "Actual min": 745,
+  "Excess min": 25,
+  "Evidence": "PFH732"
+ },
+ "39638|E9-0915-ABZ-236|REST": {
+  "Reference": "FTL-00055",
+  "id": "page-5b59f194b0da",
+  "Edition": "Rev 14",
+  "Limit min": 2160,
+  "Actual min": 1350,
+  "Excess min": 810,
+  "Evidence": ""
+ },
+ "39638|E9-0917-ABZ-501|REST": {
+  "Reference": "FTL-00056",
+  "id": "page-3a9a27edfb6f",
+  "Edition": "Rev 14",
+  "Limit min": 840,
+  "Actual min": 295,
+  "Excess min": 545,
+  "Evidence": "TL-25278"
+ },
+ "39638|E9-0920-ABZ-807|FDP": {
+  "Reference": "FTL-00057",
+  "id": "page-b0fcb05ab0c8",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 662,
+  "Excess min": 32,
+  "Evidence": "TL-80564"
+ },
+ "39638|E9-0922-ABZ-773|DISCRETION": {
+  "Reference": "FTL-00058",
+  "id": "page-a04e4d1790d7",
+  "Edition": "Rev 14",
+  "Limit min": 810,
+  "Actual min": 819,
+  "Excess min": 9,
+  "Evidence": ""
+ },
+ "39638|E9-0924-ABZ-899|FDP": {
+  "Reference": "FTL-00059",
+  "id": "page-59b594604621",
+  "Edition": "Rev 14",
+  "Limit min": 660,
+  "Actual min": 710,
+  "Excess min": 50,
+  "Evidence": ""
+ },
+ "39638|E9-0927-ABZ-478|REST": {
+  "Reference": "FTL-00060",
+  "id": "page-79a124051f70",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 240,
+  "Excess min": 480,
+  "Evidence": ""
+ },
+ "40672|E9-0914-ABZ-427|FDP": {
+  "Reference": "FTL-00061",
+  "id": "page-7f453423c81a",
+  "Edition": "Rev 13",
+  "Limit min": 660,
+  "Actual min": 670,
+  "Excess min": 10,
+  "Evidence": ""
+ },
+ "40672|E9-0919-ABZ-686|DISCRETION": {
+  "Reference": "FTL-00062",
+  "id": "page-10fecc2050ab",
+  "Edition": "Rev 14",
+  "Limit min": 810,
+  "Actual min": 825,
+  "Excess min": 15,
+  "Evidence": "CDR-7842"
+ },
+ "40672|E9-0928-ABZ-390|FDP": {
+  "Reference": "FTL-00063",
+  "id": "page-f53a16ced5cc",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 754,
+  "Excess min": 34,
+  "Evidence": ""
+ },
+ "43699|E9-0915-ABZ-357|DISCRETION": {
+  "Reference": "FTL-00064",
+  "id": "page-e411db55e643",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 773,
+  "Excess min": 23,
+  "Evidence": ""
+ },
+ "43699|E9-0919-ABZ-247|FDP": {
+  "Reference": "FTL-00065",
+  "id": "page-0715c01ed338",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 747,
+  "Excess min": 27,
+  "Evidence": ""
+ },
+ "43699|2026-09-21|DUTY_7D": {
+  "Reference": "FTL-00066",
+  "id": "page-115852beb03f",
+  "Edition": "Rev 14",
+  "Limit min": 3600,
+  "Actual min": 3631,
+  "Excess min": 31,
+  "Evidence": ""
+ },
+ "43699|E9-0922-ABZ-635|WEEKLY_REST": {
+  "Reference": "FTL-00067",
+  "id": "page-5462b71182bc",
+  "Edition": "Rev 14",
+  "Limit min": 10080,
+  "Actual min": 11155,
+  "Excess min": 1075,
+  "Evidence": ""
+ },
+ "43699|E9-0923-ABZ-732|REST": {
+  "Reference": "FTL-00068",
+  "id": "page-69fbf46c8a98",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 680,
+  "Excess min": 40,
+  "Evidence": ""
+ },
+ "43699|E9-0925-ABZ-723|FDP": {
+  "Reference": "FTL-00069",
+  "id": "page-e79690b3f64d",
+  "Edition": "Rev 14",
+  "Limit min": 570,
+  "Actual min": 585,
+  "Excess min": 15,
+  "Evidence": ""
+ },
+ "43840|E9-0909-ABZ-644|REST": {
+  "Reference": "FTL-00070",
+  "id": "page-2197f84d8560",
+  "Edition": "Rev 13",
+  "Limit min": 750,
+  "Actual min": 735,
+  "Excess min": 15,
+  "Evidence": ""
+ },
+ "43840|E9-0911-ABZ-467|FDP": {
+  "Reference": "FTL-00071",
+  "id": "page-b58f215fe602",
+  "Edition": "Rev 13",
+  "Limit min": 780,
+  "Actual min": 815,
+  "Excess min": 35,
+  "Evidence": ""
+ },
+ "43840|E9-0917-ABZ-429|REST": {
+  "Reference": "FTL-00072",
+  "id": "page-6cc42e2f5ea0",
+  "Edition": "Rev 14",
+  "Limit min": 840,
+  "Actual min": 780,
+  "Excess min": 60,
+  "Evidence": ""
+ },
+ "43840|2026-09-22|DUTY_7D": {
+  "Reference": "FTL-00073",
+  "id": "page-ac8305f73097",
+  "Edition": "Rev 14",
+  "Limit min": 3600,
+  "Actual min": 3630,
+  "Excess min": 30,
+  "Evidence": "VN-600"
+ },
+ "43840|E9-0928-ABZ-970|REST": {
+  "Reference": "FTL-00074",
+  "id": "page-44a332b16165",
+  "Edition": "Rev 14",
+  "Limit min": 2160,
+  "Actual min": 1440,
+  "Excess min": 720,
+  "Evidence": ""
+ },
+ "44049|E9-0921-ABZ-999|FDP": {
+  "Reference": "FTL-00075",
+  "id": "page-dcfe41f4877d",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 678,
+  "Excess min": 48,
+  "Evidence": ""
+ },
+ "44873|E9-0906-ABZ-360|FDP": {
+  "Reference": "FTL-00076",
+  "id": "page-c8926d80f564",
+  "Edition": "Rev 13",
+  "Limit min": 720,
+  "Actual min": 750,
+  "Excess min": 30,
+  "Evidence": "VN-706"
+ },
+ "44873|E9-0910-ABZ-457|WEEKLY_REST": {
+  "Reference": "FTL-00077",
+  "id": "page-862a51322944",
+  "Edition": "Rev 13",
+  "Limit min": 10080,
+  "Actual min": 10430,
+  "Excess min": 350,
+  "Evidence": ""
+ },
+ "44873|E9-0913-ABZ-283|FDP": {
+  "Reference": "FTL-00078",
+  "id": "page-bfabbddd06c7",
+  "Edition": "Rev 13",
+  "Limit min": 720,
+  "Actual min": 754,
+  "Excess min": 34,
+  "Evidence": ""
+ },
+ "44873|E9-0920-ABZ-558|FDP": {
+  "Reference": "FTL-00079",
+  "id": "page-0af536b77d89",
+  "Edition": "Rev 14",
+  "Limit min": 690,
+  "Actual min": 725,
+  "Excess min": 35,
+  "Evidence": "VN-312"
+ },
+ "44873|2026-09-24|DUTY_7D": {
+  "Reference": "FTL-00080",
+  "id": "page-7117660f381e",
+  "Edition": "Rev 14",
+  "Limit min": 3600,
+  "Actual min": 3650,
+  "Excess min": 50,
+  "Evidence": "VN-348"
+ },
+ "44873|E9-0928-ABZ-124|REST": {
+  "Reference": "FTL-00081",
+  "id": "page-2dcb659d103f",
+  "Edition": "Rev 14",
+  "Limit min": 840,
+  "Actual min": 800,
+  "Excess min": 40,
+  "Evidence": ""
+ },
+ "45172|E9-0918-ABZ-423|WEEKLY_REST": {
+  "Reference": "FTL-00082",
+  "id": "page-e9b234303d9f",
+  "Edition": "Rev 14",
+  "Limit min": 10080,
+  "Actual min": 10975,
+  "Excess min": 895,
+  "Evidence": "TL-47510"
+ },
+ "45172|E9-0919-ABZ-420|REST": {
+  "Reference": "FTL-00083",
+  "id": "page-20f4d12c4c31",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 685,
+  "Excess min": 35,
+  "Evidence": "TL-47510"
+ },
+ "45172|E9-0920-ABZ-675|FDP": {
+  "Reference": "FTL-00084",
+  "id": "page-6190381e519a",
+  "Edition": "Rev 14",
+  "Limit min": 825,
+  "Actual min": 855,
+  "Excess min": 30,
+  "Evidence": "TL-44322"
+ },
+ "45172|E9-0923-ABZ-939|FDP": {
+  "Reference": "FTL-00085",
+  "id": "page-bced46e4fb6a",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 771,
+  "Excess min": 51,
+  "Evidence": ""
+ },
+ "45172|2026-09-27|FLIGHT_28D": {
+  "Reference": "FTL-00086",
+  "id": "page-efa0aa73ae5f",
+  "Edition": "Rev 14",
+  "Limit min": 5400,
+  "Actual min": 5420,
+  "Excess min": 20,
+  "Evidence": "TL-98795"
+ },
+ "45175|E9-0922-ABZ-785|FDP": {
+  "Reference": "FTL-00087",
+  "id": "page-a164c5f8c7c2",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 775,
+  "Excess min": 55,
+  "Evidence": ""
+ },
+ "45175|E9-0923-ABZ-367|FDP": {
+  "Reference": "FTL-00088",
+  "id": "page-d2f5cf19079f",
+  "Edition": "Rev 14",
+  "Limit min": 570,
+  "Actual min": 625,
+  "Excess min": 55,
+  "Evidence": ""
+ },
+ "45175|2026-09-24|DUTY_7D": {
+  "Reference": "FTL-00089",
+  "id": "page-228565c2b7da",
+  "Edition": "Rev 14",
+  "Limit min": 3600,
+  "Actual min": 3660,
+  "Excess min": 60,
+  "Evidence": "VN-717"
+ },
+ "45175|E9-0925-ABZ-759|REST": {
+  "Reference": "FTL-00090",
+  "id": "page-c089afe150bf",
+  "Edition": "Rev 14",
+  "Limit min": 2160,
+  "Actual min": 900,
+  "Excess min": 1260,
+  "Evidence": ""
+ },
+ "45175|E9-0925-ABZ-759|WEEKLY_REST": {
+  "Reference": "FTL-00091",
+  "id": "page-4d7984d0c889",
+  "Edition": "Rev 14",
+  "Limit min": 10080,
+  "Actual min": 11269,
+  "Excess min": 1189,
+  "Evidence": ""
+ },
+ "45269|E9-0909-ABZ-573|FDP": {
+  "Reference": "FTL-00092",
+  "id": "page-22741fef9d73",
+  "Edition": "Rev 13",
+  "Limit min": 690,
+  "Actual min": 716,
+  "Excess min": 26,
+  "Evidence": "TL-28498"
+ },
+ "45269|E9-0916-ABZ-641|WEEKLY_REST": {
+  "Reference": "FTL-00093",
+  "id": "page-bad5966746d7",
+  "Edition": "Rev 14",
+  "Limit min": 10080,
+  "Actual min": 10800,
+  "Excess min": 720,
+  "Evidence": "PFH737"
+ },
+ "45269|E9-0921-ABZ-911|REST": {
+  "Reference": "FTL-00094",
+  "id": "page-eb2f7eea2753",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 690,
+  "Excess min": 30,
+  "Evidence": "VN-639"
+ },
+ "45269|E9-0923-ABZ-584|REST": {
+  "Reference": "FTL-00095",
+  "id": "page-fa84e8f922c9",
+  "Edition": "Rev 14",
+  "Limit min": 810,
+  "Actual min": 760,
+  "Excess min": 50,
+  "Evidence": ""
+ },
+ "45269|2026-09-28|FLIGHT_28D": {
+  "Reference": "FTL-00096",
+  "id": "page-959cecc9946f",
+  "Edition": "Rev 14",
+  "Limit min": 5400,
+  "Actual min": 5420,
+  "Excess min": 20,
+  "Evidence": "PFH738,TL-28498"
+ },
+ "45677|E9-0916-ABZ-679|FDP": {
+  "Reference": "FTL-00097",
+  "id": "page-4952fbcb8cc6",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 654,
+  "Excess min": 24,
+  "Evidence": "TL-50103"
+ },
+ "45677|E9-0921-ABZ-775|FDP": {
+  "Reference": "FTL-00098",
+  "id": "page-a2988d70f7e9",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 733,
+  "Excess min": 13,
+  "Evidence": "VN-119"
+ },
+ "45677|E9-0921-ABZ-775|REST": {
+  "Reference": "FTL-00099",
+  "id": "page-10afe1cec8af",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 667,
+  "Excess min": 53,
+  "Evidence": "VN-119"
+ },
+ "45677|2026-09-22|DUTY_7D": {
+  "Reference": "FTL-00100",
+  "id": "page-3cf3f89d3869",
+  "Edition": "Rev 14",
+  "Limit min": 3600,
+  "Actual min": 3606,
+  "Excess min": 6,
+  "Evidence": "TL-50103,VN-119"
+ },
+ "45677|E9-0924-ABZ-213|DISCRETION": {
+  "Reference": "FTL-00101",
+  "id": "page-623e65b1fcdf",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 648,
+  "Excess min": 18,
+  "Evidence": "VN-648"
+ },
+ "45677|E9-0927-ABZ-899|DISCRETION": {
+  "Reference": "FTL-00102",
+  "id": "page-19a6af256bc2",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 768,
+  "Excess min": 48,
+  "Evidence": "VN-408"
+ },
+ "45677|E9-0928-ABZ-495|REST": {
+  "Reference": "FTL-00103",
+  "id": "page-0e8f828d38a0",
+  "Edition": "Rev 14",
+  "Limit min": 1181,
+  "Actual min": 1132,
+  "Excess min": 49,
+  "Evidence": "CDR-3743,VN-408"
+ },
+ "47639|E9-0904-ABZ-411|DISCRETION": {
+  "Reference": "FTL-00104",
+  "id": "page-a9aa1cd73767",
+  "Edition": "Rev 13",
+  "Limit min": 840,
+  "Actual min": 854,
+  "Excess min": 14,
+  "Evidence": "CDR-1011"
+ },
+ "47639|E9-0908-ABZ-290|FDP": {
+  "Reference": "FTL-00105",
+  "id": "page-651d65419359",
+  "Edition": "Rev 13",
+  "Limit min": 660,
+  "Actual min": 690,
+  "Excess min": 30,
+  "Evidence": ""
+ },
+ "47639|2026-09-10|DUTY_7D": {
+  "Reference": "FTL-00106",
+  "id": "page-dbe6c5b9a354",
+  "Edition": "Rev 13",
+  "Limit min": 3600,
+  "Actual min": 3647,
+  "Excess min": 47,
+  "Evidence": ""
+ },
+ "47639|E9-0918-ABZ-813|FDP": {
+  "Reference": "FTL-00107",
+  "id": "page-63c68c3f0583",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 748,
+  "Excess min": 118,
+  "Evidence": ""
+ },
+ "47639|E9-0920-ABZ-773|FDP": {
+  "Reference": "FTL-00108",
+  "id": "page-81045d2689a4",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 750,
+  "Excess min": 30,
+  "Evidence": "VN-465"
+ },
+ "47639|E9-0926-ABZ-768|DISCRETION": {
+  "Reference": "FTL-00109",
+  "id": "page-37994104f28e",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 775,
+  "Excess min": 25,
+  "Evidence": "TL-62091,TL-82099,TL-83531"
+ },
+ "47639|E9-0927-ABZ-735|REST": {
+  "Reference": "FTL-00110",
+  "id": "page-64b0a9d4dd4d",
+  "Edition": "Rev 14",
+  "Limit min": 860,
+  "Actual min": 840,
+  "Excess min": 20,
+  "Evidence": "CDR-1299,TL-62091,TL-82099,TL-83531"
+ },
+ "47639|E9-0928-ABZ-244|REST": {
+  "Reference": "FTL-00111",
+  "id": "page-1e0b9ce7cea4",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 690,
+  "Excess min": 30,
+  "Evidence": "VN-489"
+ },
+ "48146|E9-0909-ABZ-235|WEEKLY_REST": {
+  "Reference": "FTL-00112",
+  "id": "page-22c44117574e",
+  "Edition": "Rev 13",
+  "Limit min": 10080,
+  "Actual min": 10380,
+  "Excess min": 300,
+  "Evidence": ""
+ },
+ "48146|2026-09-10|DUTY_7D": {
+  "Reference": "FTL-00113",
+  "id": "page-5c8e0e29494e",
+  "Edition": "Rev 13",
+  "Limit min": 3600,
+  "Actual min": 3625,
+  "Excess min": 25,
+  "Evidence": ""
+ },
+ "48146|E9-0919-ABZ-754|REST": {
+  "Reference": "FTL-00114",
+  "id": "page-bf5f48189520",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 660,
+  "Excess min": 60,
+  "Evidence": "VN-208"
+ },
+ "48146|E9-0921-ABZ-287|REST": {
+  "Reference": "FTL-00115",
+  "id": "page-82e99cd125b2",
+  "Edition": "Rev 14",
+  "Limit min": 800,
+  "Actual min": 785,
+  "Excess min": 15,
+  "Evidence": "CDR-8302"
+ },
+ "48146|E9-0922-ABZ-419|DISCRETION": {
+  "Reference": "FTL-00116",
+  "id": "page-9f4c35ada105",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 765,
+  "Excess min": 15,
+  "Evidence": "TL-92444"
+ },
+ "48146|E9-0924-ABZ-625|DISCRETION": {
+  "Reference": "FTL-00117",
+  "id": "page-1d4639100ccd",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 652,
+  "Excess min": 22,
+  "Evidence": ""
+ },
+ "48146|E9-0926-ABZ-644|FDP": {
+  "Reference": "FTL-00118",
+  "id": "page-1e1737da87c2",
+  "Edition": "Rev 14",
+  "Limit min": 690,
+  "Actual min": 715,
+  "Excess min": 25,
+  "Evidence": "TL-93632,TL-95033"
+ },
+ "48146|E9-0928-ABZ-558|FDP": {
+  "Reference": "FTL-00119",
+  "id": "page-3f63efcc9a3e",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 660,
+  "Excess min": 30,
+  "Evidence": "VN-285"
+ },
+ "49130|E9-0901-ABZ-658|WEEKLY_REST": {
+  "Reference": "FTL-00120",
+  "id": "page-35ac924c7813",
+  "Edition": "Rev 13",
+  "Limit min": 10080,
+  "Actual min": 29030,
+  "Excess min": 18950,
+  "Evidence": ""
+ },
+ "49130|2026-09-07|DUTY_28D": {
+  "Reference": "FTL-00121",
+  "id": "page-9958cf3f4437",
+  "Edition": "Rev 13",
+  "Limit min": 11400,
+  "Actual min": 11439,
+  "Excess min": 39,
+  "Evidence": ""
+ },
+ "49130|2026-09-22|DUTY_7D": {
+  "Reference": "FTL-00122",
+  "id": "page-4907551b542b",
+  "Edition": "Rev 14",
+  "Limit min": 3600,
+  "Actual min": 3669,
+  "Excess min": 69,
+  "Evidence": "TL-12779,TL-87764"
+ },
+ "49301|E9-0904-ABZ-912|WEEKLY_REST": {
+  "Reference": "FTL-00123",
+  "id": "page-20476ed036f0",
+  "Edition": "Rev 13",
+  "Limit min": 10080,
+  "Actual min": 10815,
+  "Excess min": 735,
+  "Evidence": ""
+ },
+ "49301|E9-0905-ABZ-264|REST": {
+  "Reference": "FTL-00124",
+  "id": "page-02156c8ca8d2",
+  "Edition": "Rev 13",
+  "Limit min": 720,
+  "Actual min": 705,
+  "Excess min": 15,
+  "Evidence": ""
+ },
+ "49301|E9-0908-ABZ-319|FDP": {
+  "Reference": "FTL-00125",
+  "id": "page-8d9c453254cd",
+  "Edition": "Rev 13",
+  "Limit min": 720,
+  "Actual min": 739,
+  "Excess min": 19,
+  "Evidence": ""
+ },
+ "49301|E9-0913-ABZ-564|FDP": {
+  "Reference": "FTL-00126",
+  "id": "page-d07462acf5ef",
+  "Edition": "Rev 13",
+  "Limit min": 630,
+  "Actual min": 665,
+  "Excess min": 35,
+  "Evidence": "VN-167"
+ },
+ "49301|E9-0918-ABZ-261|FDP": {
+  "Reference": "FTL-00127",
+  "id": "page-4ac20e5bb313",
+  "Edition": "Rev 14",
+  "Limit min": 690,
+  "Actual min": 770,
+  "Excess min": 80,
+  "Evidence": ""
+ },
+ "49301|E9-0922-ABZ-857|FDP": {
+  "Reference": "FTL-00128",
+  "id": "page-fe60d0296db0",
+  "Edition": "Rev 14",
+  "Limit min": 900,
+  "Actual min": 920,
+  "Excess min": 20,
+  "Evidence": "TL-23066"
+ },
+ "49580|E9-0920-ABZ-680|FDP": {
+  "Reference": "FTL-00129",
+  "id": "page-15dc5f2a84d7",
+  "Edition": "Rev 14",
+  "Limit min": 720,
+  "Actual min": 753,
+  "Excess min": 33,
+  "Evidence": ""
+ },
+ "49580|E9-0925-ABZ-618|WEEKLY_REST": {
+  "Reference": "FTL-00130",
+  "id": "page-14c0b29b6fe3",
+  "Edition": "Rev 14",
+  "Limit min": 10080,
+  "Actual min": 10246,
+  "Excess min": 166,
+  "Evidence": ""
+ },
+ "49946|E9-0903-ABZ-972|FDP": {
+  "Reference": "FTL-00131",
+  "id": "page-152dbe1c4a90",
+  "Edition": "Rev 13",
+  "Limit min": 720,
+  "Actual min": 764,
+  "Excess min": 44,
+  "Evidence": ""
+ },
+ "49946|E9-0916-ABZ-897|FDP": {
+  "Reference": "FTL-00132",
+  "id": "page-85a57a04554e",
+  "Edition": "Rev 14",
+  "Limit min": 660,
+  "Actual min": 688,
+  "Excess min": 28,
+  "Evidence": "TL-42478"
+ },
+ "49946|E9-0926-ABZ-953|DISCRETION": {
+  "Reference": "FTL-00133",
+  "id": "page-4bfca4d67363",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 655,
+  "Excess min": 25,
+  "Evidence": "TL-58993,TL-95452"
+ },
+ "49946|E9-0927-ABZ-850|REST": {
+  "Reference": "FTL-00134",
+  "id": "page-07c080f67cde",
+  "Edition": "Rev 14",
+  "Limit min": 775,
+  "Actual min": 755,
+  "Excess min": 20,
+  "Evidence": "CDR-6138,TL-58993,TL-95452"
+ },
+ "49946|2026-09-28|FLIGHT_28D": {
+  "Reference": "FTL-00135",
+  "id": "page-1c541f11b28b",
+  "Edition": "Rev 14",
+  "Limit min": 5400,
+  "Actual min": 5420,
+  "Excess min": 20,
+  "Evidence": "TL-18199,TL-42478,TL-58993,TL-74872,TL-95452"
+ },
+ "37488|E9-0912-ABZ-179|FDP": {
+  "Reference": "FTL-00136",
+  "id": "page-548bddb1f441",
+  "Edition": "Rev 13",
+  "Limit min": 780,
+  "Actual min": 801,
+  "Excess min": 21,
+  "Evidence": ""
+ },
+ "44049|E9-0918-ABZ-262|FDP": {
+  "Reference": "FTL-00137",
+  "id": "page-a166a85565e1",
+  "Edition": "Rev 14",
+  "Limit min": 630,
+  "Actual min": 660,
+  "Excess min": 30,
+  "Evidence": ""
+ },
+ "32200|E9-0902-ABZ-879|FDP": {
+  "Reference": "FTL-00138",
+  "id": "page-fef39450e3e6",
+  "Edition": "Rev 13",
+  "Limit min": 660,
+  "Actual min": 687,
+  "Excess min": 27,
+  "Evidence": ""
+ },
+ "36107|E9-0927-ABZ-263|REST": {
+  "Reference": "FTL-00139",
+  "id": "page-a68f8fd27a6f",
+  "Edition": "Rev 14",
+  "Limit min": 1026,
+  "Actual min": 993,
+  "Excess min": 33,
+  "Evidence": "CDR-4023"
+ },
+ "37712|E9-0924-ABZ-945|FDP": {
+  "Reference": "FTL-00140",
+  "id": "page-060a9636ee60",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 776,
+  "Excess min": 26,
+  "Evidence": "PFH739"
+ },
+ "40672|E9-0920-ABZ-388|REST": {
+  "Reference": "FTL-00141",
+  "id": "page-176ca8c945e2",
+  "Edition": "Rev 14",
+  "Limit min": 960,
+  "Actual min": 935,
+  "Excess min": 25,
+  "Evidence": "CDR-7842"
+ },
+ "45172|E9-0928-ABZ-310|FDP": {
+  "Reference": "FTL-00142",
+  "id": "page-315180038d9b",
+  "Edition": "Rev 14",
+  "Limit min": 750,
+  "Actual min": 778,
+  "Excess min": 28,
+  "Evidence": "PFH740"
+ }
+}

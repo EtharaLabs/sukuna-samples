@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-72664    Aircraft G-FHTD    Crew 39558    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH228 | ABZ | NCL | 06:20 | 07:47 | 1:27
+2 | FH560 | NCL | ABZ | 08:32 | 09:51 | 1:19
+3 | FH799 | ABZ | SYY | 10:44 | 12:09 | 1:25
+4 | FH171 | SYY | ABZ | 12:53 | 14:08 | 1:15

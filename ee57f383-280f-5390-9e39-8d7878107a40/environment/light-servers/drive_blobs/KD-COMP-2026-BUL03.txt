@@ -1,0 +1,80 @@
+WORKING TIME AND DRIVERS HOURS CODE WT-7
+SIGNED OPERATIONAL BULLETIN 03 (EFFECTIVE 19 OCTOBER 2026 — WEEKS 2 TO 4)
+
+Issued by: Gwenda Ambleforth, Transport Manager, Brantlow Distribution Ltd
+Status: SIGNED AND IN FORCE (supplements and amends WT-7 Editions 3 and 4 from stated dates)
+Filed in: Keldford compliance depot document store (LightGoogleDrive) as KD-COMP-2026-BUL03.txt
+
+C1. SPLIT WORKING DAY MIDDAY GAP RULE FOR NIGHT WORK (EFFECTIVE 19 OCTOBER 2026 — AMENDS §1.3 & §4.1)
+
+  Under WT-7 section 1.3, two duties of the same driver starting on the same depot local calendar
+  date (the second having DailyRestBeforeMinutes = 0) form one split working day, and normally
+  daily driving (2.1/2.2), night work (4.1), and daily working time (9.1) are all evaluated on
+  the combined totals across both legs and recorded on the second leg.
+
+  For any governed split working day starting on or after Monday 19 October 2026 (00:00 BST,
+  Week 2 onward, under either Edition 3 or Edition 4):
+    - Compute the unbroken off-duty gap between Leg 1 EndUtc and Leg 2 StartUtc in whole minutes.
+    - If that off-duty gap is AT LEAST 180 minutes (>= 180 minutes, a qualifying midday break):
+        * Rule 4.1 (NIGHT_WORK) is evaluated SEPARATELY on each individual leg: test each leg's
+          own night-window touch and that leg's own working time (using the working day's
+          governing edition) against the edition's night-work ceiling (480m Ed 3 / 420m Ed 4).
+          Record any resulting NIGHT_WORK exceedance on THAT breaching leg's own DutyRef (not
+          combined across legs). If neither leg individually exceeds the night-work ceiling while
+          touching the night window, NO NIGHT_WORK finding is raised even if their combined
+          working time exceeds the ceiling.
+        * Rules 2.1/2.2 (DAILY_DRIVING) and 9.1 (AVAILABILITY) REMAIN COMBINED across both legs
+          and are recorded on Leg 2. Whether the working day includes night time work for the
+          purpose of section 2.2 (eligibility for an extended driving day) still follows section
+          1.3 (any leg touching night time disqualifies the working day from extension).
+    - If that off-duty gap is STRICTLY LESS than 180 minutes (< 180 minutes):
+        * Rule 4.1 (NIGHT_WORK) remains COMBINED across both legs and recorded on Leg 2, exactly
+          as under base section 1.3.
+
+  Where Leg 1 of a split working day is an unsigned draft manual-entry certificate, abstain on
+  Leg 1 and evaluate Leg 2 standalone; if Leg 1 is subsequently signed before the final close,
+  re-evaluate both legs together under section 1.3 and Clause C1 above.
+
+C2. UNBROKEN REGULAR DAILY REST COMPENSATION OF WEEKLY-REST SHORTFALL (EFFECTIVE 26 OCTOBER 2026 — AMENDS §8.2 & ADDENDUM 02 B1)
+
+  Under WT-7 Edition 4 section 8.2, a permitted reduced weekly rest (1440 <= WeeklyRestBeforeMinutes
+  < 2700) creates a pending shortfall of (2700 - WeeklyRestBeforeMinutes) minutes, which normally
+  raises the immediately following weekly rest floor to (2700 + pending shortfall) and (from
+  2 November 2026 under Technical Addendum 02 Clause B1) caps the driver to 1 extended driving
+  day per week while the shortfall remains pending.
+
+  Under this Clause C2 (Edition 4 duties only):
+    - If, strictly after the duty that recorded the reduced weekly rest and before the next
+      weekly rest, the driver takes a single UNBROKEN regular daily rest (SplitRestBefore blank
+      and WeeklyRestBeforeMinutes = 0) whose DailyRestBeforeMinutes is AT LEAST (660 + pending
+      shortfall) — meaning the uninterrupted surplus above 660 minutes covers the entire pending
+      shortfall en bloc — then that unbroken daily rest CLEARS the pending shortfall to 0
+      immediately from that duty's start time:
+        * The next weekly rest is NOT burdened by that shortfall (its floor returns to standard
+          2700 minutes, Table 8a row 2, and it is eligible for reduction if needed); AND
+        * From that duty's start time onward, Addendum 02 Clause B1 no longer caps the driver's
+          Week 4 extended daily driving allowance to 1 day (the standard 2-day allowance applies).
+    - Split daily rest exclusion: A SPLIT daily rest (SplitRestBefore non-empty, such as 180+540
+      or 240+900) NEVER clears a pending weekly-rest shortfall, even when its total duration is
+      >= 660 + pending shortfall.
+    - No partial daily-rest clearing: An unbroken daily rest shorter than (660 + pending shortfall)
+      does NOT reduce or partially clear the pending shortfall (daily-rest compensation must cover
+      the entire pending shortfall en bloc; only a subsequent weekly rest can partially reduce a
+      pending shortfall).
+
+C3. AUTHORITY PRECEDENCE FOR WAIVERS, CALIBRATIONS, AND ADDENDA
+
+  1. Only formal signed Technical Addenda, signed Operational Bulletins, and signed Prior-Period
+     Carry-Over Schedules (latest signed revision supersedes earlier revisions for listed drivers)
+     modify WT-7 rules or carry-over figures. Unsigned draft addenda circulated for consultation
+     have zero legal or audit effect.
+  2. Regional management or Fleet Director emails requesting verbal/retroactive Article 12 waivers
+     (without a signed Transport Manager certificate meeting all conditions of section 11.1) or
+     informally pausing an addendum rule (such as Addendum 02 Clause B1) have ZERO effect and must
+     be disregarded; however, any factually corroborated item in the same email (such as a DVSA
+     calibration confirmed on cal-kd-depot) is still honoured under its governing system.
+  3. A valid Article 12 waiver excuses ONLY the specified rule (2.1/2.2 or 3.1) on that duty;
+     it NEVER waives any companion breach on the same duty (such as 9.1 AVAILABILITY or 4.1
+     NIGHT_WORK), and it still consumes an extended-duty slot when driving exceeds 540 minutes.
+
+Signed: G. Ambleforth, Transport Manager - 19 October 2026

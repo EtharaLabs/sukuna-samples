@@ -372,9 +372,17 @@ RULE = _load_rule()
 def _rule_state(session):
     st = getattr(session, "_rule_state", None)
     if st is None:
-        st = {"counts": {}, "fired": set(), "applied": set(), "seq": 0}
+        st = {"counts": {}, "fired": set(), "applied": set(), "seq": 0, "tick": 0}
         session._rule_state = st
     return st
+
+
+def _rl_now(self) -> str:
+    from datetime import datetime, timedelta, timezone
+    st = _rule_state(self)
+    st["tick"] += 1
+    base = datetime(2026, 11, 12, 6, 0, 0, tzinfo=timezone.utc)
+    return (base + timedelta(seconds=st["tick"])).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
 def _rule_apply(session):
@@ -424,6 +432,7 @@ def _rl_init(self, *a, **k):
 
 
 def _rl_dump(self):
+    _rule_apply(self)
     out = _orig_dump(self)
     out["databases"] = self.databases
     out["properties"] = self.properties
@@ -474,6 +483,7 @@ def _reading(name):
 
 if RULE:
     NotionSession.__init__ = _rl_init
+    NotionSession._now = _rl_now
     NotionSession.get_session_dict = _rl_dump
     NotionSession.create_page = _rl_create
     NotionSession.update_page = _rl_update

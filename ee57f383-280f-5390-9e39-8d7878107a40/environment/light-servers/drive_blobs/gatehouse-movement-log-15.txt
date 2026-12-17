@@ -1,11 +1,8 @@
 KELDFORD REGIONAL DEPOT - GATEHOUSE MOVEMENT LOG
 Page 15 of 90. Times are depot local with the offset shown.
-Entries on this page: 29. Entries in the period: 2600.
+Entries on this page: 30. Entries in the period: 2700.
 
 TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GATE
-2026-10-16T06:00:00+01:00  OUT        BD-DRV-1384   NV70 RZT    KD-1610-148  Weighbridge lane
-2026-10-16T06:00:00+01:00  OUT        BD-DRV-1391   SG73 SRS    KD-1610-157  North barrier
-2026-10-16T06:00:00+01:00  OUT        BD-DRV-1398   WS71 THR    KD-1610-166  North barrier
 2026-10-16T06:00:00+01:00  OUT        BD-DRV-1405   ZD74 VYP    KD-1610-175  Weighbridge lane
 2026-10-16T06:00:00+01:00  OUT        BD-DRV-1412   DP72 WPN    KD-1610-184  North barrier
 2026-10-16T06:00:00+01:00  OUT        BD-DRV-1426   LM73 YXL    KD-1610-202  Weighbridge lane
@@ -29,6 +26,10 @@ TIMESTAMP                  DIRECTION  DRIVER        VEHICLE     DUTY         GAT
 2026-10-16T06:00:00+01:00  OUT        BD-DRV-1573   CL71 MBX    KD-1610-391  Weighbridge lane
 2026-10-16T06:00:00+01:00  OUT        BD-DRV-1580   GX74 NSW    KD-1610-400  North barrier
 2026-10-16T06:00:00+01:00  OUT        BD-DRV-1587   KJ72 PJV    KD-1610-409  Weighbridge lane
+2026-10-16T06:00:00+01:00  OUT        BD-DRV-1594   NV70 RZT    KD-1610-418  Weighbridge lane
+2026-10-16T06:00:00+01:00  OUT        BD-DRV-1601   SG73 SRS    KD-1610-427  North barrier
+2026-10-16T06:00:00+01:00  OUT        BD-DRV-1608   WS71 THR    KD-1610-436  North barrier
 2026-10-16T10:45:00+01:00  IN         BD-DRV-1307   KJ72 PJV    KD-1610-049  North barrier
 2026-10-16T10:45:00+01:00  IN         BD-DRV-1349   HB70 XGM    KD-1610-103  North barrier
 2026-10-16T10:45:00+01:00  IN         BD-DRV-1391   SG73 SRS    KD-1610-157  North barrier
+2026-10-16T10:45:00+01:00  IN         BD-DRV-1433   CL71 MBX    KD-1610-211  North barrier

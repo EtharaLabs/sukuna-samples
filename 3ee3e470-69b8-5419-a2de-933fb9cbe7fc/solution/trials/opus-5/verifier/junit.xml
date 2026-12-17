@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="25" skipped="0" tests="272" time="1.726" timestamp="2026-12-15T07:02:46.008120+05:30" hostname="&lt;host&gt;"><testcase classname="test_outputs" name="test_F01_figures" time="0.120" /><testcase classname="test_outputs" name="test_F01_type" time="0.000" /><testcase classname="test_outputs" name="test_F02_figures" time="0.000" /><testcase classname="test_outputs" name="test_F02_type" time="0.000" /><testcase classname="test_outputs" name="test_F03_figures" time="0.000" /><testcase classname="test_outputs" name="test_F03_type" time="0.000" /><testcase classname="test_outputs" name="test_F04_figures" time="0.000" /><testcase classname="test_outputs" name="test_F04_type" time="0.000" /><testcase classname="test_outputs" name="test_F05_figures" time="0.000" /><testcase classname="test_outputs" name="test_F05_type" time="0.000" /><testcase classname="test_outputs" name="test_F06_figures" time="0.000" /><testcase classname="test_outputs" name="test_F06_type" time="0.000" /><testcase classname="test_outputs" name="test_F07_figures" time="0.000" /><testcase classname="test_outputs" name="test_F07_type" time="0.000" /><testcase classname="test_outputs" name="test_F08_figures" time="0.000" /><testcase classname="test_outputs" name="test_F08_type" time="0.000" /><testcase classname="test_outputs" name="test_F09_figures" time="0.000" /><testcase classname="test_outputs" name="test_F09_type" time="0.000" /><testcase classname="test_outputs" name="test_F10_figures" time="0.000" /><testcase classname="test_outputs" name="test_F10_type" time="0.000" /><testcase classname="test_outputs" name="test_F11_figures" time="0.000" /><testcase classname="test_outputs" name="test_F11_type" time="0.000" /><testcase classname="test_outputs" name="test_F12_figures" time="0.000" /><testcase classname="test_outputs" name="test_F12_type" time="0.000" /><testcase classname="test_outputs" name="test_F13_figures" time="0.000" /><testcase classname="test_outputs" name="test_F13_type" time="0.000" /><testcase classname="test_outputs" name="test_F14_figures" time="0.000" /><testcase classname="test_outputs" name="test_F14_type" time="0.000"><failure message="AssertionError: F14 type not met&#10;assert 0.5 == 1.0&#10; +  where 0.5 = finding_item('F14')">def test_F14_type():
+&gt;       assert finding_item("F14") == FULL_CREDIT, "F14 type not met"
+E       AssertionError: F14 type not met
+E       assert 0.5 == 1.0
+E        +  where 0.5 = finding_item('F14')
+
+test_outputs.py:2994: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F15_figures" time="0.000" /><testcase classname="test_outputs" name="test_F15_type" time="0.000" /><testcase classname="test_outputs" name="test_F16_figures" time="0.000" /><testcase classname="test_outputs" name="test_F16_type" time="0.000" /><testcase classname="test_outputs" name="test_F17_figures" time="0.000" /><testcase classname="test_outputs" name="test_F17_type" time="0.000" /><testcase classname="test_outputs" name="test_F18_figures" time="0.001"><failure message="AssertionError: F18 figures not met&#10;assert 0.0 &gt;= 0.5&#10; +  where 0.0 = finding_item('F18')">def test_F18_figures():
+&gt;       assert finding_item("F18") &gt;= FIGURES_CREDIT, "F18 figures not met"
+E       AssertionError: F18 figures not met
+E       assert 0.0 &gt;= 0.5
+E        +  where 0.0 = finding_item('F18')
+
+test_outputs.py:3029: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F18_type" time="0.000"><failure message="AssertionError: F18 type not met&#10;assert 0.0 == 1.0&#10; +  where 0.0 = finding_item('F18')">def test_F18_type():
+&gt;       assert finding_item("F18") == FULL_CREDIT, "F18 type not met"
+E       AssertionError: F18 type not met
+E       assert 0.0 == 1.0
+E        +  where 0.0 = finding_item('F18')
+
+test_outputs.py:3034: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F19_figures" time="0.000" /><testcase classname="test_outputs" name="test_F19_type" time="0.000" /><testcase classname="test_outputs" name="test_F20_figures" time="0.000" /><testcase classname="test_outputs" name="test_F20_type" time="0.000" /><testcase classname="test_outputs" name="test_F21_figures" time="0.000" /><testcase classname="test_outputs" name="test_F21_type" time="0.000" /><testcase classname="test_outputs" name="test_F22_figures" time="0.000" /><testcase classname="test_outputs" name="test_F22_type" time="0.000" /><testcase classname="test_outputs" name="test_F23_figures" time="0.000" /><testcase classname="test_outputs" name="test_F23_type" time="0.000"><failure message="AssertionError: F23 type not met&#10;assert 0.5 == 1.0&#10; +  where 0.5 = finding_item('F23')">def test_F23_type():
+&gt;       assert finding_item("F23") == FULL_CREDIT, "F23 type not met"
+E       AssertionError: F23 type not met
+E       assert 0.5 == 1.0
+E        +  where 0.5 = finding_item('F23')
+
+test_outputs.py:3084: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F24_figures" time="0.000" /><testcase classname="test_outputs" name="test_F24_type" time="0.000" /><testcase classname="test_outputs" name="test_F25_figures" time="0.000" /><testcase classname="test_outputs" name="test_F25_type" time="0.000" /><testcase classname="test_outputs" name="test_F26_figures" time="0.000" /><testcase classname="test_outputs" name="test_F26_type" time="0.000" /><testcase classname="test_outputs" name="test_F27_figures" time="0.000" /><testcase classname="test_outputs" name="test_F27_type" time="0.000" /><testcase classname="test_outputs" name="test_F28_figures" time="0.000" /><testcase classname="test_outputs" name="test_F28_type" time="0.000" /><testcase classname="test_outputs" name="test_F29_figures" time="0.000" /><testcase classname="test_outputs" name="test_F29_type" time="0.000" /><testcase classname="test_outputs" name="test_F30_figures" time="0.000" /><testcase classname="test_outputs" name="test_F30_type" time="0.000" /><testcase classname="test_outputs" name="test_F31_figures" time="0.000" /><testcase classname="test_outputs" name="test_F31_type" time="0.000" /><testcase classname="test_outputs" name="test_F32_figures" time="0.000" /><testcase classname="test_outputs" name="test_F32_type" time="0.000" /><testcase classname="test_outputs" name="test_F33_figures" time="0.000" /><testcase classname="test_outputs" name="test_F33_type" time="0.000" /><testcase classname="test_outputs" name="test_F34_figures" time="0.000" /><testcase classname="test_outputs" name="test_F34_type" time="0.000" /><testcase classname="test_outputs" name="test_F35_figures" time="0.000" /><testcase classname="test_outputs" name="test_F35_type" time="0.000" /><testcase classname="test_outputs" name="test_F36_figures" time="0.000" /><testcase classname="test_outputs" name="test_F36_type" time="0.000" /><testcase classname="test_outputs" name="test_F37_figures" time="0.000" /><testcase classname="test_outputs" name="test_F37_type" time="0.000" /><testcase classname="test_outputs" name="test_F38_figures" time="0.000" /><testcase classname="test_outputs" name="test_F38_type" time="0.000" /><testcase classname="test_outputs" name="test_F39_figures" time="0.000" /><testcase classname="test_outputs" name="test_F39_type" time="0.000" /><testcase classname="test_outputs" name="test_F40_figures" time="0.000" /><testcase classname="test_outputs" name="test_F40_type" time="0.000" /><testcase classname="test_outputs" name="test_F41_figures" time="0.000" /><testcase classname="test_outputs" name="test_F41_type" time="0.000" /><testcase classname="test_outputs" name="test_F42_figures" time="0.000" /><testcase classname="test_outputs" name="test_F42_type" time="0.000" /><testcase classname="test_outputs" name="test_F43_figures" time="0.000" /><testcase classname="test_outputs" name="test_F43_type" time="0.000" /><testcase classname="test_outputs" name="test_F44_figures" time="0.000" /><testcase classname="test_outputs" name="test_F44_type" time="0.000" /><testcase classname="test_outputs" name="test_F45_figures" time="0.000" /><testcase classname="test_outputs" name="test_F45_type" time="0.000" /><testcase classname="test_outputs" name="test_F46_figures" time="0.000" /><testcase classname="test_outputs" name="test_F46_type" time="0.000" /><testcase classname="test_outputs" name="test_F47_figures" time="0.000" /><testcase classname="test_outputs" name="test_F47_type" time="0.000" /><testcase classname="test_outputs" name="test_F48_figures" time="0.000" /><testcase classname="test_outputs" name="test_F48_type" time="0.000" /><testcase classname="test_outputs" name="test_F49_figures" time="0.000" /><testcase classname="test_outputs" name="test_F49_type" time="0.000" /><testcase classname="test_outputs" name="test_F50_figures" time="0.000" /><testcase classname="test_outputs" name="test_F50_type" time="0.000" /><testcase classname="test_outputs" name="test_F51_figures" time="0.000" /><testcase classname="test_outputs" name="test_F51_type" time="0.000" /><testcase classname="test_outputs" name="test_F52_figures" time="0.000" /><testcase classname="test_outputs" name="test_F52_type" time="0.000" /><testcase classname="test_outputs" name="test_F53_figures" time="0.000" /><testcase classname="test_outputs" name="test_F53_type" time="0.000" /><testcase classname="test_outputs" name="test_F54_figures" time="0.000" /><testcase classname="test_outputs" name="test_F54_type" time="0.000" /><testcase classname="test_outputs" name="test_F55_figures" time="0.000" /><testcase classname="test_outputs" name="test_F55_type" time="0.000" /><testcase classname="test_outputs" name="test_F56_figures" time="0.000" /><testcase classname="test_outputs" name="test_F56_type" time="0.000" /><testcase classname="test_outputs" name="test_F57_figures" time="0.000" /><testcase classname="test_outputs" name="test_F57_type" time="0.000" /><testcase classname="test_outputs" name="test_F58_figures" time="0.000" /><testcase classname="test_outputs" name="test_F58_type" time="0.000" /><testcase classname="test_outputs" name="test_F59_figures" time="0.000" /><testcase classname="test_outputs" name="test_F59_type" time="0.000" /><testcase classname="test_outputs" name="test_F60_figures" time="0.000" /><testcase classname="test_outputs" name="test_F60_type" time="0.000" /><testcase classname="test_outputs" name="test_F61_figures" time="0.000" /><testcase classname="test_outputs" name="test_F61_type" time="0.000" /><testcase classname="test_outputs" name="test_F62_figures" time="0.000" /><testcase classname="test_outputs" name="test_F62_type" time="0.000" /><testcase classname="test_outputs" name="test_F63_figures" time="0.000" /><testcase classname="test_outputs" name="test_F63_type" time="0.000" /><testcase classname="test_outputs" name="test_F64_figures" time="0.000"><failure message="AssertionError: F64 figures not met&#10;assert 0.0 &gt;= 0.5&#10; +  where 0.0 = finding_item('F64')">def test_F64_figures():
+&gt;       assert finding_item("F64") &gt;= FIGURES_CREDIT, "F64 figures not met"
+E       AssertionError: F64 figures not met
+E       assert 0.0 &gt;= 0.5
+E        +  where 0.0 = finding_item('F64')
+
+test_outputs.py:3489: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F64_type" time="0.000"><failure message="AssertionError: F64 type not met&#10;assert 0.0 == 1.0&#10; +  where 0.0 = finding_item('F64')">def test_F64_type():
+&gt;       assert finding_item("F64") == FULL_CREDIT, "F64 type not met"
+E       AssertionError: F64 type not met
+E       assert 0.0 == 1.0
+E        +  where 0.0 = finding_item('F64')
+
+test_outputs.py:3494: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F65_figures" time="0.000" /><testcase classname="test_outputs" name="test_F65_type" time="0.000" /><testcase classname="test_outputs" name="test_F66_figures" time="0.000"><failure message="AssertionError: F66 figures not met&#10;assert 0.0 &gt;= 0.5&#10; +  where 0.0 = finding_item('F66')">def test_F66_figures():
+&gt;       assert finding_item("F66") &gt;= FIGURES_CREDIT, "F66 figures not met"
+E       AssertionError: F66 figures not met
+E       assert 0.0 &gt;= 0.5
+E        +  where 0.0 = finding_item('F66')
+
+test_outputs.py:3509: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F66_type" time="0.000"><failure message="AssertionError: F66 type not met&#10;assert 0.0 == 1.0&#10; +  where 0.0 = finding_item('F66')">def test_F66_type():
+&gt;       assert finding_item("F66") == FULL_CREDIT, "F66 type not met"
+E       AssertionError: F66 type not met
+E       assert 0.0 == 1.0
+E        +  where 0.0 = finding_item('F66')
+
+test_outputs.py:3514: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F67_figures" time="0.000" /><testcase classname="test_outputs" name="test_F67_type" time="0.000" /><testcase classname="test_outputs" name="test_F68_figures" time="0.000" /><testcase classname="test_outputs" name="test_F68_type" time="0.000" /><testcase classname="test_outputs" name="test_F69_figures" time="0.000" /><testcase classname="test_outputs" name="test_F69_type" time="0.001" /><testcase classname="test_outputs" name="test_F70_figures" time="0.000" /><testcase classname="test_outputs" name="test_F70_type" time="0.000" /><testcase classname="test_outputs" name="test_F71_figures" time="0.000" /><testcase classname="test_outputs" name="test_F71_type" time="0.000" /><testcase classname="test_outputs" name="test_F72_figures" time="0.000" /><testcase classname="test_outputs" name="test_F72_type" time="0.000" /><testcase classname="test_outputs" name="test_F73_figures" time="0.000" /><testcase classname="test_outputs" name="test_F73_type" time="0.000" /><testcase classname="test_outputs" name="test_F74_figures" time="0.000" /><testcase classname="test_outputs" name="test_F74_type" time="0.000" /><testcase classname="test_outputs" name="test_F75_figures" time="0.000" /><testcase classname="test_outputs" name="test_F75_type" time="0.000" /><testcase classname="test_outputs" name="test_F76_figures" time="0.000" /><testcase classname="test_outputs" name="test_F76_type" time="0.000" /><testcase classname="test_outputs" name="test_F77_figures" time="0.000" /><testcase classname="test_outputs" name="test_F77_type" time="0.000" /><testcase classname="test_outputs" name="test_F78_figures" time="0.000" /><testcase classname="test_outputs" name="test_F78_type" time="0.000" /><testcase classname="test_outputs" name="test_F79_figures" time="0.000" /><testcase classname="test_outputs" name="test_F79_type" time="0.000" /><testcase classname="test_outputs" name="test_F80_figures" time="0.000" /><testcase classname="test_outputs" name="test_F80_type" time="0.000" /><testcase classname="test_outputs" name="test_F81_figures" time="0.000" /><testcase classname="test_outputs" name="test_F81_type" time="0.000" /><testcase classname="test_outputs" name="test_F82_figures" time="0.000" /><testcase classname="test_outputs" name="test_F82_type" time="0.000" /><testcase classname="test_outputs" name="test_F83_figures" time="0.001"><failure message="AssertionError: F83 figures not met&#10;assert 0.0 &gt;= 0.5&#10; +  where 0.0 = finding_item('F83')">def test_F83_figures():
+&gt;       assert finding_item("F83") &gt;= FIGURES_CREDIT, "F83 figures not met"
+E       AssertionError: F83 figures not met
+E       assert 0.0 &gt;= 0.5
+E        +  where 0.0 = finding_item('F83')
+
+test_outputs.py:3679: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F83_type" time="0.000"><failure message="AssertionError: F83 type not met&#10;assert 0.0 == 1.0&#10; +  where 0.0 = finding_item('F83')">def test_F83_type():
+&gt;       assert finding_item("F83") == FULL_CREDIT, "F83 type not met"
+E       AssertionError: F83 type not met
+E       assert 0.0 == 1.0
+E        +  where 0.0 = finding_item('F83')
+
+test_outputs.py:3684: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F84_figures" time="0.000" /><testcase classname="test_outputs" name="test_F84_type" time="0.000" /><testcase classname="test_outputs" name="test_F85_figures" time="0.000" /><testcase classname="test_outputs" name="test_F85_type" time="0.000" /><testcase classname="test_outputs" name="test_F86_figures" time="0.000" /><testcase classname="test_outputs" name="test_F86_type" time="0.000" /><testcase classname="test_outputs" name="test_F87_figures" time="0.000" /><testcase classname="test_outputs" name="test_F87_type" time="0.000" /><testcase classname="test_outputs" name="test_F88_figures" time="0.000" /><testcase classname="test_outputs" name="test_F88_type" time="0.000" /><testcase classname="test_outputs" name="test_F89_figures" time="0.000"><failure message="AssertionError: F89 figures not met&#10;assert 0.0 &gt;= 0.5&#10; +  where 0.0 = finding_item('F89')">def test_F89_figures():
+&gt;       assert finding_item("F89") &gt;= FIGURES_CREDIT, "F89 figures not met"
+E       AssertionError: F89 figures not met
+E       assert 0.0 &gt;= 0.5
+E        +  where 0.0 = finding_item('F89')
+
+test_outputs.py:3739: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F89_type" time="0.000"><failure message="AssertionError: F89 type not met&#10;assert 0.0 == 1.0&#10; +  where 0.0 = finding_item('F89')">def test_F89_type():
+&gt;       assert finding_item("F89") == FULL_CREDIT, "F89 type not met"
+E       AssertionError: F89 type not met
+E       assert 0.0 == 1.0
+E        +  where 0.0 = finding_item('F89')
+
+test_outputs.py:3744: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F90_figures" time="0.000" /><testcase classname="test_outputs" name="test_F90_type" time="0.000" /><testcase classname="test_outputs" name="test_F91_figures" time="0.000" /><testcase classname="test_outputs" name="test_F91_type" time="0.000" /><testcase classname="test_outputs" name="test_F92_figures" time="0.000" /><testcase classname="test_outputs" name="test_F92_type" time="0.000"><failure message="AssertionError: F92 type not met&#10;assert 0.5 == 1.0&#10; +  where 0.5 = finding_item('F92')">def test_F92_type():
+&gt;       assert finding_item("F92") == FULL_CREDIT, "F92 type not met"
+E       AssertionError: F92 type not met
+E       assert 0.5 == 1.0
+E        +  where 0.5 = finding_item('F92')
+
+test_outputs.py:3774: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_F93_figures" time="0.000" /><testcase classname="test_outputs" name="test_F93_type" time="0.000" /><testcase classname="test_outputs" name="test_F94_figures" time="0.000" /><testcase classname="test_outputs" name="test_F94_type" time="0.000" /><testcase classname="test_outputs" name="test_F95_figures" time="0.000" /><testcase classname="test_outputs" name="test_F95_type" time="0.000" /><testcase classname="test_outputs" name="test_F96_figures" time="0.000" /><testcase classname="test_outputs" name="test_F96_type" time="0.000" /><testcase classname="test_outputs" name="test_F97_figures" time="0.000" /><testcase classname="test_outputs" name="test_F97_type" time="0.000" /><testcase classname="test_outputs" name="test_F98_figures" time="0.000" /><testcase classname="test_outputs" name="test_F98_type" time="0.000" /><testcase classname="test_outputs" name="test_F99_figures" time="0.000" /><testcase classname="test_outputs" name="test_F99_type" time="0.000" /><testcase classname="test_outputs" name="test_F100_figures" time="0.000" /><testcase classname="test_outputs" name="test_F100_type" time="0.000" /><testcase classname="test_outputs" name="test_R01" time="0.000" /><testcase classname="test_outputs" name="test_R02" time="0.004" /><testcase classname="test_outputs" name="test_R03" time="0.000" /><testcase classname="test_outputs" name="test_R04" time="0.003" /><testcase classname="test_outputs" name="test_R05" time="0.003" /><testcase classname="test_outputs" name="test_R06" time="0.003" /><testcase classname="test_outputs" name="test_R07" time="0.004" /><testcase classname="test_outputs" name="test_R08" time="0.000" /><testcase classname="test_outputs" name="test_R09" time="0.000" /><testcase classname="test_outputs" name="test_R10" time="0.011"><failure message="AssertionError: R10 not met&#10;assert False == 1&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726eac0&gt;()">def test_R10():
+&gt;       assert VERDICTS["R10"]() == 1, "R10 not met"
+E       AssertionError: R10 not met
+E       assert False == 1
+E        +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726eac0&gt;()
+
+test_outputs.py:3904: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R11" time="0.000" /><testcase classname="test_outputs" name="test_R12" time="0.000" /><testcase classname="test_outputs" name="test_R13" time="0.004" /><testcase classname="test_outputs" name="test_R14" time="0.004" /><testcase classname="test_outputs" name="test_R16" time="0.001" /><testcase classname="test_outputs" name="test_R17" time="0.000" /><testcase classname="test_outputs" name="test_R18" time="0.000" /><testcase classname="test_outputs" name="test_R19" time="0.001" /><testcase classname="test_outputs" name="test_R20" time="0.000"><failure message="AssertionError: R20 not met&#10;assert False == 1&#10; +  where False = &lt;function r20 at 0x107259da0&gt;()">def test_R20():
+&gt;       assert VERDICTS["R20"]() == 1, "R20 not met"
+E       AssertionError: R20 not met
+E       assert False == 1
+E        +  where False = &lt;function r20 at 0x107259da0&gt;()
+
+test_outputs.py:3949: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R21" time="0.000" /><testcase classname="test_outputs" name="test_R22" time="0.000" /><testcase classname="test_outputs" name="test_R23" time="0.001" /><testcase classname="test_outputs" name="test_R25" time="0.001" /><testcase classname="test_outputs" name="test_R27" time="0.001"><failure message="AssertionError: R27 not met&#10;assert False == 1&#10; +  where False = &lt;function r27 at 0x107259e40&gt;()">def test_R27():
+&gt;       assert VERDICTS["R27"]() == 1, "R27 not met"
+E       AssertionError: R27 not met
+E       assert False == 1
+E        +  where False = &lt;function r27 at 0x107259e40&gt;()
+
+test_outputs.py:3974: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R28" time="0.003"><failure message="AssertionError: R28 not met&#10;assert False == 1&#10; +  where False = &lt;function r28 at 0x10725a2a0&gt;()">def test_R28():
+&gt;       assert VERDICTS["R28"]() == 1, "R28 not met"
+E       AssertionError: R28 not met
+E       assert False == 1
+E        +  where False = &lt;function r28 at 0x10725a2a0&gt;()
+
+test_outputs.py:3979: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R29" time="0.000"><failure message="AssertionError: R29 not met&#10;assert False == 1&#10; +  where False = &lt;function r29 at 0x107259f80&gt;()">def test_R29():
+&gt;       assert VERDICTS["R29"]() == 1, "R29 not met"
+E       AssertionError: R29 not met
+E       assert False == 1
+E        +  where False = &lt;function r29 at 0x107259f80&gt;()
+
+test_outputs.py:3984: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R32" time="0.000"><failure message="AssertionError: R32 not met&#10;assert False == 1&#10; +  where False = &lt;function r32 at 0x10725aac0&gt;()">def test_R32():
+&gt;       assert VERDICTS["R32"]() == 1, "R32 not met"
+E       AssertionError: R32 not met
+E       assert False == 1
+E        +  where False = &lt;function r32 at 0x10725aac0&gt;()
+
+test_outputs.py:3989: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R33" time="0.000"><failure message="AssertionError: R33 not met&#10;assert False == 1&#10; +  where False = &lt;function r33 at 0x10725ab60&gt;()">def test_R33():
+&gt;       assert VERDICTS["R33"]() == 1, "R33 not met"
+E       AssertionError: R33 not met
+E       assert False == 1
+E        +  where False = &lt;function r33 at 0x10725ab60&gt;()
+
+test_outputs.py:3994: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R34" time="0.001" /><testcase classname="test_outputs" name="test_R35" time="0.000"><failure message="AssertionError: R35 not met&#10;assert False == 1&#10; +  where False = &lt;function r35 at 0x10725ac00&gt;()">def test_R35():
+&gt;       assert VERDICTS["R35"]() == 1, "R35 not met"
+E       AssertionError: R35 not met
+E       assert False == 1
+E        +  where False = &lt;function r35 at 0x10725ac00&gt;()
+
+test_outputs.py:4004: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_R37" time="0.003" /><testcase classname="test_outputs" name="test_R38" time="0.000" /><testcase classname="test_outputs" name="test_R39" time="0.000" /><testcase classname="test_outputs" name="test_R40" time="0.000" /><testcase classname="test_outputs" name="test_R41" time="0.000" /><testcase classname="test_outputs" name="test_R42" time="0.000" /><testcase classname="test_outputs" name="test_N01" time="0.005" /><testcase classname="test_outputs" name="test_N02" time="0.001" /><testcase classname="test_outputs" name="test_N03" time="0.004"><failure message="AssertionError: N03 not met&#10;assert False == 1&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726e700&gt;()">def test_N03():
+&gt;       assert VERDICTS["N03"]() == 1, "N03 not met"
+E       AssertionError: N03 not met
+E       assert False == 1
+E        +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726e700&gt;()
+
+test_outputs.py:4049: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N04" time="0.003"><failure message="AssertionError: N04 not met&#10;assert False == 1&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726e7a0&gt;()">def test_N04():
+&gt;       assert VERDICTS["N04"]() == 1, "N04 not met"
+E       AssertionError: N04 not met
+E       assert False == 1
+E        +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726e7a0&gt;()
+
+test_outputs.py:4054: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N05" time="0.003"><failure message="AssertionError: N05 not met&#10;assert False == 1&#10; +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726e840&gt;()">def test_N05():
+&gt;       assert VERDICTS["N05"]() == 1, "N05 not met"
+E       AssertionError: N05 not met
+E       assert False == 1
+E        +  where False = &lt;function &lt;lambda&gt;.&lt;locals&gt;.&lt;lambda&gt; at 0x10726e840&gt;()
+
+test_outputs.py:4059: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N06" time="0.001" /><testcase classname="test_outputs" name="test_N07" time="0.001" /><testcase classname="test_outputs" name="test_N08" time="0.000"><failure message="AssertionError: N08 not met&#10;assert False == 1&#10; +  where False = &lt;function n08 at 0x10725b880&gt;()">def test_N08():
+&gt;       assert VERDICTS["N08"]() == 1, "N08 not met"
+E       AssertionError: N08 not met
+E       assert False == 1
+E        +  where False = &lt;function n08 at 0x10725b880&gt;()
+
+test_outputs.py:4074: AssertionError</failure></testcase><testcase classname="test_outputs" name="test_N09" time="0.001" /><testcase classname="test_outputs" name="test_N10" time="0.092" /><testcase classname="test_outputs" name="test_N11" time="0.075" /><testcase classname="test_outputs" name="test_N12" time="0.046" /><testcase classname="test_outputs" name="test_N13" time="0.001" /><testcase classname="test_outputs" name="test_N14" time="0.001" /><testcase classname="test_outputs" name="test_N15" time="0.002" /><testcase classname="test_outputs" name="test_N16" time="0.010" /><testcase classname="test_outputs" name="test_N17" time="0.012" /><testcase classname="test_outputs" name="test_N18" time="0.001" /><testcase classname="test_outputs" name="test_N19" time="0.001" /><testcase classname="test_outputs" name="test_N20" time="0.001" /><testcase classname="test_outputs" name="test_N21" time="0.001" /><testcase classname="test_outputs" name="test_N22" time="0.002" /><testcase classname="test_outputs" name="test_N23" time="0.001" /><testcase classname="test_outputs" name="test_N24" time="0.001" /><testcase classname="test_outputs" name="test_N25" time="0.001" /><testcase classname="test_outputs" name="test_N26" time="0.001" /><testcase classname="test_outputs" name="test_N27" time="0.004" /><testcase classname="test_outputs" name="test_N28" time="0.002" /><testcase classname="test_outputs" name="test_N29" time="0.006" /><testcase classname="test_outputs" name="test_N30" time="0.001" /><testcase classname="test_outputs" name="test_N31" time="0.000" /><testcase classname="test_outputs" name="test_N32" time="0.013" /><testcase classname="test_outputs" name="test_N33" time="0.001" /><testcase classname="test_outputs" name="test_N34" time="0.001" /><testcase classname="test_outputs" name="test_N35" time="0.001" /><testcase classname="test_outputs" name="test_N36" time="0.001" /></testsuite></testsuites>

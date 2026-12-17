@@ -69,11 +69,11 @@ async def get_message(message_id: str, session_id: str):
 
 
 @mcp.tool
-async def send_mail(to_recipients: List[str], session_id: str, subject: str | None = None, content: str | None = None, content_type: str = "HTML"):
+async def send_mail(to_recipients: List[str], session_id: str, subject: str | None = None, content: str | None = None, content_type: str = "HTML", cc_recipients: List[str] | None = None, bcc_recipients: List[str] | None = None):
 	session, err = get_session(session_id)
 	if err:
 		return err
-	return session.outlook_session.send_mail(subject, content, to_recipients, content_type)
+	return session.outlook_session.send_mail(subject, content, to_recipients, content_type, cc_recipients, bcc_recipients)
 
 
 @mcp.tool

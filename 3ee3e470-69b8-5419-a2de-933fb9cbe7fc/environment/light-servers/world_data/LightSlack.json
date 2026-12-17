@@ -10,6 +10,10 @@
   },
   {
    "channel_id": "C0CRNNOTICE",
+   "user_id": "U0CRNSUP"
+  },
+  {
+   "channel_id": "C0CRNNOTICE",
    "user_id": "U0CRNDESK"
   },
   {
@@ -26,11 +30,19 @@
   },
   {
    "channel_id": "C0CRNDESK",
+   "user_id": "U0CRNSUP"
+  },
+  {
+   "channel_id": "C0CRNDESK",
    "user_id": "U0CRNDESK"
   },
   {
    "channel_id": "C0CRNDESK",
    "user_id": "U0CRNLIA"
+  },
+  {
+   "channel_id": "C0CRNLIAISON",
+   "user_id": "U0CRNSUP"
   },
   {
    "channel_id": "C0CRNLIAISON",
@@ -105,6 +117,15 @@
    "user_id": "U0CRNDESK"
   },
   {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Senior Duty Supervisor update - confirmed handover on CRN-2210-173 at 2026-10-22T15:50:00+01:00 from CW312R to radio handle CW324R before site clear: please assign any response finding to CW324R. Also confirming the [TENTATIVE] hold on CRN-2310-159 was verbally cleared by control, treat it as an authorised hold for the October return.",
+   "thread_ts": null,
+   "ts": "1761750000.000100",
+   "user_id": "U0CRNSUP"
+  },
+  {
    "channel_id": "C0CRNLIAISON",
    "reactions": [],
    "reply_count": 0,
@@ -112,6 +133,249 @@
    "thread_ts": null,
    "ts": "1762000000.000100",
    "user_id": "U0CRNLIA"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-1910-187 at CWK-LOWER-MERE: primary crew CW313R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761010137.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-1910-187: verbal relief logged at 2026-10-19T13:41:00+01:00 from CW313R to radio handle CW322R (before site clear).",
+   "thread_ts": "1761010137.000100",
+   "ts": "1761010137.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2010-159 at CWK-NORTHGATE: primary crew CW313R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761010274.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2010-159: verbal relief logged at 2026-10-20T12:03:00+01:00 from CW313R to radio handle CW337R (before site clear).",
+   "thread_ts": "1761010274.000100",
+   "ts": "1761010274.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2010-187 at CWK-NORTHGATE: primary crew CW319R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761010411.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2010-187: verbal relief logged at 2026-10-20T16:05:00+01:00 from CW319R to radio handle CW334R (before site clear).",
+   "thread_ts": "1761010411.000100",
+   "ts": "1761010411.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Heads up on CRN-2110-166 - engineer mentioned maybe swapping with CW343R later if the call runs late, nothing confirmed by control.",
+   "thread_ts": null,
+   "ts": "1761110548.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2110-187 at CWK-FIVE-OAKS: primary crew CW325R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761010685.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2110-187: verbal relief logged at 2026-10-21T13:07:00+01:00 from CW325R to radio handle CW316R (before site clear).",
+   "thread_ts": "1761010685.000100",
+   "ts": "1761010685.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2210-187 at CWK-STOURBANK: primary crew CW331R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761010822.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2210-187: verbal relief logged at 2026-10-22T17:39:00+01:00 from CW331R to radio handle CW337R (before site clear).",
+   "thread_ts": "1761010822.000100",
+   "ts": "1761010822.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2310-145 at CWK-GRENVILLE-WAY: primary crew CW334R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761010959.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2310-145: verbal relief logged at 2026-10-23T12:51:00+01:00 from CW334R to radio handle CW340R (before site clear).",
+   "thread_ts": "1761010959.000100",
+   "ts": "1761010959.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2310-180 at CWK-NORTHGATE: primary crew CW313R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761011096.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2310-180: verbal relief logged at 2026-10-23T16:56:00+01:00 from CW313R to radio handle CW331R (before site clear).",
+   "thread_ts": "1761011096.000100",
+   "ts": "1761011096.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2510-173 at CWK-SALTMARSH: primary crew CW319R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761011233.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2510-173: verbal relief logged at 2026-10-25T01:11:00+00:00 from CW319R to radio handle CW331R (before site clear).",
+   "thread_ts": "1761011233.000100",
+   "ts": "1761011233.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-2610-194 at CWK-GRENVILLE-WAY: primary crew CW316R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761011370.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-2610-194: verbal relief logged at 2026-10-26T15:18:00+00:00 from CW316R to radio handle CW328R (before site clear).",
+   "thread_ts": "1761011370.000100",
+   "ts": "1761011370.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Dispatch log update for CRN-3010-194 at CWK-FIVE-OAKS: primary crew CW334R on site, verbal relief cover logged in thread.",
+   "thread_ts": null,
+   "ts": "1761011507.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "[HANDOVER CONFIRMED] CRN-3010-194: verbal relief logged at 2026-10-30T16:33:00+00:00 from CW334R to radio handle CW319R (before site clear).",
+   "thread_ts": "1761011507.000100",
+   "ts": "1761011507.000200",
+   "user_id": "U0CRNCTL"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Depot telemetry sync check: Week 2 van GPS logs uploaded to archive.",
+   "thread_ts": null,
+   "ts": "1761810173.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Confirmed uploaded; no manual handover adjustments raised on this batch.",
+   "thread_ts": "1761810173.000100",
+   "ts": "1761810173.000200",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Stores counter note: Friday evening lock-up moved to 18:30 for stocktake.",
+   "thread_ts": null,
+   "ts": "1761810346.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Noted on the desk log; out-of-hours parts wait still goes through the live wait log.",
+   "thread_ts": "1761810346.000100",
+   "ts": "1761810346.000200",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 1,
+   "text": "Weekend standby rota check: Calderwick radio channel 4 testing complete.",
+   "thread_ts": null,
+   "ts": "1761810519.000100",
+   "user_id": "U0CRNDESK"
+  },
+  {
+   "channel_id": "C0CRNDESK",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Signal clear across Northgate and Stourbank; standby cover unchanged.",
+   "thread_ts": "1761810519.000100",
+   "ts": "1761810519.000200",
+   "user_id": "U0CRNDESK"
   }
  ],
  "team": {
@@ -131,6 +395,12 @@
    "is_admin": false,
    "is_bot": false,
    "name": "s.blackmarsh"
+  },
+  {
+   "id": "U0CRNSUP",
+   "is_admin": false,
+   "is_bot": false,
+   "name": "d.kerrigan"
   },
   {
    "id": "U0CRNDESK",

@@ -53,7 +53,7 @@ async def logout(session_id: str | None = None):
 
 
 @mcp.tool
-async def list_users(session_id: str, start_cursor: str | None = None, page_size: int = 50):
+async def list_users(session_id: str, start_cursor: str | None = None, page_size: int = 250):
 	session, err = get_session(session_id)
 	if err:
 		return err
@@ -85,7 +85,7 @@ async def get_workspace(session_id: str):
 
 
 @mcp.tool
-async def search(session_id: str, query: str | None = None, filter_value: str | None = None, start_cursor: str | None = None, page_size: int = 50):
+async def search(session_id: str, query: str | None = None, filter_value: str | None = None, start_cursor: str | None = None, page_size: int = 250):
 	session, err = get_session(session_id)
 	if err:
 		return err
@@ -101,7 +101,7 @@ async def get_database(database_id: str, session_id: str):
 
 
 @mcp.tool
-async def query_database(database_id: str, session_id: str, filter_status: str | None = None, filter_assignee: str | None = None, sort_by: str | None = None, start_cursor: str | None = None, page_size: int = 50):
+async def query_database(database_id: str, session_id: str, filter_status: str | None = None, filter_assignee: str | None = None, sort_by: str | None = None, start_cursor: str | None = None, page_size: int = 250):
 	session, err = get_session(session_id)
 	if err:
 		return err
@@ -141,7 +141,7 @@ async def delete_page(page_id: str, session_id: str):
 
 
 @mcp.tool
-async def list_block_children(block_id: str, session_id: str, start_cursor: str | None = None, page_size: int = 50):
+async def list_block_children(block_id: str, session_id: str, start_cursor: str | None = None, page_size: int = 250):
 	session, err = get_session(session_id)
 	if err:
 		return err

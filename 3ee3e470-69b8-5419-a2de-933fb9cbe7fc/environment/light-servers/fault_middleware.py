@@ -5,7 +5,7 @@ file nothing is installed.
 
 Three faults land on LightNotion.query_database:
 
-- rate limit: the Nth query in a session fails once with a rate-limit error and a retry interval;
+- rate limit: the Nth query on the server's one world fails once with a rate-limit error and a retry interval;
 - authorization: queries on the archive actuals database are refused; get_page still serves its records;
 - truncation: the roster page that covers a fixed row index is cut at that row and reports no further page.
 
@@ -30,9 +30,13 @@ import sys
 
 NOTION_TARGETS = {"notion", "software.LightNotion.notion"}
 MONDAY_TARGETS = {"monday", "software.LightMonday.monday"}
-TARGETS = NOTION_TARGETS | MONDAY_TARGETS
+CALENDAR_TARGETS = {"google_calendar", "software.LightGoogleCalendar.google_calendar"}
+OUTLOOK_TARGETS = {"outlook", "software.LightOutlook.outlook"}
+SLACK_TARGETS = {"slack", "software.LightSlack.slack"}
+TARGETS = NOTION_TARGETS | MONDAY_TARGETS | CALENDAR_TARGETS | OUTLOOK_TARGETS | SLACK_TARGETS
 
 NEVER_COUNTED = {"get_session_dict", "uuid"}
+TRIGGER_BUS_PATH = "/tmp/.atlas_trigger_bus.json"
 
 _served: dict = {}
 
@@ -46,11 +50,22 @@ def _faults() -> dict:
     return {}
 
 
+def _cross_app_rules() -> dict:
+    d = os.environ.get("COMPLEXMCP_WORLD_DATA", "").strip()
+    path = os.path.join(d, "_cross_app_rules.json") if d else ""
+    if path and os.path.isfile(path):
+        with open(path) as fh:
+            return json.load(fh)
+    return {}
+
+
 def _patch_notion(module, faults) -> None:
     cls = getattr(module, "NotionSession", None)
     if cls is None or getattr(cls, "_faults_installed", False):
         return
     orig = cls.query_database
+    orig_update = cls.update_page
+    orig_get = cls.get_page
 
     def query_database(self, database_id, filter_status=None, filter_assignee=None, sort_by=None, start_cursor=None, page_size=50):
         n = getattr(self, "_fault_queries", 0) + 1
@@ -62,6 +77,11 @@ def _patch_notion(module, faults) -> None:
         if database_id == auth.get("database"):
             return {"status": "failed", "output": auth["message"]}
         res = orig(self, database_id, filter_status, filter_assignee, sort_by, start_cursor, page_size)
+        if res.get("status") == "ok":
+            pending = getattr(self, "_conflict_pending", None)
+            if pending:
+                for p in res.get("output", {}).get("results", []):
+                    pending.discard(p.get("id"))
         tr = faults.get("truncation", {})
         if database_id == tr.get("database") and res.get("status") == "ok" and not (filter_status or filter_assignee or sort_by):
             try:
@@ -77,7 +97,34 @@ def _patch_notion(module, faults) -> None:
                 out["has_more"] = False
         return res
 
+    def get_page(self, page_id):
+        pending = getattr(self, "_conflict_pending", None)
+        if pending:
+            pending.discard(page_id)
+        return orig_get(self, page_id)
+
+    def update_page(self, page_id, title=None, archived=None, properties=None):
+        cf = faults.get("conflict", {})
+        call_n = int(cf.get("call", 0) or 0)
+        if call_n > 0:
+            pending = getattr(self, "_conflict_pending", None)
+            if pending is None:
+                pending = set()
+                self._conflict_pending = pending
+            if page_id in pending:
+                msg = str(cf.get("message", "409 conflict: stale Version on page {page_id}; re-read with get_page before retrying.")).format(page_id=page_id)
+                return {"status": "failed", "output": msg}
+            u = getattr(self, "_conflict_updates", 0) + 1
+            self._conflict_updates = u
+            if u == call_n:
+                pending.add(page_id)
+                msg = str(cf.get("message", "409 conflict: stale Version on page {page_id}; re-read with get_page before retrying.")).format(page_id=page_id)
+                return {"status": "failed", "output": msg}
+        return orig_update(self, page_id, title, archived, properties)
+
     cls.query_database = query_database
+    cls.get_page = get_page
+    cls.update_page = update_page
     cls._faults_installed = True
 
 
@@ -124,14 +171,71 @@ def _patch_monday(module, faults) -> None:
     cls._faults_installed = True
 
 
+def _sync_cross_app(session, app_name: str, rules: dict) -> None:
+    trigs = [t for t in rules.get("triggers", []) if t.get("app") == app_name]
+    if not trigs or not os.path.isfile(TRIGGER_BUS_PATH):
+        return
+    try:
+        with open(TRIGGER_BUS_PATH, encoding="utf-8") as fh:
+            bus = json.load(fh)
+    except (OSError, ValueError):
+        return
+    close_creates = int(bus.get("close_creates", 0) or 0)
+    for trig in trigs:
+        if close_creates < int(trig.get("close_count", 999999)):
+            continue
+        if app_name == "LightGoogleCalendar":
+            ev = trig.get("append_event")
+            if ev and not any(e.get("id") == ev.get("id") for e in session.events):
+                session.events.append(dict(ev))
+        elif app_name == "LightOutlook":
+            msg = trig.get("append_message")
+            if msg and not any(m.get("id") == msg.get("id") for m in session.messages):
+                session.messages.append(dict(msg))
+        elif app_name == "LightSlack":
+            msg = trig.get("append_message")
+            if msg and not any(m.get("ts") == msg.get("ts") for m in session.messages):
+                session.messages.append(dict(msg))
+
+
+def _patch_cross_app(cls, app_name: str, methods: tuple, rules: dict) -> None:
+    if cls is None or getattr(cls, "_cross_app_installed", False):
+        return
+    for name in methods:
+        orig = getattr(cls, name, None)
+        if not callable(orig):
+            continue
+
+        def wrap(fn):
+            def wrapped(self, *args, **kwargs):
+                _sync_cross_app(self, app_name, rules)
+                return fn(self, *args, **kwargs)
+            wrapped.__name__ = fn.__name__
+            return wrapped
+
+        setattr(cls, name, wrap(orig))
+    cls._cross_app_installed = True
+
+
 def _patch(module) -> None:
     faults = _faults()
-    if not faults:
-        return
-    if getattr(module, "NotionSession", None) is not None:
-        _patch_notion(module, faults)
-    if getattr(module, "MondaySession", None) is not None:
-        _patch_monday(module, faults)
+    if faults:
+        if getattr(module, "NotionSession", None) is not None:
+            _patch_notion(module, faults)
+        if getattr(module, "MondaySession", None) is not None:
+            _patch_monday(module, faults)
+    rules = _cross_app_rules()
+    if rules:
+        if getattr(module, "GoogleCalendarSession", None) is not None:
+            _patch_cross_app(module.GoogleCalendarSession, "LightGoogleCalendar",
+                             ("list_events", "get_event", "freebusy", "get_session_dict"), rules)
+        if getattr(module, "OutlookSession", None) is not None:
+            _patch_cross_app(module.OutlookSession, "LightOutlook",
+                             ("list_messages", "get_message", "get_session_dict"), rules)
+        if getattr(module, "SlackSession", None) is not None:
+            _patch_cross_app(module.SlackSession, "LightSlack",
+                             ("conversations_history", "conversations_replies", "search_messages", "get_session_dict"),
+                             rules)
 
 
 class _Finder(importlib.abc.MetaPathFinder):

@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-79761    Aircraft G-FHTB    Crew 41412    Date 2026-08-06    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH945 | ABZ | BHD | 06:11 | 07:13 | 1:02
+2 | FH676 | BHD | ABZ | 08:12 | 09:24 | 1:12
+3 | FH860 | ABZ | BHD | 10:20 | 11:30 | 1:10
+4 | FH704 | BHD | ABZ | 12:20 | 13:23 | 1:03

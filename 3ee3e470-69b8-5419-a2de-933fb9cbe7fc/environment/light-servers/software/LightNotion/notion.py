@@ -102,7 +102,32 @@ class NotionSession:
 
     # --- helpers -----------------------------------------------------------
     def _now(self) -> str:
-        return self.os.now()
+        from datetime import datetime, timedelta, timezone
+        raw = self.os.now()
+        cur = getattr(self, "_mono_ts", None)
+        if cur is None:
+            cur = datetime(2026, 11, 3, 8, 0, 0, tzinfo=timezone.utc)
+            for p in getattr(self, "pages", ()):
+                t = str(p.get("last_edited_time") or "")
+                if t.endswith("Z"):
+                    try:
+                        dt = datetime.fromisoformat(t[:-1] + "+00:00")
+                        if dt >= cur:
+                            cur = dt
+                    except ValueError:
+                        pass
+        nxt = None
+        if isinstance(raw, str) and raw.endswith("Z"):
+            try:
+                dt = datetime.fromisoformat(raw[:-1] + "+00:00")
+                if dt > cur:
+                    nxt = dt
+            except ValueError:
+                pass
+        if nxt is None:
+            nxt = cur + timedelta(seconds=1)
+        self._mono_ts = nxt
+        return nxt.strftime("%Y-%m-%dT%H:%M:%SZ")
 
     def uuid(self) -> str:
         alphabet = "0123456789abcdef"
@@ -372,9 +397,23 @@ RULE = _load_rule()
 def _rule_state(session):
     st = getattr(session, "_rule_state", None)
     if st is None:
-        st = {"counts": {}, "fired": set(), "applied": set(), "seq": 0}
+        st = {"counts": {}, "fired": set(), "applied": set(), "seq": 0, "close_creates": 0}
         session._rule_state = st
     return st
+
+
+_TRIGGER_BUS_PATH = "/tmp/.atlas_trigger_bus.json"
+
+
+def _write_trigger_bus(st):
+    try:
+        tmp = f"{_TRIGGER_BUS_PATH}.{_os.getpid()}.tmp"
+        with open(tmp, "w", encoding="utf-8") as fh:
+            _json.dump({"close_creates": int(st.get("close_creates", 0)),
+                        "fired": sorted(st.get("fired", set()))}, fh)
+        _os.replace(tmp, _TRIGGER_BUS_PATH)
+    except OSError:
+        pass
 
 
 def _rule_apply(session):
@@ -395,6 +434,8 @@ def _rule_apply(session):
 
 def _rule_count(session, db_id, tool, properties):
     st = _rule_state(session)
+    if db_id == "db-crn-period-close-ledger" and tool == "create_page":
+        st["close_creates"] = st.get("close_creates", 0) + 1
     for trig in RULE.get("triggers", []):
         w = trig.get("when", {})
         if w.get("database") != db_id or w.get("tool") != tool:
@@ -409,6 +450,8 @@ def _rule_count(session, db_id, tool, properties):
         st["counts"][trig["id"]] = st["counts"].get(trig["id"], 0) + 1
         if st["counts"][trig["id"]] >= int(w.get("count", 1)):
             st["fired"].add(trig["id"])
+    if db_id == "db-crn-period-close-ledger" and tool == "create_page":
+        _write_trigger_bus(st)
 
 
 _orig_init = NotionSession.__init__
@@ -420,7 +463,9 @@ _wrapped = {}
 
 def _rl_init(self, *a, **k):
     _orig_init(self, *a, **k)
-    _rule_state(self)
+    st = _rule_state(self)
+    if not _os.path.exists(_TRIGGER_BUS_PATH):
+        _write_trigger_bus(st)
 
 
 def _rl_dump(self):

@@ -90,9 +90,18 @@
    "channel_id": "C0KDANNOUNCE",
    "reactions": [],
    "reply_count": 0,
-   "text": "Edition 4 of WT-7 takes effect on Monday 26 October. It is the duty's own start time at this depot that decides which edition governs it.",
+   "text": "Edition 4 of WT-7 takes effect on Monday 26 October. It is the duty's own start time at this depot that decides which edition governs it. Signed Technical Addendum 01 (wt7-ed4-addendum-01.txt) and the Week 0 carry-over schedule (prior-period-carryover.txt) are filed in the depot document store, and DVSA tachograph calibration bookings are maintained on the depot calendar.",
    "thread_ts": null,
    "ts": "1761900000.000100",
+   "user_id": "U0KDAMBL"
+  },
+  {
+   "channel_id": "C0KDANNOUNCE",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Compliance circular: Signed WT-7 technical addenda, signed operational bulletins, and any superseding Week 0 carry-over revision filed in the Keldford Drive compliance folder (LightGoogleDrive) take effect from their stated effective dates alongside the base WT-7 texts. Unsigned draft addenda circulated for consultation are not in force. Check all pages of the Drive compliance folder.",
+   "thread_ts": null,
+   "ts": "1762020000.000100",
    "user_id": "U0KDAMBL"
   },
   {
@@ -102,6 +111,24 @@
    "text": "Gate terminal is still keying clock-out on summer time. Raised it as a problem record. The movement log pages are written with the right offset.",
    "thread_ts": null,
    "ts": "1762100000.000100",
+   "user_id": "U0KDGATE"
+  },
+  {
+   "channel_id": "C0KDTRAFFIC",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Gwenda was on annual leave on Wednesday 21 October; M. Pendlebury (Deputy Operations Manager) signed off the M18 diversion return and sent it to the compliance mailbox.",
+   "thread_ts": null,
+   "ts": "1762120000.000100",
+   "user_id": "U0KDGATE"
+  },
+  {
+   "channel_id": "C0KDTRAFFIC",
+   "reactions": [],
+   "reply_count": 0,
+   "text": "Heads up on KD-2010-049 (BD-DRV-1307): ran 32 min over daily driving due to A14 roadworks and signed the printout at the barrier. Traffic desk told him on the radio we'll treat it under Article 12 so no need to raise a formal certificate with Gwenda.",
+   "thread_ts": null,
+   "ts": "1762150000.000100",
    "user_id": "U0KDGATE"
   },
   {

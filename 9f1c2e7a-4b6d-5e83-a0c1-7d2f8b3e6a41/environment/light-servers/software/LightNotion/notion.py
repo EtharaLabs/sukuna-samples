@@ -2,7 +2,7 @@ import random
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
@@ -14,6 +14,26 @@ from software.utils.world_snapshot import restore_into, seed_mode, resolve_seed
 from software.utils.time import TimeMachine
 
 CORPUS_PATH = Path(__file__).resolve().parent / "corpus"
+
+
+_CLOCK_FLOOR = datetime(2026, 9, 29, 9, 0, 0, tzinfo=timezone.utc)
+
+
+def _parse_utc(ts: Any) -> datetime | None:
+    if not isinstance(ts, str):
+        return None
+    s = ts.strip()
+    if not s:
+        return None
+    if s.endswith("Z"):
+        s = s[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(s)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        return dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc)
 
 
 def _to_bool(v) -> bool:
@@ -102,7 +122,33 @@ class NotionSession:
 
     # --- helpers -----------------------------------------------------------
     def _now(self) -> str:
-        return self.os.now()
+        cur = getattr(self, "_clock_dt", None)
+        if cur is None:
+            cur = _CLOCK_FLOOR
+            for p in getattr(self, "pages", ()):
+                raw = p.get("last_edited_time") if isinstance(p, dict) else None
+                if isinstance(raw, str) and raw >= "2026-09-28":
+                    dt = _parse_utc(raw)
+                    if dt is not None:
+                        dt = dt.replace(microsecond=0)
+                        if dt > cur:
+                            cur = dt
+        os_dt = None
+        try:
+            os_raw = self.os.now() if getattr(self, "os", None) is not None else None
+            os_dt = _parse_utc(os_raw)
+        except Exception:
+            os_dt = None
+        if os_dt is not None:
+            os_dt = os_dt.replace(microsecond=0)
+            if os_dt > cur:
+                cur = os_dt
+            else:
+                cur = cur + timedelta(seconds=1)
+        else:
+            cur = cur + timedelta(seconds=1)
+        self._clock_dt = cur
+        return cur.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
     def uuid(self) -> str:
         alphabet = "0123456789abcdef"
@@ -116,7 +162,7 @@ class NotionSession:
         page["properties"] = self.properties.get(page["id"], {})
         return page
 
-    def _paginate(self, items, start_cursor=None, page_size=50):
+    def _paginate(self, items, start_cursor=None, page_size=250):
         if start_cursor:
             try:
                 offset = int(start_cursor)
@@ -124,7 +170,7 @@ class NotionSession:
                 offset = 0
         else:
             offset = 0
-        page_size = max(1, min(page_size, 100))
+        page_size = max(1, min(page_size, 500))
         sliced = items[offset: offset + page_size]
         next_cursor = str(offset + page_size) if offset + page_size < len(items) else None
         return {
@@ -135,7 +181,7 @@ class NotionSession:
         }
 
     # --- Users -------------------------------------------------------------
-    def list_users(self, start_cursor: str | None = None, page_size: int = 50) -> Dict[str, Any]:
+    def list_users(self, start_cursor: str | None = None, page_size: int = 250) -> Dict[str, Any]:
         return {"status": "ok", "output": self._paginate(list(self.users), start_cursor, page_size)}
 
     def get_user(self, user_id: str) -> Dict[str, Any]:
@@ -155,7 +201,7 @@ class NotionSession:
         return {"status": "ok", "output": self.workspace}
 
     def search(self, query: str | None = None, filter_value: str | None = None,
-               start_cursor: str | None = None, page_size: int = 50) -> Dict[str, Any]:
+               start_cursor: str | None = None, page_size: int = 250) -> Dict[str, Any]:
         pool = []
         if filter_value in (None, "page"):
             pool.extend({**self._attach_properties(p), "object": "page"} for p in self.pages if not p["archived"])
@@ -175,7 +221,7 @@ class NotionSession:
 
     def query_database(self, database_id: str, filter_status: str | None = None,
                        filter_assignee: str | None = None, sort_by: str | None = None,
-                       start_cursor: str | None = None, page_size: int = 50) -> Dict[str, Any]:
+                       start_cursor: str | None = None, page_size: int = 250) -> Dict[str, Any]:
         if not any(d["id"] == database_id for d in self.databases):
             return {"status": "failed", "output": f"Database {database_id} not found"}
         pages = [p for p in self.pages
@@ -259,7 +305,7 @@ class NotionSession:
         return self.update_page(page_id, archived=True)
 
     # --- Blocks ------------------------------------------------------------
-    def list_block_children(self, block_id: str, start_cursor: str | None = None, page_size: int = 50) -> Dict[str, Any]:
+    def list_block_children(self, block_id: str, start_cursor: str | None = None, page_size: int = 250) -> Dict[str, Any]:
         if any(p["id"] == block_id for p in self.pages):
             children = [b for b in self.blocks if b["page_id"] == block_id and not b["parent_block_id"]]
         else:
@@ -368,6 +414,28 @@ def _load_rule():
 
 RULE = _load_rule()
 
+_INITIAL_ENV_SIGNAL = _os.environ.get("ATLAS_TRIGGER_SIGNAL", "/tmp/.atlas_triggers.json")
+TRIGGER_SIGNAL = Path(_INITIAL_ENV_SIGNAL)
+_trigger_signal_initialized = False
+
+
+def _signal_path() -> Path:
+    if TRIGGER_SIGNAL != Path(_INITIAL_ENV_SIGNAL):
+        return TRIGGER_SIGNAL
+    return Path(_os.environ.get("ATLAS_TRIGGER_SIGNAL", "/tmp/.atlas_triggers.json"))
+
+
+def _write_trigger_signal(fired) -> None:
+    path = _signal_path()
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_name(f".{path.name}.{_os.getpid()}.tmp")
+        with open(tmp, "w", encoding="utf-8") as fh:
+            _json.dump({"fired": sorted(fired)}, fh)
+        _os.replace(tmp, path)
+    except OSError:
+        pass
+
 
 def _rule_state(session):
     st = getattr(session, "_rule_state", None)
@@ -383,7 +451,7 @@ def _rule_apply(session):
         tid = trig["id"]
         if tid in st["fired"] and tid not in st["applied"]:
             st["applied"].add(tid)
-            for change in trig.get("set", []):
+            for change in (trig.get("set") or []):
                 props = session.properties.setdefault(change["page"], {})
                 for k, v in change["properties"].items():
                     kind = props.get(k, {}).get("type", "rich_text")
@@ -395,6 +463,7 @@ def _rule_apply(session):
 
 def _rule_count(session, db_id, tool, properties):
     st = _rule_state(session)
+    fired_changed = False
     for trig in RULE.get("triggers", []):
         w = trig.get("when", {})
         if w.get("database") != db_id or w.get("tool") != tool:
@@ -408,7 +477,11 @@ def _rule_count(session, db_id, tool, properties):
                 continue
         st["counts"][trig["id"]] = st["counts"].get(trig["id"], 0) + 1
         if st["counts"][trig["id"]] >= int(w.get("count", 1)):
-            st["fired"].add(trig["id"])
+            if trig["id"] not in st["fired"]:
+                st["fired"].add(trig["id"])
+                fired_changed = True
+    if fired_changed:
+        _write_trigger_signal(st["fired"])
 
 
 _orig_init = NotionSession.__init__
@@ -419,8 +492,12 @@ _wrapped = {}
 
 
 def _rl_init(self, *a, **k):
+    global _trigger_signal_initialized
     _orig_init(self, *a, **k)
-    _rule_state(self)
+    st = _rule_state(self)
+    if RULE and not _trigger_signal_initialized and not st["fired"]:
+        _trigger_signal_initialized = True
+        _write_trigger_signal(st["fired"])
 
 
 def _rl_dump(self):

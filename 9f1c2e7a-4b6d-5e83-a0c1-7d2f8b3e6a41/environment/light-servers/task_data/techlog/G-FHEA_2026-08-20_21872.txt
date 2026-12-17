@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-21872    Aircraft G-FHEA    Crew 43538    Date 2026-08-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH387 | EDI | BHD | 05:39 | 06:42 | 1:03
+2 | FH818 | BHD | EDI | 07:26 | 08:31 | 1:05
+3 | FH359 | EDI | MAN | 09:07 | 10:25 | 1:18
+4 | FH301 | MAN | EDI | 11:04 | 12:20 | 1:16

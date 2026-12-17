@@ -1,0 +1,26 @@
+[1/5 trajectory] 826 steps from claude-code.txt -> /tmp/agent_trajectory.json
+[2/5 state] snapshot from the collect hook: /logs/artifacts/atlas/end_env.json -> /logs/verifier/end_env.json
+[2/5 state] server tool-call log: /logs/artifacts/atlas/server_tool_calls.log -> /logs/verifier/server_tool_calls.log
+[2/5 state] 690 logged calls on 4 apps; snapshot of 4 apps; oracle 73 batches / 80 held / 151 recalled
+[3/5 pytest] some checks failed (reporting only; the ledger scores them)
+FAILED test_outputs.py::test_N06_60 - assert False
+FAILED test_outputs.py::test_N06_62 - assert False
+FAILED test_outputs.py::test_N06_64 - assert False
+FAILED test_outputs.py::test_N06_65 - assert False
+FAILED test_outputs.py::test_N06_68 - assert False
+FAILED test_outputs.py::test_N06_69 - assert False
+FAILED test_outputs.py::test_N06_70 - assert False
+FAILED test_outputs.py::test_N06_71 - assert False
+FAILED test_outputs.py::test_N06_72 - assert False
+FAILED test_outputs.py::test_N06_73 - assert False
+FAILED test_outputs.py::test_N17 - assert False
+FAILED test_outputs.py::test_N21 - assert False
+FAILED test_outputs.py::test_N22 - assert False
+FAILED test_outputs.py::test_N23 - assert False
+======================= 153 failed, 305 passed in 4.24s ========================
+[4/5 reward] rewardkit: pytest ledger + rubric, judged by codex / gpt-5.6-sol
+pytest: 0.8711
+rubric: 0.4241
+reward: 0.6476
+[5/5 record] judge: ran
+[5/5 record] reward.json: {"pytest": 0.8711, "rubric": 0.4241, "reward": 0.6476}

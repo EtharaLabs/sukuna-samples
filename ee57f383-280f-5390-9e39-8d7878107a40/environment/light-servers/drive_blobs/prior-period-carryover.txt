@@ -1,0 +1,58 @@
+BRANTLOW DISTRIBUTION LTD - KELDFORD REGIONAL DEPOT
+SIGNED PRIOR-PERIOD CARRY-OVER SCHEDULE - WEEK 0 (2026-10-05 TO 2026-10-11) — REVISION 1
+Issued by: Dilraj Chadha, Depot Compliance Manager (signed 2026-10-12)
+
+Authoritative Week 0 (Monday 5 October to Sunday 11 October 2026) driving totals in
+whole minutes for every in-scope employed Keldford HGV driver. Use these totals to test
+the Week 0 + Week 1 consecutive two-week driving pair (limit 5400 minutes under WT-7
+Edition 3 section 2.3, Table 2a row 2). Subject to any later signed revision filed in
+the depot document store or compliance mailbox.
+
+DRIVER_ID    DRIVER_NAME                 WEEK0_DRIVING_MINUTES
+BD-DRV-1300  Alun Ashbourne              2120
+BD-DRV-1307  Bryher Beddingfield         2137
+BD-DRV-1314  Caradoc Carvell             2154
+BD-DRV-1321  Dilys Dunwoody              2171
+BD-DRV-1328  Eifion Easterbrook          2188
+BD-DRV-1335  Ffion Fennimore             2820
+BD-DRV-1342  Gethin Gatacre              2222
+BD-DRV-1349  Haf Halliwell               2239
+BD-DRV-1356  Idris Inchbald              2256
+BD-DRV-1363  Jowan Jerrold               2273
+BD-DRV-1370  Kerensa Kesterton           2290
+BD-DRV-1377  Llewelyn Lanyon             2307
+BD-DRV-1384  Mabyn Mawdsley              2324
+BD-DRV-1391  Nerys Netherwood            2341
+BD-DRV-1398  Osian Ollerenshaw           2358
+BD-DRV-1405  Petroc Pennington           2375
+BD-DRV-1412  Rhodri Quarrell             2392
+BD-DRV-1419  Sulwen Rowntree             2409
+BD-DRV-1426  Tegan Scarisbrick           2126
+BD-DRV-1433  Urien Thurlow               2143
+BD-DRV-1440  Wyn Upcott                  2160
+BD-DRV-1447  Ynyr Vardy                  2177
+BD-DRV-1454  Aneira Wakelin              2194
+BD-DRV-1461  Bleddyn Yearsley            2211
+BD-DRV-1468  Cadell Allardyce            2228
+BD-DRV-1475  Delwyn Birkenshaw           2245
+BD-DRV-1482  Eurig Crowhurst             2262
+BD-DRV-1489  Gwenda Delamere             2279
+BD-DRV-1496  Heulwen Everingham          2296
+BD-DRV-1503  Iestyn Fotherby             2313
+BD-DRV-1510  Lowri Grindrod              2330
+BD-DRV-1517  Meirion Hollinrake          2347
+BD-DRV-1524  Nia Ibbotson                2364
+BD-DRV-1531  Ofydd Jolliffe              2381
+BD-DRV-1538  Pryderi Kingsnorth          2398
+BD-DRV-1545  Rhiannon Loveridge          2200
+BD-DRV-1552  Seiriol Mottershead         2132
+BD-DRV-1559  Tudur Nuttgens              2149
+BD-DRV-1566  Wenna Oldacre               2166
+BD-DRV-1573  Alwena Prestwich            2750
+BD-DRV-1580  Brynmor Rimmington          2760
+BD-DRV-1587  Carys Standen               2217
+BD-DRV-1594  Owen Oakhurst               1800
+BD-DRV-1601  Iwan Penrose                1800
+BD-DRV-1608  Mairwen Pritchard           1800
+
+Signed: D. Chadha, Depot Compliance Manager - 2026-10-12

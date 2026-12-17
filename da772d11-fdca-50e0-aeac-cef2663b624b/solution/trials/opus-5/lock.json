@@ -1,0 +1,61 @@
+{
+    "schema_version": 2,
+    "task": {
+        "name": "da772d11-fdca-50e0-aeac-cef2663b624b",
+        "version": "1.0.0",
+        "type": "local",
+        "digest": "sha256:89db613afe848e3784dc0206d055814d79ddd96ae5244dba378fda77fce1b1ed",
+        "source": "ds",
+        "path": "ds/da772d11-fdca-50e0-aeac-cef2663b624b"
+    },
+    "install_only": false,
+    "timeout_multiplier": 1.0,
+    "verifier_timeout_multiplier": 4.0,
+    "agent_setup_timeout_multiplier": 4.0,
+    "environment_build_timeout_multiplier": 3.0,
+    "agent": {
+        "name": "claude-code",
+        "model_name": "claude-opus-5",
+        "skills": [],
+        "resume_trajectory": false,
+        "extra_allowed_hosts": [],
+        "kwargs": {
+            "reasoning_effort": "max"
+        },
+        "env": {
+            "ANTHROPIC_API_KEY": "***",
+            "ANTHROPIC_BASE_URL": "***",
+            "CLAUDE_CODE_USE_BEDROCK": "0",
+            "UV_CONCURRENT_DOWNLOADS": "1",
+            "UV_HTTP_TIMEOUT": "120",
+            "UV_HTTP_RETRIES": "8",
+            "UV_LINK_MODE": "copy"
+        },
+        "mcp_servers": []
+    },
+    "bridge_inputs": {},
+    "skills": [],
+    "environment": {
+        "type": "docker",
+        "force_build": false,
+        "delete": true,
+        "stream": false,
+        "cpu_enforcement_policy": "auto",
+        "memory_enforcement_policy": "auto",
+        "extra_docker_compose": [
+            "***"
+        ],
+        "kwargs": {},
+        "extra_allowed_hosts": []
+    },
+    "extra_docker_compose": [
+        {
+            "path": "***",
+            "digest": "sha256:3297aebd186ec12c1bf0732b19028fb1f6f29ffd5f13e13c4cfc10cca7968995"
+        }
+    ],
+    "verifier": {
+        "disable": false,
+        "environment_mode": "separate"
+    }
+}

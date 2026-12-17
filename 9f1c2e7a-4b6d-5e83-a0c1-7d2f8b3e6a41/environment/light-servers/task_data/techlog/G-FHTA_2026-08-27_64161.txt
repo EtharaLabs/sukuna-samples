@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-64161    Aircraft G-FHTA    Crew 34651    Date 2026-08-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH246 | ABZ | BHX | 14:56 | 16:25 | 1:29
+2 | FH421 | BHX | ABZ | 17:06 | 18:23 | 1:17
+3 | FH701 | ABZ | LSI | 19:05 | 20:21 | 1:16
+4 | FH332 | LSI | ABZ | 21:07 | 22:22 | 1:15

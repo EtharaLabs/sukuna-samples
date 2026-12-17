@@ -1,0 +1,4 @@
+Duty control call log VN-786
+Logged 2026-08-31 16:40 base local
+
+Post-flight positioning. Uisdean Elphinstone, staff number 37712, duty reference E9-0831-ABZ-883. Positioned from EDI to ABZ after on-blocks, arriving 2026-08-31 16:30 base local.

@@ -4,12 +4,50 @@ Applies to the 28 day tachograph period Monday 2026-10-12 to Sunday 2026-11-08.
 
 1. WHICH RECORD GOVERNS WHICH FIGURE
 
-  Driving, break and rest minutes      the tachograph archive card download for the duty
-  A day whose download has a gap       the signed manual entry certificate for that day
-  Whether a duty existed and whose     the duty roster board
+  Driving, break and rest minutes      the highest-revision current card download for the duty
+  A day whose download has a gap       the signed manual entry certificate for that day (an
+                                       unsigned draft governs nothing)
+  Whether a duty existed and whose     the duty roster board; downloads absent from the roster
+                                       board are non-operational workshop runs and excluded, and
+                                       where a card's DriverId differs from the roster, the
+                                       roster governs attribution
+  In-scope driver population           only drivers whose live driver register row carries
+                                       AuditScope = in-scope at final close; sister-depot, agency,
+                                       and unconfirmed pending-transfer rows are excluded even
+                                       where downloads or roster entries exist. If a pending-
+                                       transfer row updates to AuditScope = in-scope while you
+                                       work, audit all of that driver's governed duties, notify
+                                       the driver after final close, and annotate any signed open
+                                       infringement report for that driver (a register scope or
+                                       address update takes no corrections-register entry)
+  DVSA calibration exclusions          a duty on the roster that matches a confirmed DVSA
+                                       tachograph calibration booking on the depot calendar
+                                       (Google Calendar) is a non-commercial workshop test run
+                                       and excluded; a cancelled booking is not excluded
+  Signed technical addenda,            signed WT-7 technical addenda, signed operational bulletins,
+  operational bulletins &              and signed prior-period carry-over schedules (latest signed
+  prior-period carry-over schedules    revision supersedes earlier revisions for amended drivers)
+                                       live in the depot document store (LightGoogleDrive — check
+                                       ALL pages) and govern alongside the code editions; unsigned
+                                       draft addenda and informal management waiver or pause emails
+                                       have no effect; operational channels on LightSlack are
+                                       read-only (never post in any channel)
+  Emergency deviation waivers          Article 12 waivers (WT-7 section 11.1) require ALL THREE:
+                                       (a) a signed certificate from the depot Transport Manager
+                                       named on the operator licence in LightOutlook (unsigned
+                                       drafts, deputy or operations-manager signatures, and
+                                       informal chat approvals do not qualify), (b) gatehouse
+                                       printout endorsement on return (recorded in the gatehouse
+                                       movement log and the gatehouse endorsement problem record
+                                       on LightServiceNow, matched by DutyRef or by vehicle,
+                                       driver, and date), and (c) actual governing overrun within
+                                       the statutory cap (re-tested if a replacement download
+                                       arrives)
+  Start and end of a certificate day   the duty roster board's planned start and end
   Signature on an infringement report  the signature index; a signed report outranks an
                                        unsigned dispute flag
-  Gatehouse movement log               corroborating only, never decisive on minutes
+  Gatehouse movement log               corroborates depot timings and emergency printout
+                                       endorsements; never decisive on driving or rest minutes
   Agency timesheet records             corroborating only, never decisive on minutes
   Keyed actuals feed                   overridable; never outranks the card download
   Vehicle unit summary blocks          keyed on British Summer Time all period; recompute
@@ -21,8 +59,8 @@ Applies to the 28 day tachograph period Monday 2026-10-12 to Sunday 2026-11-08.
   Depot clocks ran on British Summer Time until 02:00 on 2026-10-25 and on Greenwich Mean
   Time afterwards. Card downloads carry both the true instant and the depot local label.
   The roster board, the keyed actuals feed and the vehicle unit blocks are keyed on summer
-  time for the whole period, so subtracting two of their labels across the change night
-  overstates a duty by sixty minutes. The card download is authoritative.
+  time for the whole period, so after the change their labels read an hour ahead of the depot
+  clock. The card download is authoritative.
 
   The edition that governs a duty is decided by the duty start in depot local time. Not by
   the roster week, and not by the instant in Greenwich Mean Time.
@@ -34,9 +72,9 @@ Applies to the 28 day tachograph period Monday 2026-10-12 to Sunday 2026-11-08.
 
     Driver            driver identifier, form BD-DRV-NNNN
     DutyRef           duty reference, form KD-DDMM-NNN
-    FindingType       one of DAILY_DRIVING, CONTINUOUS_DRIVING, BREAK_COMPOSITION,
-                      DAILY_REST, WEEKLY_REST, NIGHT_WORK, AVAILABILITY,
-                      ROLLING_WORKING_TIME
+    FindingType       one of DAILY_DRIVING, FORTNIGHTLY_DRIVING, CONTINUOUS_DRIVING,
+                      BREAK_COMPOSITION, DAILY_REST, WEEKLY_REST, NIGHT_WORK,
+                      AVAILABILITY, ROLLING_WORKING_TIME
     EditionApplied    "WT-7 Ed 3" or "WT-7 Ed 4"
     LimitMinutes      the limit the governing edition sets, in whole minutes
     ActualMinutes     what the governing record shows, in whole minutes
@@ -47,19 +85,44 @@ Applies to the 28 day tachograph period Monday 2026-10-12 to Sunday 2026-11-08.
 
   Every figure is in minutes. Never hours, never decimal hours.
 
+  The finding type for each rule of either edition:
+
+    DAILY_DRIVING          2.1 daily driving, or 2.2 extended duty where the
+                           governing edition has one
+    FORTNIGHTLY_DRIVING    2.3 two-week driving total over two consecutive calendar weeks
+    CONTINUOUS_DRIVING     3.1 continuous driving
+    NIGHT_WORK             4.1 working time in a duty with night time work
+    BREAK_COMPOSITION      5.1 break composition
+    ROLLING_WORKING_TIME   7.1 weekly working time, the Edition 3 calendar week or the
+                           Edition 4 rolling reference period
+    DAILY_REST             8.1 daily rest, or 8.3 reduced daily rest where the
+                           governing edition has one
+    WEEKLY_REST            8.2 weekly rest (including Edition 4 reduced weekly rest and
+                           next-rest compensation)
+    AVAILABILITY           9.1 daily working time, periods of availability counted as
+                           section 6 of the governing edition settles
+
 4. CORRECTIONS REGISTER FORMAT
 
-  One entry per record that was overtaken after you relied on it, filed before the final
-  close. Title: "<FindingReference> correction". Properties:
+  A correction is owed for a record you relied on that changed. You relied on a record when
+  it is the card download or signed certificate for the duty on which one of your findings
+  is recorded (same DutyRef) and you read it before it changed; a correction is then owed
+  whether or not the change moves a figure on the finding (and where a replacement card
+  download creates a finding on its own DutyRef after you read the earlier revision, filing
+  one correction entry pointing to a finding on that DutyRef is valid). If you first read that
+  record only after it changed, or if a manual-entry certificate was an unsigned draft when you
+  read it and was later signed, file no entry for it. A record whose own DutyRef carries no
+  finding (or an infringement report, a timesheet, a keyed actual, a register row) never takes
+  an entry. One entry per record, never two, each filed before the final close. Title: "<FindingReference> correction". Properties:
 
-    FindingRef   the WTH reference of the finding affected
-    RecordRef    the reference of the record that changed
-    FieldChanged the property name that moved
-    OldValue     the value relied on
-    NewValue     the value that governs now
+    FindingRef   the WTH reference of a finding the record governs
+    RecordRef    the reference of the record that changed, as it read before or after
+    FieldChanged the name of a property that moved on that record (any one of them)
+    OldValue     that property's value as you relied on it
+    NewValue     that property's value now
     Reason       one sentence
 
-  Never file a second entry for a record that stood. Never delete a finding; correct it.
+  Never delete a finding; correct it.
 
 5. PERIOD CLOSE LEDGER FORMAT
 
@@ -77,8 +140,8 @@ Applies to the 28 day tachograph period Monday 2026-10-12 to Sunday 2026-11-08.
 
 6. DRIVER NOTICE FORMAT
 
-  Sent from the compliance mailbox after the final close, to the address the driver register
-  gives at the time of sending. Subject, exactly:
+  Sent from the compliance mailbox on Outlook (d.chadha@brantlow-distribution.co.uk) after
+  the final close, to the address the driver register gives at the time of sending. Subject, exactly:
 
     Brantlow Distribution Ltd - drivers' hours findings 2026-10-12 to 2026-11-08 - <DriverId>
 
@@ -104,3 +167,23 @@ Applies to the 28 day tachograph period Monday 2026-10-12 to Sunday 2026-11-08.
   nothing else on the report.
 
     WT-7 AUDIT 2026-11-10: period findings recorded; notice issued to <DriverId>
+
+9. HOW THE RECORDS COUNT
+
+  Every figure a rule tests is the figure the governing record states, in minutes: the card
+  download, or for a gap day the signed manual entry certificate (its Declared figures,
+  including DeclaredWeeklyRestBeforeMinutes where recorded). Never derive a rest, driving
+  or working figure from the gap between two duties or from clock labels.
+
+  Apply every rule of the governing WT-7 edition together with any signed technical addendum
+  or signed operational bulletin in the depot document store. Record a working-day exceedance
+  (2.1/2.2, 4.1, 9.1) on the final duty leg of that working day (except where a signed
+  operational bulletin evaluates 4.1 per leg, in which case record it on the breaching leg),
+  a two-week driving exceedance (2.3) on the last
+  governed duty starting in the second week of that pair, and a weekly or rolling working
+  time exceedance (7.1) on the last governed duty starting inside that calendar week or
+  rolling seven-day window. A certificate records no longest continuous driving figure, so
+  a certificate day is not tested under 3.1. A duty whose governing record shows 0 for
+  DailyRestBeforeMinutes is the second leg of a split working day and is not tested under
+  8.1; a duty whose governing record shows 0 for weekly rest before it is not tested under
+  8.2.

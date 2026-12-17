@@ -7,7 +7,15 @@ except ImportError:
     from software.LightSentry.sentry import SentrySession
 
 
+# One world per server process: every login shares it, so a write made under one session is
+# read under every other, and a logout retires only its own session id.
+_WORLD = None
+
+
 class LightSentrySession:
     def __init__(self, os_cfg: Dict[str, str], seed=None):
         self.session_id = f"session_{uuid()}"
-        self.sentry_session = SentrySession(os_cfg=os_cfg, seed=seed)
+        global _WORLD
+        if _WORLD is None:
+            _WORLD = SentrySession(os_cfg=os_cfg, seed=seed)
+        self.sentry_session = _WORLD

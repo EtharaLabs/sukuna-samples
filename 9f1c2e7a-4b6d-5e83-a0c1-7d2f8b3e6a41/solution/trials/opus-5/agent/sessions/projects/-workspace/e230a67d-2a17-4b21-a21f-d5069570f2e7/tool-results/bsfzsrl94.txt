@@ -1,0 +1,1264 @@
+=====G-FHEA_2026-08-15_17155.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-17155    Aircraft G-FHEA    Crew 40408    Date 2026-08-15    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH310 | EDI | BHX | 11:25 | 12:31 | 1:06
+2 | FH394 | BHX | EDI | 13:22 | 14:18 | 0:56
+
+=====G-FHEA_2026-08-20_21872.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-21872    Aircraft G-FHEA    Crew 43538    Date 2026-08-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH387 | EDI | BHD | 05:39 | 06:42 | 1:03
+2 | FH818 | BHD | EDI | 07:26 | 08:31 | 1:05
+3 | FH359 | EDI | MAN | 09:07 | 10:25 | 1:18
+4 | FH301 | MAN | EDI | 11:04 | 12:20 | 1:16
+
+=====G-FHEA_2026-09-08_53597.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-53597    Aircraft G-FHEA    Crew 40628    Date 2026-09-08    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH748 | EDI | MAN | 09:45 | 10:50 | 1:05
+2 | FH533 | MAN | EDI | 11:29 | 12:35 | 1:06
+3 | FH304 | EDI | LSI | 13:29 | 14:28 | 0:59
+
+=====G-FHEA_2026-09-13_50210.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-50210    Aircraft G-FHEA    Crew 45353    Date 2026-09-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH146 | EDI | BHD | 14:04 | 15:13 | 1:09
+2 | FH846 | BHD | EDI | 15:52 | 17:06 | 1:14
+3 | FH626 | EDI | BHX | 17:40 | 18:46 | 1:06
+
+=====G-FHEA_2026-09-16_25278.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-25278    Aircraft G-FHEA    Crew 39638    Date 2026-09-16    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH261 | ABZ | MAN | 15:10 | 18:52 | 3:42
+2 | FH407 | MAN | ABZ | 19:22 | 23:05 | 3:43
+
+=====G-FHEA_2026-09-16_42478.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-42478    Aircraft G-FHEA    Crew 49946    Date 2026-09-16    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH893 | ABZ | LBA | 22:00 | 00:05 | 2:05
+2 | FH917 | LBA | ABZ | 00:50 | 08:43 | 7:53
+
+=====G-FHEA_2026-09-21_23163.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-23163    Aircraft G-FHEA    Crew 44890    Date 2026-09-21    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH935 | EDI | SOU | 09:56 | 11:07 | 1:11
+2 | FH337 | SOU | EDI | 11:44 | 13:10 | 1:26
+3 | FH699 | EDI | LSI | 13:52 | 15:15 | 1:23
+4 | FH853 | LSI | EDI | 16:03 | 17:26 | 1:23
+
+=====G-FHEA_2026-09-21_90719.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-90719    Aircraft G-FHEA    Crew 45353    Date 2026-09-21    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH371 | EDI | LSI | 11:27 | 12:54 | 1:27
+2 | FH873 | LSI | EDI | 13:46 | 15:04 | 1:18
+
+=====G-FHEA_2026-09-22_87764.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-87764    Aircraft G-FHEA    Crew 49130    Date 2026-09-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH636 | ABZ | EDI | 08:55 | 11:25 | 2:30
+2 | FH769 | EDI | ABZ | 11:55 | 14:35 | 2:40
+
+=====G-FHEA_2026-09-23_40913.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-40913    Aircraft G-FHEA    Crew 39638    Date 2026-09-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH809 | ABZ | BHD | 22:18 | 23:51 | 1:33
+2 | FH133 | BHD | ABZ | 00:40 | 02:10 | 1:30
+3 | FH922 | ABZ | SOU | 02:59 | 04:38 | 1:39
+4 | FH208 | SOU | ABZ | 05:27 | 07:03 | 1:36
+
+=====G-FHEA_2026-09-26_68435.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-68435    Aircraft G-FHEA    Crew 36330    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH303 | ABZ | MAN | 17:45 | 19:19 | 1:34
+2 | FH264 | MAN | NCL | 21:54 | 23:28 | 1:34
+3 | FH350 | NCL | EDI | 02:03 | 04:45 | 2:42
+
+=====G-FHEA_2026-09-26_82099.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-82099    Aircraft G-FHEA    Crew 47639    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH310 | ABZ | EDI | 06:00 | 07:30 | 1:30
+
+=====G-FHEA_2026-09-26_93632.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-93632    Aircraft G-FHEA    Crew 48146    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH549 | ABZ | MAN | 10:20 | 12:10 | 1:50
+2 | FH682 | MAN | NCL | 12:40 | 14:30 | 1:50
+3 | FH760 | NCL | ABZ | 15:05 | 17:10 | 2:05
+
+=====G-FHEA_2026-09-26_95452.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-95452    Aircraft G-FHEA    Crew 49946    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH628 | ABZ | MAN | 08:05 | 10:30 | 2:25
+2 | FH594 | MAN | ABZ | 11:00 | 13:25 | 2:25
+
+=====G-FHEA_2026-09-27_93539.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-93539    Aircraft G-FHEA    Crew 31564    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH747 | MAN | ABZ | 14:38 | 18:02 | 3:24
+
+=====G-FHEA_2026-09-28_18199.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-18199    Supersedes TL-28914    Aircraft G-FHEA    Crew 49946    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH624 | ABZ | MAN | 10:45 | 12:05 | 1:20
+2 | FH618 | MAN | ABZ | 12:35 | 13:55 | 1:20
+
+=====G-FHEA_2026-09-28_28914.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-28914    Aircraft G-FHEA    Crew 49946    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH624 | ABZ | MAN | 10:45 | 11:40 | 0:55
+2 | FH618 | MAN | ABZ | 12:10 | 13:05 | 0:55
+
+=====G-FHEB_2026-08-14_47313.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-47313    Aircraft G-FHEB    Crew 45353    Date 2026-08-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH629 | EDI | LSI | 14:51 | 15:53 | 1:02
+2 | FH617 | LSI | EDI | 16:38 | 17:47 | 1:09
+3 | FH287 | EDI | MAN | 18:24 | 19:30 | 1:06
+
+=====G-FHEB_2026-08-23_48010.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-48010    Aircraft G-FHEB    Crew 43538    Date 2026-08-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH243 | EDI | BHX | 07:33 | 08:56 | 1:23
+2 | FH955 | BHX | EDI | 09:42 | 11:00 | 1:18
+3 | FH160 | EDI | SYY | 11:44 | 13:02 | 1:18
+4 | FH247 | SYY | EDI | 13:52 | 15:14 | 1:22
+
+=====G-FHEB_2026-08-23_96127.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-96127    Aircraft G-FHEB    Crew 40628    Date 2026-08-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH173 | EDI | KOI | 09:59 | 11:19 | 1:20
+2 | FH352 | KOI | EDI | 12:12 | 13:33 | 1:21
+
+=====G-FHEB_2026-09-03_14717.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-14717    Aircraft G-FHEB    Crew 41651    Date 2026-09-03    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH259 | ABZ | BHD | 13:10 | 14:50 | 1:40
+
+=====G-FHEB_2026-09-03_48607.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-48607    Aircraft G-FHEB    Crew 43538    Date 2026-09-03    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH843 | EDI | BHX | 06:45 | 07:40 | 0:55
+2 | FH533 | BHX | EDI | 08:27 | 09:28 | 1:01
+3 | FH890 | EDI | BHX | 10:16 | 11:21 | 1:05
+4 | FH626 | BHX | EDI | 12:10 | 13:16 | 1:06
+
+=====G-FHEB_2026-09-06_99480.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-99480    Aircraft G-FHEB    Crew 39415    Date 2026-09-06    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH821 | ABZ | EDI | 22:05 | 00:10 | 2:05
+2 | FH917 | EDI | ABZ | 00:55 | 08:46 | 7:51
+
+=====G-FHEB_2026-09-09_28498.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-28498    Aircraft G-FHEB    Crew 45269    Date 2026-09-09    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH350 | ABZ | SYY | 12:46 | 13:40 | 0:54
+2 | FH797 | SYY | ABZ | 14:30 | 15:22 | 0:52
+3 | FH146 | ABZ | KOI | 16:09 | 17:12 | 1:03
+4 | FH626 | KOI | ABZ | 18:09 | 19:00 | 0:51
+5 | FH626R | ABZ | KOI | 19:40 | 23:56 | 4:16
+
+=====G-FHEB_2026-09-14_30316.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-30316    Aircraft G-FHEB    Crew 43538    Date 2026-09-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH374 | EDI | SOU | 14:03 | 15:20 | 1:17
+2 | FH140 | SOU | EDI | 16:05 | 17:24 | 1:19
+3 | FH429 | EDI | MAN | 18:06 | 19:23 | 1:17
+
+=====G-FHEB_2026-09-18_81495.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-81495    Aircraft G-FHEB    Crew 38571    Date 2026-09-18    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH629 | ABZ | BHD | 11:25 | 12:21 | 0:56
+2 | FH625 | BHD | ABZ | 13:06 | 00:11 | 11:05
+
+=====G-FHEB_2026-09-22_66899.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-66899    Aircraft G-FHEB    Crew 40672    Date 2026-09-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH889 | ABZ | LBA | 21:55 | 00:00 | 2:05
+2 | FH916 | LBA | ABZ | 00:45 | 07:50 | 7:05
+
+=====G-FHEB_2026-09-22_92444.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-92444    Aircraft G-FHEB    Crew 48146    Date 2026-09-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH436 | ABZ | MAN | 03:00 | 04:02 | 1:02
+2 | FH179 | MAN | ABZ | 04:32 | 05:35 | 1:03
+3 | FH666 | ABZ | MAN | 09:05 | 11:50 | 2:45
+4 | FH736 | MAN | ABZ | 12:20 | 15:05 | 2:45
+
+Accommodation: Hotel (suitable rest accommodation provided during split-duty ground break).
+
+=====G-FHEB_2026-09-25_40837.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-40837    Aircraft G-FHEB    Crew 49301    Date 2026-09-25    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH764 | ABZ | NCL | 06:45 | 07:45 | 1:00
+2 | FH612 | NCL | ABZ | 11:45 | 12:45 | 1:00
+3 | FH939 | ABZ | SYY | 13:15 | 14:15 | 1:00
+4 | FH973 | SYY | ABZ | 14:45 | 19:05 | 4:20
+
+=====G-FHEB_2026-09-26_83531.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-83531    Aircraft G-FHEB    Crew 47639    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH564 | EDI | MAN | 09:45 | 11:15 | 1:30
+
+=====G-FHEB_2026-09-26_95033.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-95033    Aircraft G-FHEB    Crew 48146    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH378 | ABZ | EDI | 05:55 | 07:25 | 1:30
+2 | FH225 | EDI | ABZ | 07:55 | 09:30 | 1:35
+
+=====G-FHEB_2026-09-27_40313.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-40313    Aircraft G-FHEB    Crew 45408    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH573 | EDI | SYY | 14:56 | 15:54 | 0:58
+2 | FH903 | SYY | EDI | 16:39 | 17:33 | 0:54
+3 | FH748 | EDI | MAN | 18:08 | 19:17 | 1:09
+4 | FH177 | MAN | EDI | 19:52 | 20:58 | 1:06
+
+=====G-FHEB_2026-09-27_46850.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-46850    Aircraft G-FHEB    Crew 31564    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH204 | ABZ | EDI | 06:30 | 09:54 | 3:24
+2 | FH485 | EDI | MAN | 10:29 | 13:53 | 3:24
+
+=====G-FHEB_2026-09-28_74872.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-74872    Aircraft G-FHEB    Crew 49946    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH381 | ABZ | EDI | 07:40 | 08:35 | 0:55
+2 | FH472 | EDI | ABZ | 09:05 | 10:00 | 0:55
+
+=====G-FHEC_2026-08-06_78895.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-78895    Aircraft G-FHEC    Crew 40408    Date 2026-08-06    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH196 | EDI | SOU | 11:46 | 13:00 | 1:14
+2 | FH429 | SOU | EDI | 13:36 | 14:36 | 1:00
+
+=====G-FHEC_2026-08-14_31952.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-31952    Aircraft G-FHEC    Crew 40408    Date 2026-08-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH331 | EDI | LSI | 07:40 | 08:56 | 1:16
+2 | FH984 | LSI | EDI | 09:42 | 11:02 | 1:20
+3 | FH116 | EDI | SYY | 11:48 | 13:07 | 1:19
+4 | FH731 | SYY | EDI | 13:54 | 15:23 | 1:29
+
+=====G-FHEC_2026-08-16_91578.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-91578    Aircraft G-FHEC    Crew 40628    Date 2026-08-16    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH944 | EDI | MAN | 12:54 | 13:56 | 1:02
+2 | FH176 | MAN | EDI | 14:47 | 15:53 | 1:06
+
+=====G-FHEC_2026-08-22_59840.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-59840    Aircraft G-FHEC    Crew 49130    Date 2026-08-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH847 | ABZ | MAN | 22:29 | 23:37 | 1:08
+2 | FH296 | MAN | ABZ | 00:20 | 01:13 | 0:53
+
+=====G-FHEC_2026-09-03_10784.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-10784    Aircraft G-FHEC    Crew 41651    Date 2026-09-03    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH544 | BHD | EDI | 15:35 | 16:55 | 1:20
+2 | FH691 | EDI | MAN | 17:30 | 18:50 | 1:20
+
+=====G-FHEC_2026-09-03_97298.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-97298    Aircraft G-FHEC    Crew 37712    Date 2026-09-03    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH691 | ABZ | KOI | 21:15 | 22:15 | 1:00
+2 | FH396 | KOI | ABZ | 05:00 | 08:40 | 3:40
+
+=====G-FHEC_2026-09-19_85953.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-85953    Aircraft G-FHEC    Crew 45408    Date 2026-09-19    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH616 | EDI | BHD | 10:27 | 11:51 | 1:24
+2 | FH714 | BHD | EDI | 12:33 | 14:00 | 1:27
+3 | FH290 | EDI | BHX | 14:41 | 16:08 | 1:27
+4 | FH521 | BHX | EDI | 16:54 | 18:21 | 1:27
+
+=====G-FHEC_2026-09-23_86765.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-86765    Aircraft G-FHEC    Crew 36330    Date 2026-09-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH150 | ABZ | SYY | 12:50 | 14:00 | 1:10
+2 | FH841 | SYY | ABZ | 14:43 | 01:15 | 10:32
+
+=====G-FHEC_2026-09-24_21413.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-21413    Aircraft G-FHEC    Crew 39638    Date 2026-09-24    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH464 | ABZ | BHX | 22:00 | 23:00 | 1:00
+2 | FH630 | BHX | ABZ | 03:00 | 09:05 | 6:05
+
+=====G-FHEC_2026-09-26_62091.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-62091    Aircraft G-FHEC    Crew 47639    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH700 | MAN | NCL | 13:30 | 15:00 | 1:30
+2 | FH888 | NCL | ABZ | 16:40 | 18:10 | 1:30
+
+=====G-FHEC_2026-09-27_55217.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-55217    Aircraft G-FHEC    Crew 43538    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH628 | EDI | BHD | 06:50 | 07:59 | 1:09
+2 | FH478 | BHD | EDI | 08:35 | 09:41 | 1:06
+3 | FH817 | EDI | NCL | 10:27 | 11:47 | 1:20
+4 | FH516 | NCL | EDI | 12:30 | 13:46 | 1:16
+
+=====G-FHED_2026-08-22_39823.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-39823    Aircraft G-FHED    Crew 43538    Date 2026-08-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH627 | EDI | SYY | 12:54 | 14:04 | 1:10
+2 | FH419 | SYY | EDI | 14:35 | 15:48 | 1:13
+
+=====G-FHED_2026-08-23_19847.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-19847    Aircraft G-FHED    Crew 40408    Date 2026-08-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH318 | EDI | NCL | 07:36 | 08:32 | 0:56
+2 | FH792 | NCL | EDI | 09:16 | 10:11 | 0:55
+
+=====G-FHED_2026-08-28_53899.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-53899    Aircraft G-FHED    Crew 43538    Date 2026-08-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH204 | EDI | SOU | 05:35 | 06:35 | 1:00
+2 | FH752 | SOU | EDI | 07:19 | 08:18 | 0:59
+
+=====G-FHED_2026-08-29_79099.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-79099    Aircraft G-FHED    Crew 45408    Date 2026-08-29    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH562 | EDI | SYY | 08:12 | 09:32 | 1:20
+2 | FH433 | SYY | EDI | 10:14 | 11:29 | 1:15
+3 | FH426 | EDI | SOU | 12:14 | 13:28 | 1:14
+4 | FH351 | SOU | EDI | 14:16 | 15:40 | 1:24
+
+=====G-FHED_2026-09-06_11116.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-11116    Aircraft G-FHED    Crew 43538    Date 2026-09-06    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH133 | EDI | KOI | 10:00 | 11:29 | 1:29
+2 | FH602 | KOI | EDI | 12:12 | 13:41 | 1:29
+
+=====G-FHED_2026-09-08_12816.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-12816    Aircraft G-FHED    Crew 37712    Date 2026-09-08    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH396 | ABZ | BHX | 08:10 | 09:05 | 0:55
+2 | FH879 | BHX | ABZ | 13:05 | 15:15 | 2:10
+3 | FH881 | ABZ | NCL | 15:45 | 17:55 | 2:10
+4 | FH396 | NCL | ABZ | 18:25 | 20:37 | 2:12
+
+=====G-FHED_2026-09-14_18641.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-18641    Aircraft G-FHED    Crew 40628    Date 2026-09-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH141 | EDI | SYY | 07:40 | 09:02 | 1:22
+2 | FH236 | SYY | EDI | 09:53 | 11:17 | 1:24
+3 | FH812 | EDI | BHD | 11:59 | 13:23 | 1:24
+4 | FH423 | BHD | EDI | 14:09 | 15:35 | 1:26
+
+=====G-FHED_2026-09-14_79512.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-79512    Aircraft G-FHED    Crew 44890    Date 2026-09-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH233 | EDI | BHX | 14:56 | 16:14 | 1:18
+2 | FH557 | BHX | EDI | 17:00 | 18:15 | 1:15
+
+=====G-FHED_2026-09-16_50103.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-50103    Aircraft G-FHED    Crew 45677    Date 2026-09-16    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH826 | ABZ | BHD | 21:50 | 23:55 | 2:05
+2 | FH923 | BHD | MAN | 00:30 | 02:55 | 2:25
+3 | FH980 | MAN | ABZ | 03:35 | 07:59 | 4:24
+
+=====G-FHED_2026-09-18_47510.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-47510    Aircraft G-FHED    Crew 45172    Date 2026-09-18    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH659 | ABZ | LSI | 09:53 | 14:22 | 4:29
+2 | FH554 | LSI | ABZ | 15:05 | 19:40 | 4:35
+
+=====G-FHED_2026-09-20_44322.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-44322    Aircraft G-FHED    Crew 45172    Date 2026-09-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH100 | ABZ | SOU | 06:45 | 07:45 | 1:00
+2 | FH850 | SOU | ABZ | 11:45 | 12:45 | 1:00
+3 | FH895 | ABZ | KOI | 13:15 | 14:15 | 1:00
+4 | FH601 | KOI | ABZ | 14:45 | 20:15 | 5:30
+
+=====G-FHED_2026-09-26_58993.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-58993    Aircraft G-FHED    Crew 49946    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH378 | ABZ | EDI | 03:10 | 04:55 | 1:45
+2 | FH432 | EDI | ABZ | 05:30 | 07:20 | 1:50
+
+=====G-FHED_2026-09-28_43129.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-43129    Aircraft G-FHED    Crew 43538    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH559 | EDI | MAN | 05:45 | 07:09 | 1:24
+2 | FH797 | MAN | EDI | 07:52 | 09:14 | 1:22
+3 | FH696 | EDI | BHD | 10:05 | 11:26 | 1:21
+4 | FH507 | BHD | EDI | 12:08 | 13:31 | 1:23
+
+=====G-FHED_2026-09-28_95100.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-95100    Aircraft G-FHED    Crew 44890    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH508 | EDI | BHD | 11:26 | 12:34 | 1:08
+2 | FH147 | BHD | EDI | 13:13 | 14:17 | 1:04
+3 | FH339 | EDI | KOI | 14:49 | 16:00 | 1:11
+
+=====G-FHEE_2026-08-15_95745.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-95745    Aircraft G-FHEE    Crew 40628    Date 2026-08-15    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH383 | EDI | BHD | 09:16 | 10:07 | 0:51
+2 | FH965 | BHD | EDI | 10:51 | 11:48 | 0:57
+
+=====G-FHEE_2026-08-20_22869.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-22869    Aircraft G-FHEE    Crew 45408    Date 2026-08-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH677 | EDI | SOU | 12:47 | 13:44 | 0:57
+2 | FH653 | SOU | EDI | 14:19 | 15:15 | 0:56
+3 | FH826 | EDI | BHD | 16:01 | 17:08 | 1:07
+4 | FH324 | BHD | EDI | 17:56 | 18:56 | 1:00
+
+=====G-FHEE_2026-08-21_88176.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-88176    Aircraft G-FHEE    Crew 43538    Date 2026-08-21    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH224 | EDI | NCL | 12:52 | 13:49 | 0:57
+2 | FH959 | NCL | EDI | 14:31 | 15:30 | 0:59
+
+=====G-FHEE_2026-08-24_64830.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-64830    Aircraft G-FHEE    Crew 45353    Date 2026-08-24    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH377 | EDI | BHX | 05:40 | 06:41 | 1:01
+2 | FH263 | BHX | EDI | 07:37 | 08:39 | 1:02
+3 | FH809 | EDI | BHD | 09:14 | 10:17 | 1:03
+4 | FH650 | BHD | EDI | 10:55 | 11:54 | 0:59
+
+=====G-FHEE_2026-08-28_64917.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-64917    Aircraft G-FHEE    Crew 44890    Date 2026-08-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH159 | EDI | BHD | 13:58 | 15:00 | 1:02
+2 | FH741 | BHD | EDI | 15:50 | 16:49 | 0:59
+3 | FH742 | EDI | NCL | 17:22 | 18:21 | 0:59
+4 | FH226 | NCL | EDI | 19:04 | 19:53 | 0:49
+
+=====G-FHEE_2026-08-28_85107.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-85107    Aircraft G-FHEE    Crew 45353    Date 2026-08-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH104 | EDI | LSI | 06:50 | 08:12 | 1:22
+2 | FH243 | LSI | EDI | 08:58 | 10:20 | 1:22
+
+=====G-FHEE_2026-08-30_10082.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-10082    Aircraft G-FHEE    Crew 45408    Date 2026-08-30    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH130 | EDI | BHD | 11:18 | 12:26 | 1:08
+2 | FH750 | BHD | EDI | 13:00 | 13:57 | 0:57
+
+=====G-FHEE_2026-09-12_65015.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-65015    Aircraft G-FHEE    Crew 40408    Date 2026-09-12    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH155 | EDI | BHD | 11:15 | 12:23 | 1:08
+2 | FH649 | BHD | EDI | 13:11 | 14:29 | 1:18
+
+=====G-FHEE_2026-09-13_85754.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-85754    Aircraft G-FHEE    Crew 44890    Date 2026-09-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH476 | EDI | LSI | 11:18 | 12:28 | 1:10
+2 | FH897 | LSI | EDI | 13:21 | 14:28 | 1:07
+3 | FH845 | EDI | KOI | 15:19 | 16:39 | 1:20
+
+=====G-FHEE_2026-09-16_64694.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-64694    Aircraft G-FHEE    Crew 32894    Date 2026-09-16    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH470 | ABZ | NCL | 09:54 | 15:23 | 5:29
+2 | FH873 | NCL | ABZ | 17:13 | 22:35 | 5:22
+
+=====G-FHEE_2026-09-16_97805.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-97805    Supersedes TL-64694    Aircraft G-FHEE    Crew 32894    Date 2026-09-16    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH470 | ABZ | NCL | 09:54 | 15:23 | 5:29
+2 | FH873 | NCL | ABZ | 16:13 | 21:35 | 5:22
+
+=====G-FHEE_2026-09-20_52251.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-52251    Aircraft G-FHEE    Crew 39638    Date 2026-09-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH425 | ABZ | SYY | 05:38 | 07:27 | 1:49
+2 | FH928 | SYY | ABZ | 08:08 | 09:53 | 1:45
+3 | FH371 | ABZ | BHD | 10:34 | 12:24 | 1:50
+4 | FH793 | BHD | ABZ | 13:05 | 14:50 | 1:45
+
+=====G-FHEE_2026-09-20_80564.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-80564    Supersedes TL-52251    Aircraft G-FHEE    Crew 39638    Date 2026-09-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH425 | ABZ | SYY | 05:38 | 07:27 | 1:49
+2 | FH928 | SYY | ABZ | 08:08 | 09:53 | 1:45
+3 | FH371 | ABZ | BHD | 10:34 | 12:24 | 1:50
+4 | FH793 | BHD | ABZ | 14:02 | 15:47 | 1:45
+
+=====G-FHEE_2026-09-22_12779.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-12779    Aircraft G-FHEE    Crew 49130    Date 2026-09-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH214 | ABZ | MAN | 03:00 | 04:00 | 1:00
+2 | FH273 | MAN | ABZ | 04:30 | 05:25 | 0:55
+
+Accommodation: Hotel (suitable rest accommodation provided during split-duty ground break).
+
+=====G-FHEE_2026-09-22_23066.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-23066    Aircraft G-FHEE    Crew 49301    Date 2026-09-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH702 | ABZ | SOU | 06:45 | 07:45 | 1:00
+2 | FH252 | SOU | ABZ | 15:15 | 16:15 | 1:00
+3 | FH381 | ABZ | SYY | 16:45 | 17:45 | 1:00
+4 | FH410 | SYY | ABZ | 18:15 | 21:20 | 3:05
+
+=====G-FHEE_2026-09-23_15270.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-15270    Aircraft G-FHEE    Crew 49946    Date 2026-09-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH400 | ABZ | EDI | 03:10 | 04:12 | 1:02
+2 | FH223 | EDI | ABZ | 04:42 | 05:45 | 1:03
+3 | FH488 | ABZ | EDI | 09:15 | 11:46 | 2:31
+4 | FH223 | EDI | ABZ | 12:16 | 14:48 | 2:32
+
+Accommodation: Hotel (suitable rest accommodation provided during split-duty ground break).
+
+=====G-FHEE_2026-09-24_34440.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-34440    Aircraft G-FHEE    Crew 40628    Date 2026-09-24    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH273 | EDI | SOU | 12:46 | 13:49 | 1:03
+2 | FH207 | SOU | EDI | 14:43 | 15:52 | 1:09
+
+=====G-FHEE_2026-09-26_49047.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-49047    Aircraft G-FHEE    Crew 40408    Date 2026-09-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH503 | EDI | BHD | 05:30 | 06:45 | 1:15
+2 | FH987 | BHD | EDI | 07:24 | 08:43 | 1:19
+
+=====G-FHEE_2026-09-27_98795.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-98795    Aircraft G-FHEE    Crew 45172    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH591-RTS | ABZ | ABZ | 12:35 | 13:17 | 0:42
+2 | FH591 | ABZ | BHD | 13:42 | 14:52 | 1:10
+3 | FH952 | BHD | ABZ | 15:32 | 16:46 | 1:14
+
+=====G-FHEE_2026-09-28_82778.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-82778    Aircraft G-FHEE    Crew 45408    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH132 | EDI | BHD | 12:48 | 13:43 | 0:55
+2 | FH669 | BHD | EDI | 14:26 | 15:19 | 0:53
+3 | FH253 | EDI | BHD | 15:53 | 16:53 | 1:00
+4 | FH667 | BHD | EDI | 17:30 | 18:25 | 0:55
+
+=====G-FHNA_2026-08-20_71431.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-71431    Aircraft G-FHNA    Crew 48537    Date 2026-08-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH507 | ABZ | MAN | 07:05 | 08:34 | 1:29
+2 | FH399 | MAN | ABZ | 09:19 | 10:37 | 1:18
+
+=====G-FHNA_2026-08-21_53551.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-53551    Aircraft G-FHNA    Crew 48537    Date 2026-08-21    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH558 | ABZ | KOI | 06:20 | 07:30 | 1:10
+2 | FH941 | KOI | ABZ | 08:08 | 09:17 | 1:09
+
+=====G-FHNA_2026-08-22_42376.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-42376    Aircraft G-FHNA    Crew 38536    Date 2026-08-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH780 | ABZ | LSI | 05:27 | 06:32 | 1:05
+2 | FH201 | LSI | ABZ | 07:04 | 07:54 | 0:50
+3 | FH240 | ABZ | SOU | 08:47 | 09:50 | 1:03
+
+=====G-FHNA_2026-09-07_11219.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-11219    Aircraft G-FHNA    Crew 38536    Date 2026-09-07    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH599 | ABZ | MAN | 12:45 | 13:59 | 1:14
+2 | FH532 | MAN | ABZ | 14:49 | 16:08 | 1:19
+
+=====G-FHNB_2026-08-06_57103.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-57103    Aircraft G-FHNB    Crew 39022    Date 2026-08-06    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH551 | ABZ | BHD | 11:22 | 12:22 | 1:00
+2 | FH255 | BHD | ABZ | 12:57 | 13:47 | 0:50
+
+=====G-FHNB_2026-08-13_40221.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-40221    Aircraft G-FHNB    Crew 48537    Date 2026-08-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH115 | ABZ | LSI | 09:49 | 11:05 | 1:16
+2 | FH961 | LSI | ABZ | 11:53 | 13:12 | 1:19
+3 | FH920 | ABZ | LSI | 14:10 | 15:30 | 1:20
+
+=====G-FHNB_2026-08-23_54061.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-54061    Aircraft G-FHNB    Crew 39022    Date 2026-08-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH799 | ABZ | MAN | 12:46 | 14:02 | 1:16
+2 | FH506 | MAN | ABZ | 14:49 | 16:09 | 1:20
+
+=====G-FHNB_2026-09-09_98638.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-98638    Aircraft G-FHNB    Crew 48537    Date 2026-09-09    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH742 | ABZ | BHX | 05:25 | 06:22 | 0:57
+2 | FH439 | BHX | ABZ | 06:54 | 07:58 | 1:04
+3 | FH334 | ABZ | NCL | 08:39 | 09:45 | 1:06
+4 | FH431 | NCL | ABZ | 10:37 | 11:40 | 1:03
+
+=====G-FHNB_2026-09-09_99984.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-99984    Aircraft G-FHNB    Crew 41864    Date 2026-09-09    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH656 | ABZ | LSI | 05:39 | 06:57 | 1:18
+2 | FH720 | LSI | ABZ | 07:38 | 08:54 | 1:16
+3 | FH505 | ABZ | SYY | 09:38 | 10:48 | 1:10
+4 | FH628 | SYY | ABZ | 11:29 | 12:47 | 1:18
+
+=====G-FHNB_2026-09-13_13982.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-13982    Aircraft G-FHNB    Crew 39022    Date 2026-09-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH806 | ABZ | SYY | 09:51 | 11:07 | 1:16
+2 | FH423 | SYY | ABZ | 11:42 | 12:52 | 1:10
+3 | FH763 | ABZ | LSI | 13:30 | 14:49 | 1:19
+
+=====G-FHNB_2026-09-13_73276.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-73276    Aircraft G-FHNB    Crew 38536    Date 2026-09-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH567 | ABZ | BHD | 14:52 | 15:45 | 0:53
+2 | FH478 | BHD | ABZ | 16:27 | 17:23 | 0:56
+3 | FH633 | ABZ | BHD | 18:10 | 19:07 | 0:57
+4 | FH871 | BHD | ABZ | 19:58 | 20:53 | 0:55
+
+=====G-FHNB_2026-09-21_58610.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-58610    Aircraft G-FHNB    Crew 48537    Date 2026-09-21    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH772 | ABZ | NCL | 12:56 | 13:56 | 1:00
+2 | FH734 | NCL | ABZ | 14:41 | 15:42 | 1:01
+3 | FH227 | ABZ | LSI | 16:27 | 17:39 | 1:12
+
+=====G-FHNC_2026-08-05_90998.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-90998    Aircraft G-FHNC    Crew 41864    Date 2026-08-05    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH496 | ABZ | MAN | 14:46 | 16:05 | 1:19
+2 | FH939 | MAN | ABZ | 16:52 | 18:03 | 1:11
+3 | FH196 | ABZ | LSI | 18:51 | 20:04 | 1:13
+4 | FH681 | LSI | ABZ | 20:37 | 21:55 | 1:18
+
+=====G-FHNC_2026-08-11_16213.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-16213    Aircraft G-FHNC    Crew 38536    Date 2026-08-11    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH958 | ABZ | MAN | 14:03 | 15:03 | 1:00
+2 | FH746 | MAN | ABZ | 15:49 | 16:38 | 0:49
+3 | FH735 | ABZ | KOI | 17:28 | 18:30 | 1:02
+4 | FH743 | KOI | ABZ | 19:17 | 20:06 | 0:49
+
+=====G-FHNC_2026-08-14_14554.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-14554    Aircraft G-FHNC    Crew 41864    Date 2026-08-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH974 | ABZ | NCL | 08:50 | 10:10 | 1:20
+2 | FH779 | NCL | ABZ | 10:48 | 12:11 | 1:23
+
+=====G-FHNC_2026-08-28_99808.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-99808    Aircraft G-FHNC    Crew 48537    Date 2026-08-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH899 | ABZ | NCL | 10:00 | 11:07 | 1:07
+2 | FH525 | NCL | ABZ | 11:44 | 12:54 | 1:10
+
+=====G-FHNC_2026-08-29_89238.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-89238    Aircraft G-FHNC    Crew 38536    Date 2026-08-29    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH855 | ABZ | MAN | 07:35 | 08:36 | 1:01
+2 | FH256 | MAN | ABZ | 09:15 | 10:24 | 1:09
+
+=====G-FHNC_2026-09-04_51712.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-51712    Aircraft G-FHNC    Crew 38536    Date 2026-09-04    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH195 | ABZ | NCL | 07:38 | 08:52 | 1:14
+2 | FH800 | NCL | ABZ | 09:40 | 10:57 | 1:17
+
+=====G-FHNC_2026-09-06_25543.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-25543    Aircraft G-FHNC    Crew 41864    Date 2026-09-06    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH983 | ABZ | MAN | 06:46 | 08:00 | 1:14
+2 | FH888 | MAN | ABZ | 08:52 | 10:11 | 1:19
+
+=====G-FHNC_2026-09-08_89640.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-89640    Aircraft G-FHNC    Crew 39022    Date 2026-09-08    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH237 | ABZ | SOU | 06:59 | 08:02 | 1:03
+2 | FH584 | SOU | ABZ | 08:41 | 09:49 | 1:08
+3 | FH871 | ABZ | SYY | 10:25 | 11:26 | 1:01
+4 | FH556 | SYY | ABZ | 12:08 | 13:06 | 0:58
+
+=====G-FHNC_2026-09-16_57050.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-57050    Aircraft G-FHNC    Crew 48537    Date 2026-09-16    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH289 | ABZ | SYY | 09:48 | 10:59 | 1:11
+2 | FH487 | SYY | ABZ | 11:38 | 12:45 | 1:07
+3 | FH660 | ABZ | SYY | 13:31 | 14:36 | 1:05
+4 | FH232 | SYY | ABZ | 15:11 | 16:10 | 0:59
+
+=====G-FHNC_2026-09-22_69578.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-69578    Aircraft G-FHNC    Crew 38536    Date 2026-09-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH261 | ABZ | BHD | 07:43 | 08:50 | 1:07
+2 | FH137 | BHD | ABZ | 09:27 | 10:31 | 1:04
+3 | FH251 | ABZ | LSI | 11:16 | 12:27 | 1:11
+4 | FH897 | LSI | ABZ | 13:03 | 14:13 | 1:10
+
+=====G-FHNC_2026-09-24_67285.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-67285    Aircraft G-FHNC    Crew 48537    Date 2026-09-24    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH399 | ABZ | NCL | 09:47 | 10:40 | 0:53
+2 | FH265 | NCL | ABZ | 11:17 | 12:24 | 1:07
+3 | FH210 | ABZ | SOU | 13:06 | 14:00 | 0:54
+4 | FH514 | SOU | ABZ | 14:43 | 15:49 | 1:06
+
+=====G-FHTA_2026-08-05_87541.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-87541    Aircraft G-FHTA    Crew 34651    Date 2026-08-05    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH518 | ABZ | SOU | 06:48 | 07:51 | 1:03
+2 | FH536 | SOU | ABZ | 08:27 | 09:30 | 1:03
+3 | FH404 | ABZ | SOU | 10:16 | 11:22 | 1:06
+4 | FH186 | SOU | ABZ | 12:00 | 12:56 | 0:56
+
+=====G-FHTA_2026-08-07_41546.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-41546    Aircraft G-FHTA    Crew 33641    Date 2026-08-07    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH235 | ABZ | SOU | 08:59 | 10:09 | 1:10
+2 | FH636 | SOU | ABZ | 10:44 | 12:08 | 1:24
+3 | FH947 | ABZ | SOU | 12:47 | 14:04 | 1:17
+
+=====G-FHTA_2026-08-19_93342.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-93342    Aircraft G-FHTA    Crew 33641    Date 2026-08-19    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH951 | ABZ | NCL | 14:46 | 15:52 | 1:06
+2 | FH870 | NCL | ABZ | 16:51 | 17:56 | 1:05
+
+=====G-FHTA_2026-08-27_64161.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-64161    Aircraft G-FHTA    Crew 34651    Date 2026-08-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH246 | ABZ | BHX | 14:56 | 16:25 | 1:29
+2 | FH421 | BHX | ABZ | 17:06 | 18:23 | 1:17
+3 | FH701 | ABZ | LSI | 19:05 | 20:21 | 1:16
+4 | FH332 | LSI | ABZ | 21:07 | 22:22 | 1:15
+
+=====G-FHTA_2026-09-03_32369.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-32369    Aircraft G-FHTA    Crew 34651    Date 2026-09-03    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH426 | ABZ | NCL | 09:59 | 11:26 | 1:27
+2 | FH258 | NCL | ABZ | 12:00 | 13:17 | 1:17
+
+=====G-FHTA_2026-09-05_39101.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-39101    Aircraft G-FHTA    Crew 34651    Date 2026-09-05    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH849 | ABZ | BHX | 05:29 | 06:34 | 1:05
+2 | FH923 | BHX | ABZ | 07:25 | 08:28 | 1:03
+
+=====G-FHTA_2026-09-19_72796.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-72796    Aircraft G-FHTA    Crew 34651    Date 2026-09-19    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH472 | ABZ | SOU | 07:45 | 08:53 | 1:08
+2 | FH985 | SOU | ABZ | 09:35 | 10:32 | 0:57
+3 | FH707 | ABZ | BHD | 11:07 | 12:12 | 1:05
+4 | FH323 | BHD | ABZ | 13:09 | 14:08 | 0:59
+
+=====G-FHTB_2026-08-06_79761.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-79761    Aircraft G-FHTB    Crew 41412    Date 2026-08-06    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH945 | ABZ | BHD | 06:11 | 07:13 | 1:02
+2 | FH676 | BHD | ABZ | 08:12 | 09:24 | 1:12
+3 | FH860 | ABZ | BHD | 10:20 | 11:30 | 1:10
+4 | FH704 | BHD | ABZ | 12:20 | 13:23 | 1:03
+
+=====G-FHTB_2026-08-26_16039.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-16039    Aircraft G-FHTB    Crew 41412    Date 2026-08-26    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH430 | ABZ | SYY | 05:32 | 06:47 | 1:15
+2 | FH901 | SYY | ABZ | 07:22 | 08:30 | 1:08
+
+=====G-FHTB_2026-09-13_51114.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-51114    Aircraft G-FHTB    Crew 48325    Date 2026-09-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH559 | ABZ | MAN | 12:46 | 13:56 | 1:10
+2 | FH659 | MAN | ABZ | 14:42 | 15:44 | 1:02
+3 | FH695 | ABZ | SOU | 16:18 | 17:36 | 1:18
+4 | FH684 | SOU | ABZ | 18:24 | 19:27 | 1:03
+
+=====G-FHTB_2026-09-22_79707.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-79707    Aircraft G-FHTB    Crew 41412    Date 2026-09-22    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH209 | ABZ | MAN | 14:05 | 15:20 | 1:15
+2 | FH985 | MAN | ABZ | 16:02 | 17:16 | 1:14
+3 | FH811 | ABZ | LSI | 17:53 | 19:05 | 1:12
+
+=====G-FHTC_2026-08-05_39899.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-39899    Aircraft G-FHTC    Crew 41412    Date 2026-08-05    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH705 | ABZ | KOI | 12:53 | 13:56 | 1:03
+2 | FH341 | KOI | ABZ | 14:40 | 15:48 | 1:08
+
+=====G-FHTC_2026-08-11_63516.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-63516    Aircraft G-FHTC    Crew 41412    Date 2026-08-11    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH611 | ABZ | SYY | 06:06 | 07:08 | 1:02
+2 | FH436 | SYY | ABZ | 07:53 | 09:06 | 1:13
+
+=====G-FHTC_2026-08-14_40717.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-40717    Aircraft G-FHTC    Crew 41412    Date 2026-08-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH569 | ABZ | BHX | 14:10 | 15:16 | 1:06
+2 | FH625 | BHX | ABZ | 16:01 | 17:10 | 1:09
+
+=====G-FHTC_2026-08-20_29440.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-29440    Aircraft G-FHTC    Crew 48325    Date 2026-08-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH867 | ABZ | SOU | 14:47 | 15:42 | 0:55
+2 | FH581 | SOU | ABZ | 16:25 | 17:32 | 1:07
+
+=====G-FHTC_2026-08-23_94789.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-94789    Aircraft G-FHTC    Crew 39558    Date 2026-08-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH687 | ABZ | LSI | 07:32 | 08:32 | 1:00
+2 | FH193 | LSI | ABZ | 09:19 | 10:24 | 1:05
+
+=====G-FHTC_2026-09-01_42582.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-42582    Aircraft G-FHTC    Crew 46181    Date 2026-09-01    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH337 | ABZ | SYY | 07:43 | 08:49 | 1:06
+2 | FH654 | SYY | ABZ | 09:34 | 10:32 | 0:58
+
+=====G-FHTC_2026-09-03_73570.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-73570    Aircraft G-FHTC    Crew 33641    Date 2026-09-03    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH874 | ABZ | LSI | 06:56 | 08:02 | 1:06
+2 | FH635 | LSI | ABZ | 08:54 | 10:09 | 1:15
+3 | FH803 | ABZ | MAN | 10:57 | 12:02 | 1:05
+4 | FH374 | MAN | ABZ | 12:44 | 13:48 | 1:04
+
+=====G-FHTC_2026-09-18_27645.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-27645    Aircraft G-FHTC    Crew 41412    Date 2026-09-18    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH592 | ABZ | SYY | 05:30 | 06:33 | 1:03
+2 | FH497 | SYY | ABZ | 07:21 | 08:21 | 1:00
+3 | FH119 | ABZ | SOU | 09:05 | 10:12 | 1:07
+4 | FH565 | SOU | ABZ | 10:46 | 11:43 | 0:57
+
+=====G-FHTD_2026-08-04_11841.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-11841    Aircraft G-FHTD    Crew 33641    Date 2026-08-04    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH800 | ABZ | BHD | 07:40 | 08:45 | 1:05
+2 | FH757 | BHD | ABZ | 09:31 | 10:36 | 1:05
+3 | FH444 | ABZ | NCL | 11:16 | 12:08 | 0:52
+
+=====G-FHTD_2026-08-05_52370.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-52370    Aircraft G-FHTD    Crew 46181    Date 2026-08-05    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH824 | ABZ | BHD | 12:55 | 14:16 | 1:21
+2 | FH620 | BHD | ABZ | 15:05 | 16:27 | 1:22
+
+=====G-FHTD_2026-09-04_38860.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-38860    Aircraft G-FHTD    Crew 46181    Date 2026-09-04    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH217 | ABZ | KOI | 08:04 | 09:01 | 0:57
+2 | FH713 | KOI | ABZ | 09:40 | 10:49 | 1:09
+3 | FH232 | ABZ | LSI | 11:32 | 12:26 | 0:54
+4 | FH510 | LSI | ABZ | 13:16 | 14:21 | 1:05
+
+=====G-FHTD_2026-09-14_50672.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-50672    Aircraft G-FHTD    Crew 39558    Date 2026-09-14    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH624 | ABZ | BHX | 14:49 | 15:54 | 1:05
+2 | FH509 | BHX | ABZ | 16:42 | 17:35 | 0:53
+3 | FH218 | ABZ | BHX | 18:19 | 19:20 | 1:01
+4 | FH303 | BHX | ABZ | 20:09 | 21:13 | 1:04
+
+=====G-FHTD_2026-09-17_25918.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-25918    Aircraft G-FHTD    Crew 33641    Date 2026-09-17    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH934 | ABZ | KOI | 05:33 | 06:37 | 1:04
+2 | FH688 | KOI | ABZ | 07:22 | 08:13 | 0:51
+3 | FH460 | ABZ | MAN | 08:57 | 09:48 | 0:51
+4 | FH418 | MAN | ABZ | 10:22 | 11:22 | 1:00
+
+=====G-FHTD_2026-09-27_83953.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-83953    Aircraft G-FHTD    Crew 33641    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH786 | ABZ | NCL | 09:45 | 11:00 | 1:15
+2 | FH525 | NCL | ABZ | 11:38 | 12:48 | 1:10
+
+=====G-FHTD_2026-09-28_72664.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-72664    Aircraft G-FHTD    Crew 39558    Date 2026-09-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH228 | ABZ | NCL | 06:20 | 07:47 | 1:27
+2 | FH560 | NCL | ABZ | 08:32 | 09:51 | 1:19
+3 | FH799 | ABZ | SYY | 10:44 | 12:09 | 1:25
+4 | FH171 | SYY | ABZ | 12:53 | 14:08 | 1:15
+
+=====G-FHTE_2026-08-08_61893.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-61893    Aircraft G-FHTE    Crew 46181    Date 2026-08-08    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH477 | ABZ | MAN | 05:42 | 06:40 | 0:58
+2 | FH256 | MAN | ABZ | 07:19 | 08:18 | 0:59
+
+=====G-FHTE_2026-08-13_47880.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-47880    Aircraft G-FHTE    Crew 48325    Date 2026-08-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH396 | ABZ | BHX | 13:59 | 15:07 | 1:08
+2 | FH420 | BHX | ABZ | 15:55 | 16:52 | 0:57
+3 | FH429 | ABZ | BHX | 17:41 | 18:47 | 1:06
+4 | FH651 | BHX | ABZ | 19:31 | 20:30 | 0:59
+
+=====G-FHTE_2026-08-24_57955.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-57955    Aircraft G-FHTE    Crew 48325    Date 2026-08-24    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH789 | ABZ | KOI | 12:53 | 14:21 | 1:28
+2 | FH106 | KOI | ABZ | 15:14 | 16:44 | 1:30
+3 | FH914 | ABZ | SOU | 17:42 | 19:09 | 1:27
+4 | FH740 | SOU | ABZ | 19:50 | 21:11 | 1:21
+
+=====G-FHTE_2026-09-01_31313.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-31313    Aircraft G-FHTE    Crew 48325    Date 2026-09-01    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH431 | ABZ | BHD | 13:59 | 15:17 | 1:18
+2 | FH680 | BHD | ABZ | 16:01 | 17:13 | 1:12
+3 | FH242 | ABZ | BHD | 17:49 | 18:58 | 1:09
+4 | FH172 | BHD | ABZ | 19:42 | 20:59 | 1:17
+
+=====G-FHTE_2026-09-15_29901.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-29901    Aircraft G-FHTE    Crew 48325    Date 2026-09-15    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH647 | ABZ | SYY | 12:55 | 13:51 | 0:56
+2 | FH520 | SYY | ABZ | 14:36 | 15:39 | 1:03
+
+=====G-FHTF_2026-08-17_23511.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-23511    Aircraft G-FHTF    Crew 46181    Date 2026-08-17    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH327 | ABZ | KOI | 06:10 | 07:15 | 1:05
+2 | FH914 | KOI | ABZ | 07:59 | 09:05 | 1:06
+3 | FH387 | ABZ | BHD | 09:40 | 10:50 | 1:10
+4 | FH609 | BHD | ABZ | 11:33 | 12:51 | 1:18
+
+=====G-FHTF_2026-08-23_18694.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-18694    Aircraft G-FHTF    Crew 48325    Date 2026-08-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH823 | ABZ | MAN | 14:48 | 15:58 | 1:10
+2 | FH691 | MAN | ABZ | 16:35 | 17:44 | 1:09
+
+=====G-FHTF_2026-08-28_25424.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-25424    Aircraft G-FHTF    Crew 41412    Date 2026-08-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH456 | ABZ | KOI | 06:51 | 08:12 | 1:21
+2 | FH616 | KOI | ABZ | 09:03 | 10:11 | 1:08
+3 | FH497 | ABZ | BHX | 10:54 | 12:01 | 1:07
+
+=====G-FHTF_2026-08-28_43532.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-43532    Aircraft G-FHTF    Crew 39558    Date 2026-08-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH428 | ABZ | SOU | 12:56 | 14:26 | 1:30
+2 | FH887 | SOU | ABZ | 15:02 | 16:23 | 1:21
+3 | FH833 | ABZ | KOI | 17:04 | 18:25 | 1:21
+4 | FH622 | KOI | ABZ | 19:18 | 20:40 | 1:22
+
+=====G-FHTF_2026-09-01_92046.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-92046    Aircraft G-FHTF    Crew 39558    Date 2026-09-01    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH139 | ABZ | NCL | 11:19 | 12:23 | 1:04
+2 | FH205 | NCL | ABZ | 12:58 | 13:54 | 0:56
+3 | FH861 | ABZ | BHX | 14:40 | 15:51 | 1:11
+4 | FH506 | BHX | ABZ | 16:48 | 17:45 | 0:57
+
+=====G-FHTF_2026-09-02_15790.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-15790    Aircraft G-FHTF    Crew 41412    Date 2026-09-02    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH395 | ABZ | MAN | 14:09 | 15:13 | 1:04
+2 | FH230 | MAN | ABZ | 16:01 | 17:04 | 1:03
+3 | FH330 | ABZ | NCL | 17:59 | 19:10 | 1:11
+
+=====G-FHTF_2026-09-10_12236.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-12236    Aircraft G-FHTF    Crew 41412    Date 2026-09-10    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH496 | ABZ | BHD | 07:00 | 07:56 | 0:56
+2 | FH824 | BHD | ABZ | 08:45 | 09:40 | 0:55
+
+=====G-FHTF_2026-09-11_13446.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-13446    Aircraft G-FHTF    Crew 41412    Date 2026-09-11    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH144 | ABZ | KOI | 11:21 | 12:37 | 1:16
+2 | FH209 | KOI | ABZ | 13:20 | 14:37 | 1:17
+3 | FH589 | ABZ | MAN | 15:11 | 16:23 | 1:12
+4 | FH595 | MAN | ABZ | 17:03 | 18:24 | 1:21
+
+=====G-FHTF_2026-09-20_24027.txt
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-24027    Aircraft G-FHTF    Crew 33641    Date 2026-09-20    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH916 | ABZ | LSI | 09:46 | 10:57 | 1:11
+2 | FH465 | LSI | ABZ | 11:36 | 12:38 | 1:02
+3 | FH136 | ABZ | MAN | 13:26 | 14:31 | 1:05
+4 | FH536 | MAN | ABZ | 15:11 | 16:22 | 1:11
+

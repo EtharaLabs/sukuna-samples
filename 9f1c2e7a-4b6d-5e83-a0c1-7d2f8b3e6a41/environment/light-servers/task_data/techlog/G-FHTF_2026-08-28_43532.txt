@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-43532    Aircraft G-FHTF    Crew 39558    Date 2026-08-28    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH428 | ABZ | SOU | 12:56 | 14:26 | 1:30
+2 | FH887 | SOU | ABZ | 15:02 | 16:23 | 1:21
+3 | FH833 | ABZ | KOI | 17:04 | 18:25 | 1:21
+4 | FH622 | KOI | ABZ | 19:18 | 20:40 | 1:22

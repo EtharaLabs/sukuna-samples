@@ -1,0 +1,6 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-18694    Aircraft G-FHTF    Crew 48325    Date 2026-08-23    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH823 | ABZ | MAN | 14:48 | 15:58 | 1:10
+2 | FH691 | MAN | ABZ | 16:35 | 17:44 | 1:09

@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-55217    Aircraft G-FHEC    Crew 43538    Date 2026-09-27    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH628 | EDI | BHD | 06:50 | 07:59 | 1:09
+2 | FH478 | BHD | EDI | 08:35 | 09:41 | 1:06
+3 | FH817 | EDI | NCL | 10:27 | 11:47 | 1:20
+4 | FH516 | NCL | EDI | 12:30 | 13:46 | 1:16

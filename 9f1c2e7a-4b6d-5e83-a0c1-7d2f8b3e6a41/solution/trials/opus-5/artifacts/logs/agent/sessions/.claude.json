@@ -1,0 +1,156 @@
+{
+  "mcpServers": {
+    "LightNotion": {
+      "type": "http",
+      "url": "http://light-servers:9099/mcp"
+    },
+    "LightJira": {
+      "type": "http",
+      "url": "http://light-servers:9086/mcp"
+    },
+    "LightGmail": {
+      "type": "http",
+      "url": "http://light-servers:9074/mcp"
+    },
+    "LightGoogleDrive": {
+      "type": "http",
+      "url": "http://light-servers:9078/mcp"
+    },
+    "LightMicrosoftTeams": {
+      "type": "http",
+      "url": "http://light-servers:9094/mcp"
+    },
+    "LightGoogleCalendar": {
+      "type": "http",
+      "url": "http://light-servers:9076/mcp"
+    },
+    "LightPagerDuty": {
+      "type": "http",
+      "url": "http://light-servers:9105/mcp"
+    },
+    "LightAsana": {
+      "type": "http",
+      "url": "http://light-servers:9052/mcp"
+    },
+    "LightBox": {
+      "type": "http",
+      "url": "http://light-servers:9056/mcp"
+    },
+    "LightCalendar": {
+      "type": "http",
+      "url": "http://light-servers:9008/mcp"
+    },
+    "LightConfluence": {
+      "type": "http",
+      "url": "http://light-servers:9060/mcp"
+    },
+    "LightDatadog": {
+      "type": "http",
+      "url": "http://light-servers:9062/mcp"
+    },
+    "LightDocuSign": {
+      "type": "http",
+      "url": "http://light-servers:9064/mcp"
+    },
+    "LightDropbox": {
+      "type": "http",
+      "url": "http://light-servers:9066/mcp"
+    },
+    "LightFreshdesk": {
+      "type": "http",
+      "url": "http://light-servers:9071/mcp"
+    },
+    "LightHubspot": {
+      "type": "http",
+      "url": "http://light-servers:9082/mcp"
+    },
+    "LightIntercom": {
+      "type": "http",
+      "url": "http://light-servers:9085/mcp"
+    },
+    "LightLinear": {
+      "type": "http",
+      "url": "http://light-servers:9090/mcp"
+    },
+    "LightMonday": {
+      "type": "http",
+      "url": "http://light-servers:9096/mcp"
+    },
+    "LightOkta": {
+      "type": "http",
+      "url": "http://light-servers:9101/mcp"
+    },
+    "LightOutlook": {
+      "type": "http",
+      "url": "http://light-servers:9104/mcp"
+    },
+    "LightQuickBooks": {
+      "type": "http",
+      "url": "http://light-servers:9110/mcp"
+    },
+    "LightSalesforce": {
+      "type": "http",
+      "url": "http://light-servers:9113/mcp"
+    },
+    "LightSentry": {
+      "type": "http",
+      "url": "http://light-servers:9116/mcp"
+    },
+    "LightServiceNow": {
+      "type": "http",
+      "url": "http://light-servers:9117/mcp"
+    },
+    "LightSlack": {
+      "type": "http",
+      "url": "http://light-servers:9119/mcp"
+    },
+    "LightTrello": {
+      "type": "http",
+      "url": "http://light-servers:9127/mcp"
+    },
+    "LightXero": {
+      "type": "http",
+      "url": "http://light-servers:9139/mcp"
+    },
+    "LightZendesk": {
+      "type": "http",
+      "url": "http://light-servers:9142/mcp"
+    },
+    "LightZoom": {
+      "type": "http",
+      "url": "http://light-servers:9144/mcp"
+    }
+  },
+  "firstStartTime": "2026-12-14T06:07:49.346Z",
+  "firstStartVersion": "2.1.346",
+  "machineID": "094920c9f716a633ee5e0d0891f8d38390802061c3350fa5a5f702756ef0bfbf",
+  "seenNotifications": {},
+  "hasResetAutoModeOptInForDefaultOffer": true,
+  "migrationVersion": 15,
+  "userID": "fc0b04425ca5f15b1875ba641b4f48ef4181fe783d993076336a794be6ce772c",
+  "pluginUsage": {
+    "cc-plugin-agents-md@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1797228469381,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-privacy@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1797228469381,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-plugin-authoring@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1797228469381,
+      "lastUsedNumStartups": 0
+    },
+    "cc-plugin-verbs@builtin": {
+      "usageCount": 0,
+      "lastUsedAt": 1797228469381,
+      "lastUsedNumStartups": 0
+    }
+  },
+  "lowerAutoWindowAskedOf": [
+    "fc0b04425ca5f15b1875ba641b4f48ef4181fe783d993076336a794be6ce772c"
+  ]
+}

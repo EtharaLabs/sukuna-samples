@@ -2,7 +2,7 @@ import random
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
@@ -88,6 +88,34 @@ class GmailSession:
 
     def _now_ms(self) -> int:
         return int(datetime.utcnow().timestamp() * 1000)
+
+    def _uses_iso_internal_date(self) -> bool:
+        return any(
+            isinstance(m.get("internal_date"), str) and not m["internal_date"].strip().isdigit()
+            for m in self.messages
+        )
+
+    def _next_iso_internal_date(self) -> str:
+        cur = getattr(self, "_sent_clock_dt", None)
+        if cur is None:
+            cur = datetime(2026, 9, 29, 9, 30, 0, tzinfo=timezone.utc)
+            for m in self.messages:
+                raw = m.get("internal_date")
+                if isinstance(raw, str) and not raw.strip().isdigit():
+                    s = raw.strip()
+                    if s.endswith("Z"):
+                        s = s[:-1] + "+00:00"
+                    try:
+                        dt = datetime.fromisoformat(s)
+                        dt = dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+                        dt = dt.replace(microsecond=0)
+                        if dt > cur:
+                            cur = dt
+                    except ValueError:
+                        pass
+        cur = cur + timedelta(seconds=1)
+        self._sent_clock_dt = cur
+        return cur.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
     def uuid(self, k: int = 16) -> str:
         alphabet = "0123456789abcdef"
@@ -193,7 +221,7 @@ class GmailSession:
             ft = free_text.lower()
             results = [m for m in results
                        if ft in m["subject"].lower() or ft in m["body"].lower() or ft in m["snippet"].lower()]
-        results.sort(key=lambda m: m["internal_date"], reverse=True)
+        results.sort(key=lambda m: str(m.get("internal_date", "")), reverse=True)
         page = results[:max_results]
         return {"status": "ok", "output": {
             "messages": [{"id": m["id"], "threadId": m["thread_id"]} for m in page],
@@ -210,7 +238,12 @@ class GmailSession:
                     thread_id: str | None = None, from_addr: str | None = None) -> Dict[str, Any]:
         msg_id = self._new_id("msg")
         thread_id = thread_id or f"thr-{self.uuid(8)}"
-        now = self._now_ms()
+        if self._uses_iso_internal_date():
+            now = self._next_iso_internal_date()
+            date_str = now
+        else:
+            now = self._now_ms()
+            date_str = datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
         msg = {
             "id": msg_id,
             "thread_id": thread_id,
@@ -220,7 +253,7 @@ class GmailSession:
             "subject": subject,
             "snippet": (body[:140] + "...") if len(body) > 140 else body,
             "body": body,
-            "date": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "date": date_str,
             "internal_date": now,
             "size_estimate": len(body) + len(subject),
             "labels": ["SENT"],
@@ -271,7 +304,7 @@ class GmailSession:
         msgs = [m for m in self.messages if m["thread_id"] == thread_id]
         if not msgs:
             return {"status": "failed", "output": f"Thread {thread_id} not found"}
-        msgs.sort(key=lambda m: m["internal_date"])
+        msgs.sort(key=lambda m: str(m.get("internal_date", "")))
         return {"status": "ok", "output": {
             "id": thread_id,
             "historyId": self.profile["historyId"],

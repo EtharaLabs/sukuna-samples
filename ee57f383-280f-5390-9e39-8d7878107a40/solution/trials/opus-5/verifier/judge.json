@@ -1,0 +1,44 @@
+{
+  "ran": true,
+  "transport": "codex",
+  "model": "gpt-5.6-sol",
+  "reason": null,
+  "criteria": 53,
+  "configured": {
+    "agent": "codex",
+    "model": "gpt-5.6-sol",
+    "version": null,
+    "reasoning_effort": null,
+    "timeout": 550,
+    "cwd": "/logs/verifier/judge_ws",
+    "isolated": false,
+    "atif_trajectory": "/logs/verifier/judge_ws/trajectory.json",
+    "mode": "batched",
+    "mcp_servers": [],
+    "samples": 1,
+    "guard": "off"
+  },
+  "usage": {
+    "input_tokens": 161487,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 103447,
+    "output_tokens": 4842,
+    "reasoning_output_tokens": 970,
+    "total_tokens": 166329,
+    "cost_usd": 0.4871835,
+    "cost_source": "litellm_estimate",
+    "models": {
+      "gpt-5.6-sol": {
+        "input_tokens": 161487,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 103447,
+        "output_tokens": 4842,
+        "reasoning_output_tokens": 970,
+        "total_tokens": 166329,
+        "cost_usd": 0.4871835
+      }
+    }
+  },
+  "rewardkit": "0.2.3",
+  "codex": "codex-cli 0.154.0"
+}

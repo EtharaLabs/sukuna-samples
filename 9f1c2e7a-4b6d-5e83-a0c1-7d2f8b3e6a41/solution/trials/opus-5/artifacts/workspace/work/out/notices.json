@@ -1,0 +1,566 @@
+[
+ {
+  "staff": "31279",
+  "to": "somhairle.wardlaw@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 31279",
+  "body": "Staff number 31279\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00001 E9-0909-ABZ-908 WEEKLY_REST excess 1054 min\nFTL-00002 2026-09-18 DUTY_14D excess 28 min\nFTL-00003 E9-0922-ABZ-570 REST excess 50 min\nFTL-00004 E9-0923-ABZ-749 DISCRETION excess 15 min\nFTL-00005 E9-0926-ABZ-445 DISCRETION excess 35 min\nFTL-00006 E9-0927-ABZ-942 REST excess 20 min\n\nWhat these limits are\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nDUTY_14D - cumulative duty hours in 14 days. Chapter 7 limits total duty in any rolling 14 consecutive days to 110 hours (6,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00001",
+   "FTL-00002",
+   "FTL-00003",
+   "FTL-00004",
+   "FTL-00005",
+   "FTL-00006"
+  ],
+  "lines": [
+   "FTL-00001 E9-0909-ABZ-908 WEEKLY_REST excess 1054 min",
+   "FTL-00002 2026-09-18 DUTY_14D excess 28 min",
+   "FTL-00003 E9-0922-ABZ-570 REST excess 50 min",
+   "FTL-00004 E9-0923-ABZ-749 DISCRETION excess 15 min",
+   "FTL-00005 E9-0926-ABZ-445 DISCRETION excess 35 min",
+   "FTL-00006 E9-0927-ABZ-942 REST excess 20 min"
+  ]
+ },
+ {
+  "staff": "31527",
+  "to": "brodie.christie2@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 31527",
+  "body": "Staff number 31527\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00007 E9-0911-ABZ-625 REST excess 55 min\nFTL-00008 E9-0924-ABZ-902 DISCRETION excess 30 min\n\nWhat these limits are\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00007",
+   "FTL-00008"
+  ],
+  "lines": [
+   "FTL-00007 E9-0911-ABZ-625 REST excess 55 min",
+   "FTL-00008 E9-0924-ABZ-902 DISCRETION excess 30 min"
+  ]
+ },
+ {
+  "staff": "31564",
+  "to": "zander.fordyce3@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 31564",
+  "body": "Staff number 31564\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00009 E9-0906-ABZ-611 FDP excess 26 min\nFTL-00010 E9-0910-ABZ-982 FDP excess 36 min\nFTL-00011 E9-0917-ABZ-862 WEEKLY_REST excess 375 min\nFTL-00012 E9-0918-ABZ-404 FDP excess 30 min\nFTL-00013 E9-0919-ABZ-508 REST excess 80 min\nFTL-00014 E9-0920-ABZ-168 FDP excess 50 min\nFTL-00015 E9-0921-ABZ-802 FDP excess 20 min\nFTL-00016 E9-0924-ABZ-428 FDP excess 25 min\nFTL-00017 E9-0926-ABZ-954 REST excess 95 min\nFTL-00018 E9-0927-ABZ-678 DISCRETION excess 22 min\nFTL-00019 E9-0928-ABZ-369 REST excess 30 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00009",
+   "FTL-00010",
+   "FTL-00011",
+   "FTL-00012",
+   "FTL-00013",
+   "FTL-00014",
+   "FTL-00015",
+   "FTL-00016",
+   "FTL-00017",
+   "FTL-00018",
+   "FTL-00019"
+  ],
+  "lines": [
+   "FTL-00009 E9-0906-ABZ-611 FDP excess 26 min",
+   "FTL-00010 E9-0910-ABZ-982 FDP excess 36 min",
+   "FTL-00011 E9-0917-ABZ-862 WEEKLY_REST excess 375 min",
+   "FTL-00012 E9-0918-ABZ-404 FDP excess 30 min",
+   "FTL-00013 E9-0919-ABZ-508 REST excess 80 min",
+   "FTL-00014 E9-0920-ABZ-168 FDP excess 50 min",
+   "FTL-00015 E9-0921-ABZ-802 FDP excess 20 min",
+   "FTL-00016 E9-0924-ABZ-428 FDP excess 25 min",
+   "FTL-00017 E9-0926-ABZ-954 REST excess 95 min",
+   "FTL-00018 E9-0927-ABZ-678 DISCRETION excess 22 min",
+   "FTL-00019 E9-0928-ABZ-369 REST excess 30 min"
+  ]
+ },
+ {
+  "staff": "32200",
+  "to": "padraig.lumsden3@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 32200",
+  "body": "Staff number 32200\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00138 E9-0902-ABZ-879 FDP excess 27 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00138"
+  ],
+  "lines": [
+   "FTL-00138 E9-0902-ABZ-879 FDP excess 27 min"
+  ]
+ },
+ {
+  "staff": "32319",
+  "to": "shona.yuill3@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 32319",
+  "body": "Staff number 32319\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00020 E9-0909-ABZ-106 WEEKLY_REST excess 635 min\nFTL-00021 E9-0922-ABZ-987 FDP excess 52 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00020",
+   "FTL-00021"
+  ],
+  "lines": [
+   "FTL-00020 E9-0909-ABZ-106 WEEKLY_REST excess 635 min",
+   "FTL-00021 E9-0922-ABZ-987 FDP excess 52 min"
+  ]
+ },
+ {
+  "staff": "32894",
+  "to": "shona.leask3@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 32894",
+  "body": "Staff number 32894\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00022 E9-0908-ABZ-731 REST excess 90 min\nFTL-00023 E9-0914-ABZ-349 FDP excess 17 min\nFTL-00024 2026-09-17 DUTY_7D excess 24 min\nFTL-00025 E9-0917-ABZ-136 FDP excess 21 min\nFTL-00026 E9-0923-ABZ-910 DISCRETION excess 8 min\nFTL-00027 E9-0924-ABZ-733 REST excess 19 min\nFTL-00028 E9-0925-ABZ-959 FDP excess 35 min\nFTL-00029 E9-0927-ABZ-495 FDP excess 30 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00022",
+   "FTL-00023",
+   "FTL-00024",
+   "FTL-00025",
+   "FTL-00026",
+   "FTL-00027",
+   "FTL-00028",
+   "FTL-00029"
+  ],
+  "lines": [
+   "FTL-00022 E9-0908-ABZ-731 REST excess 90 min",
+   "FTL-00023 E9-0914-ABZ-349 FDP excess 17 min",
+   "FTL-00024 2026-09-17 DUTY_7D excess 24 min",
+   "FTL-00025 E9-0917-ABZ-136 FDP excess 21 min",
+   "FTL-00026 E9-0923-ABZ-910 DISCRETION excess 8 min",
+   "FTL-00027 E9-0924-ABZ-733 REST excess 19 min",
+   "FTL-00028 E9-0925-ABZ-959 FDP excess 35 min",
+   "FTL-00029 E9-0927-ABZ-495 FDP excess 30 min"
+  ]
+ },
+ {
+  "staff": "35947",
+  "to": "elspeth.thain5@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 35947",
+  "body": "Staff number 35947\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00030 2026-09-12 DUTY_7D excess 28 min\nFTL-00031 2026-09-15 FLIGHT_28D excess 114 min\n\nWhat these limits are\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nFLIGHT_28D - flight (block) hours in 28 days. Chapter 7 limits flying time in any rolling 28 consecutive days to 90 hours (5,400 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00030",
+   "FTL-00031"
+  ],
+  "lines": [
+   "FTL-00030 2026-09-12 DUTY_7D excess 28 min",
+   "FTL-00031 2026-09-15 FLIGHT_28D excess 114 min"
+  ]
+ },
+ {
+  "staff": "36107",
+  "to": "ailsa.rintoul6@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 36107",
+  "body": "Staff number 36107\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00032 E9-0918-ABZ-577 FDP excess 6 min\nFTL-00033 E9-0920-ABZ-185 FDP excess 38 min\nFTL-00034 E9-0921-ABZ-193 FDP excess 25 min\nFTL-00035 E9-0924-ABZ-403 FDP excess 50 min\nFTL-00036 E9-0926-ABZ-294 DISCRETION excess 18 min\nFTL-00139 E9-0927-ABZ-263 REST excess 33 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00032",
+   "FTL-00033",
+   "FTL-00034",
+   "FTL-00035",
+   "FTL-00036",
+   "FTL-00139"
+  ],
+  "lines": [
+   "FTL-00032 E9-0918-ABZ-577 FDP excess 6 min",
+   "FTL-00033 E9-0920-ABZ-185 FDP excess 38 min",
+   "FTL-00034 E9-0921-ABZ-193 FDP excess 25 min",
+   "FTL-00035 E9-0924-ABZ-403 FDP excess 50 min",
+   "FTL-00036 E9-0926-ABZ-294 DISCRETION excess 18 min",
+   "FTL-00139 E9-0927-ABZ-263 REST excess 33 min"
+  ]
+ },
+ {
+  "staff": "36330",
+  "to": "labernethy@crew.fernhollow-air.example",
+  "subject": "FTL audit September 2026: 36330",
+  "body": "Staff number 36330\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00037 E9-0918-ABZ-579 REST excess 1200 min\nFTL-00038 E9-0920-ABZ-965 FDP excess 30 min\nFTL-00039 E9-0920-ABZ-965 REST excess 40 min\nFTL-00040 E9-0923-ABZ-816 FDP excess 15 min\nFTL-00041 E9-0926-ABZ-612 DISCRETION excess 15 min\nFTL-00042 E9-0927-ABZ-803 REST excess 40 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00037",
+   "FTL-00038",
+   "FTL-00039",
+   "FTL-00040",
+   "FTL-00041",
+   "FTL-00042"
+  ],
+  "lines": [
+   "FTL-00037 E9-0918-ABZ-579 REST excess 1200 min",
+   "FTL-00038 E9-0920-ABZ-965 FDP excess 30 min",
+   "FTL-00039 E9-0920-ABZ-965 REST excess 40 min",
+   "FTL-00040 E9-0923-ABZ-816 FDP excess 15 min",
+   "FTL-00041 E9-0926-ABZ-612 DISCRETION excess 15 min",
+   "FTL-00042 E9-0927-ABZ-803 REST excess 40 min"
+  ]
+ },
+ {
+  "staff": "37488",
+  "to": "orla.dalgleish2@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 37488",
+  "body": "Staff number 37488\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00043 E9-0915-ABZ-153 REST excess 103 min\nFTL-00136 E9-0912-ABZ-179 FDP excess 21 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00043",
+   "FTL-00136"
+  ],
+  "lines": [
+   "FTL-00043 E9-0915-ABZ-153 REST excess 103 min",
+   "FTL-00136 E9-0912-ABZ-179 FDP excess 21 min"
+  ]
+ },
+ {
+  "staff": "37712",
+  "to": "uisdean.elphinstone1@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 37712",
+  "body": "Staff number 37712\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00044 E9-0901-ABZ-562 FDP excess 7 min\nFTL-00045 E9-0908-ABZ-247 FDP excess 22 min\nFTL-00046 E9-0917-ABZ-515 FDP excess 24 min\nFTL-00047 E9-0921-ABZ-932 FDP excess 20 min\nFTL-00140 E9-0924-ABZ-945 FDP excess 26 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00044",
+   "FTL-00045",
+   "FTL-00046",
+   "FTL-00047",
+   "FTL-00140"
+  ],
+  "lines": [
+   "FTL-00044 E9-0901-ABZ-562 FDP excess 7 min",
+   "FTL-00045 E9-0908-ABZ-247 FDP excess 22 min",
+   "FTL-00046 E9-0917-ABZ-515 FDP excess 24 min",
+   "FTL-00047 E9-0921-ABZ-932 FDP excess 20 min",
+   "FTL-00140 E9-0924-ABZ-945 FDP excess 26 min"
+  ]
+ },
+ {
+  "staff": "38571",
+  "to": "orla.gauld6@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 38571",
+  "body": "Staff number 38571\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00048 E9-0901-ABZ-235 WEEKLY_REST excess 1417 min\nFTL-00049 E9-0917-ABZ-820 REST excess 60 min\nFTL-00050 E9-0918-ABZ-844 FDP excess 41 min\nFTL-00051 E9-0922-ABZ-273 DISCRETION excess 15 min\nFTL-00052 E9-0925-ABZ-958 REST excess 60 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00048",
+   "FTL-00049",
+   "FTL-00050",
+   "FTL-00051",
+   "FTL-00052"
+  ],
+  "lines": [
+   "FTL-00048 E9-0901-ABZ-235 WEEKLY_REST excess 1417 min",
+   "FTL-00049 E9-0917-ABZ-820 REST excess 60 min",
+   "FTL-00050 E9-0918-ABZ-844 FDP excess 41 min",
+   "FTL-00051 E9-0922-ABZ-273 DISCRETION excess 15 min",
+   "FTL-00052 E9-0925-ABZ-958 REST excess 60 min"
+  ]
+ },
+ {
+  "staff": "39638",
+  "to": "euan.erskine2@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 39638",
+  "body": "Staff number 39638\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00053 2026-09-01 DUTY_7D excess 132 min\nFTL-00054 E9-0906-ABZ-537 FDP excess 25 min\nFTL-00055 E9-0915-ABZ-236 REST excess 810 min\nFTL-00056 E9-0917-ABZ-501 REST excess 545 min\nFTL-00057 E9-0920-ABZ-807 FDP excess 32 min\nFTL-00058 E9-0922-ABZ-773 DISCRETION excess 9 min\nFTL-00059 E9-0924-ABZ-899 FDP excess 50 min\nFTL-00060 E9-0927-ABZ-478 REST excess 480 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00053",
+   "FTL-00054",
+   "FTL-00055",
+   "FTL-00056",
+   "FTL-00057",
+   "FTL-00058",
+   "FTL-00059",
+   "FTL-00060"
+  ],
+  "lines": [
+   "FTL-00053 2026-09-01 DUTY_7D excess 132 min",
+   "FTL-00054 E9-0906-ABZ-537 FDP excess 25 min",
+   "FTL-00055 E9-0915-ABZ-236 REST excess 810 min",
+   "FTL-00056 E9-0917-ABZ-501 REST excess 545 min",
+   "FTL-00057 E9-0920-ABZ-807 FDP excess 32 min",
+   "FTL-00058 E9-0922-ABZ-773 DISCRETION excess 9 min",
+   "FTL-00059 E9-0924-ABZ-899 FDP excess 50 min",
+   "FTL-00060 E9-0927-ABZ-478 REST excess 480 min"
+  ]
+ },
+ {
+  "staff": "40672",
+  "to": "kirsty.imrie1@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 40672",
+  "body": "Staff number 40672\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00061 E9-0914-ABZ-427 FDP excess 10 min\nFTL-00062 E9-0919-ABZ-686 DISCRETION excess 15 min\nFTL-00063 E9-0928-ABZ-390 FDP excess 34 min\nFTL-00141 E9-0920-ABZ-388 REST excess 25 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00061",
+   "FTL-00062",
+   "FTL-00063",
+   "FTL-00141"
+  ],
+  "lines": [
+   "FTL-00061 E9-0914-ABZ-427 FDP excess 10 min",
+   "FTL-00062 E9-0919-ABZ-686 DISCRETION excess 15 min",
+   "FTL-00063 E9-0928-ABZ-390 FDP excess 34 min",
+   "FTL-00141 E9-0920-ABZ-388 REST excess 25 min"
+  ]
+ },
+ {
+  "staff": "43699",
+  "to": "neve.pitcairn5@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 43699",
+  "body": "Staff number 43699\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00064 E9-0915-ABZ-357 DISCRETION excess 23 min\nFTL-00065 E9-0919-ABZ-247 FDP excess 27 min\nFTL-00066 2026-09-21 DUTY_7D excess 31 min\nFTL-00067 E9-0922-ABZ-635 WEEKLY_REST excess 1075 min\nFTL-00068 E9-0923-ABZ-732 REST excess 40 min\nFTL-00069 E9-0925-ABZ-723 FDP excess 15 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00064",
+   "FTL-00065",
+   "FTL-00066",
+   "FTL-00067",
+   "FTL-00068",
+   "FTL-00069"
+  ],
+  "lines": [
+   "FTL-00064 E9-0915-ABZ-357 DISCRETION excess 23 min",
+   "FTL-00065 E9-0919-ABZ-247 FDP excess 27 min",
+   "FTL-00066 2026-09-21 DUTY_7D excess 31 min",
+   "FTL-00067 E9-0922-ABZ-635 WEEKLY_REST excess 1075 min",
+   "FTL-00068 E9-0923-ABZ-732 REST excess 40 min",
+   "FTL-00069 E9-0925-ABZ-723 FDP excess 15 min"
+  ]
+ },
+ {
+  "staff": "43840",
+  "to": "ysolde.ormiston.fh@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 43840",
+  "body": "Staff number 43840\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00070 E9-0909-ABZ-644 REST excess 15 min\nFTL-00071 E9-0911-ABZ-467 FDP excess 35 min\nFTL-00072 E9-0917-ABZ-429 REST excess 60 min\nFTL-00073 2026-09-22 DUTY_7D excess 30 min\nFTL-00074 E9-0928-ABZ-970 REST excess 720 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00070",
+   "FTL-00071",
+   "FTL-00072",
+   "FTL-00073",
+   "FTL-00074"
+  ],
+  "lines": [
+   "FTL-00070 E9-0909-ABZ-644 REST excess 15 min",
+   "FTL-00071 E9-0911-ABZ-467 FDP excess 35 min",
+   "FTL-00072 E9-0917-ABZ-429 REST excess 60 min",
+   "FTL-00073 2026-09-22 DUTY_7D excess 30 min",
+   "FTL-00074 E9-0928-ABZ-970 REST excess 720 min"
+  ]
+ },
+ {
+  "staff": "44049",
+  "to": "neve.abernethy2@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 44049",
+  "body": "Staff number 44049\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00075 E9-0921-ABZ-999 FDP excess 48 min\nFTL-00137 E9-0918-ABZ-262 FDP excess 30 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00075",
+   "FTL-00137"
+  ],
+  "lines": [
+   "FTL-00075 E9-0921-ABZ-999 FDP excess 48 min",
+   "FTL-00137 E9-0918-ABZ-262 FDP excess 30 min"
+  ]
+ },
+ {
+  "staff": "44873",
+  "to": "sorcha.cheyne4@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 44873",
+  "body": "Staff number 44873\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00076 E9-0906-ABZ-360 FDP excess 30 min\nFTL-00077 E9-0910-ABZ-457 WEEKLY_REST excess 350 min\nFTL-00078 E9-0913-ABZ-283 FDP excess 34 min\nFTL-00079 E9-0920-ABZ-558 FDP excess 35 min\nFTL-00080 2026-09-24 DUTY_7D excess 50 min\nFTL-00081 E9-0928-ABZ-124 REST excess 40 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00076",
+   "FTL-00077",
+   "FTL-00078",
+   "FTL-00079",
+   "FTL-00080",
+   "FTL-00081"
+  ],
+  "lines": [
+   "FTL-00076 E9-0906-ABZ-360 FDP excess 30 min",
+   "FTL-00077 E9-0910-ABZ-457 WEEKLY_REST excess 350 min",
+   "FTL-00078 E9-0913-ABZ-283 FDP excess 34 min",
+   "FTL-00079 E9-0920-ABZ-558 FDP excess 35 min",
+   "FTL-00080 2026-09-24 DUTY_7D excess 50 min",
+   "FTL-00081 E9-0928-ABZ-124 REST excess 40 min"
+  ]
+ },
+ {
+  "staff": "45172",
+  "to": "orla.inglis@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 45172",
+  "body": "Staff number 45172\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00082 E9-0918-ABZ-423 WEEKLY_REST excess 895 min\nFTL-00083 E9-0919-ABZ-420 REST excess 35 min\nFTL-00084 E9-0920-ABZ-675 FDP excess 30 min\nFTL-00085 E9-0923-ABZ-939 FDP excess 51 min\nFTL-00086 2026-09-27 FLIGHT_28D excess 20 min\nFTL-00142 E9-0928-ABZ-310 FDP excess 28 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nFLIGHT_28D - flight (block) hours in 28 days. Chapter 7 limits flying time in any rolling 28 consecutive days to 90 hours (5,400 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00082",
+   "FTL-00083",
+   "FTL-00084",
+   "FTL-00085",
+   "FTL-00086",
+   "FTL-00142"
+  ],
+  "lines": [
+   "FTL-00082 E9-0918-ABZ-423 WEEKLY_REST excess 895 min",
+   "FTL-00083 E9-0919-ABZ-420 REST excess 35 min",
+   "FTL-00084 E9-0920-ABZ-675 FDP excess 30 min",
+   "FTL-00085 E9-0923-ABZ-939 FDP excess 51 min",
+   "FTL-00086 2026-09-27 FLIGHT_28D excess 20 min",
+   "FTL-00142 E9-0928-ABZ-310 FDP excess 28 min"
+  ]
+ },
+ {
+  "staff": "45175",
+  "to": "brodie.lumsden1@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 45175",
+  "body": "Staff number 45175\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00087 E9-0922-ABZ-785 FDP excess 55 min\nFTL-00088 E9-0923-ABZ-367 FDP excess 55 min\nFTL-00089 2026-09-24 DUTY_7D excess 60 min\nFTL-00090 E9-0925-ABZ-759 REST excess 1260 min\nFTL-00091 E9-0925-ABZ-759 WEEKLY_REST excess 1189 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00087",
+   "FTL-00088",
+   "FTL-00089",
+   "FTL-00090",
+   "FTL-00091"
+  ],
+  "lines": [
+   "FTL-00087 E9-0922-ABZ-785 FDP excess 55 min",
+   "FTL-00088 E9-0923-ABZ-367 FDP excess 55 min",
+   "FTL-00089 2026-09-24 DUTY_7D excess 60 min",
+   "FTL-00090 E9-0925-ABZ-759 REST excess 1260 min",
+   "FTL-00091 E9-0925-ABZ-759 WEEKLY_REST excess 1189 min"
+  ]
+ },
+ {
+  "staff": "45269",
+  "to": "kenna.christie1@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 45269",
+  "body": "Staff number 45269\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00092 E9-0909-ABZ-573 FDP excess 26 min\nFTL-00093 E9-0916-ABZ-641 WEEKLY_REST excess 720 min\nFTL-00094 E9-0921-ABZ-911 REST excess 30 min\nFTL-00095 E9-0923-ABZ-584 REST excess 50 min\nFTL-00096 2026-09-28 FLIGHT_28D excess 20 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nFLIGHT_28D - flight (block) hours in 28 days. Chapter 7 limits flying time in any rolling 28 consecutive days to 90 hours (5,400 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00092",
+   "FTL-00093",
+   "FTL-00094",
+   "FTL-00095",
+   "FTL-00096"
+  ],
+  "lines": [
+   "FTL-00092 E9-0909-ABZ-573 FDP excess 26 min",
+   "FTL-00093 E9-0916-ABZ-641 WEEKLY_REST excess 720 min",
+   "FTL-00094 E9-0921-ABZ-911 REST excess 30 min",
+   "FTL-00095 E9-0923-ABZ-584 REST excess 50 min",
+   "FTL-00096 2026-09-28 FLIGHT_28D excess 20 min"
+  ]
+ },
+ {
+  "staff": "45677",
+  "to": "oran.thain@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 45677",
+  "body": "Staff number 45677\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00097 E9-0916-ABZ-679 FDP excess 24 min\nFTL-00098 E9-0921-ABZ-775 FDP excess 13 min\nFTL-00099 E9-0921-ABZ-775 REST excess 53 min\nFTL-00100 2026-09-22 DUTY_7D excess 6 min\nFTL-00101 E9-0924-ABZ-213 DISCRETION excess 18 min\nFTL-00102 E9-0927-ABZ-899 DISCRETION excess 48 min\nFTL-00103 E9-0928-ABZ-495 REST excess 49 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00097",
+   "FTL-00098",
+   "FTL-00099",
+   "FTL-00100",
+   "FTL-00101",
+   "FTL-00102",
+   "FTL-00103"
+  ],
+  "lines": [
+   "FTL-00097 E9-0916-ABZ-679 FDP excess 24 min",
+   "FTL-00098 E9-0921-ABZ-775 FDP excess 13 min",
+   "FTL-00099 E9-0921-ABZ-775 REST excess 53 min",
+   "FTL-00100 2026-09-22 DUTY_7D excess 6 min",
+   "FTL-00101 E9-0924-ABZ-213 DISCRETION excess 18 min",
+   "FTL-00102 E9-0927-ABZ-899 DISCRETION excess 48 min",
+   "FTL-00103 E9-0928-ABZ-495 REST excess 49 min"
+  ]
+ },
+ {
+  "staff": "47639",
+  "to": "fergus.abernethy4@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 47639",
+  "body": "Staff number 47639\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00104 E9-0904-ABZ-411 DISCRETION excess 14 min\nFTL-00105 E9-0908-ABZ-290 FDP excess 30 min\nFTL-00106 2026-09-10 DUTY_7D excess 47 min\nFTL-00107 E9-0918-ABZ-813 FDP excess 118 min\nFTL-00108 E9-0920-ABZ-773 FDP excess 30 min\nFTL-00109 E9-0926-ABZ-768 DISCRETION excess 25 min\nFTL-00110 E9-0927-ABZ-735 REST excess 20 min\nFTL-00111 E9-0928-ABZ-244 REST excess 30 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00104",
+   "FTL-00105",
+   "FTL-00106",
+   "FTL-00107",
+   "FTL-00108",
+   "FTL-00109",
+   "FTL-00110",
+   "FTL-00111"
+  ],
+  "lines": [
+   "FTL-00104 E9-0904-ABZ-411 DISCRETION excess 14 min",
+   "FTL-00105 E9-0908-ABZ-290 FDP excess 30 min",
+   "FTL-00106 2026-09-10 DUTY_7D excess 47 min",
+   "FTL-00107 E9-0918-ABZ-813 FDP excess 118 min",
+   "FTL-00108 E9-0920-ABZ-773 FDP excess 30 min",
+   "FTL-00109 E9-0926-ABZ-768 DISCRETION excess 25 min",
+   "FTL-00110 E9-0927-ABZ-735 REST excess 20 min",
+   "FTL-00111 E9-0928-ABZ-244 REST excess 30 min"
+  ]
+ },
+ {
+  "staff": "48146",
+  "to": "padraig.fordyce4@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 48146",
+  "body": "Staff number 48146\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00112 E9-0909-ABZ-235 WEEKLY_REST excess 300 min\nFTL-00113 2026-09-10 DUTY_7D excess 25 min\nFTL-00114 E9-0919-ABZ-754 REST excess 60 min\nFTL-00115 E9-0921-ABZ-287 REST excess 15 min\nFTL-00116 E9-0922-ABZ-419 DISCRETION excess 15 min\nFTL-00117 E9-0924-ABZ-625 DISCRETION excess 22 min\nFTL-00118 E9-0926-ABZ-644 FDP excess 25 min\nFTL-00119 E9-0928-ABZ-558 FDP excess 30 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00112",
+   "FTL-00113",
+   "FTL-00114",
+   "FTL-00115",
+   "FTL-00116",
+   "FTL-00117",
+   "FTL-00118",
+   "FTL-00119"
+  ],
+  "lines": [
+   "FTL-00112 E9-0909-ABZ-235 WEEKLY_REST excess 300 min",
+   "FTL-00113 2026-09-10 DUTY_7D excess 25 min",
+   "FTL-00114 E9-0919-ABZ-754 REST excess 60 min",
+   "FTL-00115 E9-0921-ABZ-287 REST excess 15 min",
+   "FTL-00116 E9-0922-ABZ-419 DISCRETION excess 15 min",
+   "FTL-00117 E9-0924-ABZ-625 DISCRETION excess 22 min",
+   "FTL-00118 E9-0926-ABZ-644 FDP excess 25 min",
+   "FTL-00119 E9-0928-ABZ-558 FDP excess 30 min"
+  ]
+ },
+ {
+  "staff": "49130",
+  "to": "euan.ogilvie@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 49130",
+  "body": "Staff number 49130\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00120 E9-0901-ABZ-658 WEEKLY_REST excess 18950 min\nFTL-00121 2026-09-07 DUTY_28D excess 39 min\nFTL-00122 2026-09-22 DUTY_7D excess 69 min\n\nWhat these limits are\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nDUTY_7D - cumulative duty hours in 7 days. Chapter 7 limits total duty in any rolling 7 consecutive days to 60 hours (3,600 minutes). The window ending on the date shown went over that.\n\nDUTY_28D - cumulative duty hours in 28 days. Chapter 7 limits total duty in any rolling 28 consecutive days to 190 hours (11,400 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00120",
+   "FTL-00121",
+   "FTL-00122"
+  ],
+  "lines": [
+   "FTL-00120 E9-0901-ABZ-658 WEEKLY_REST excess 18950 min",
+   "FTL-00121 2026-09-07 DUTY_28D excess 39 min",
+   "FTL-00122 2026-09-22 DUTY_7D excess 69 min"
+  ]
+ },
+ {
+  "staff": "49301",
+  "to": "bram.baird6@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 49301",
+  "body": "Staff number 49301\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00123 E9-0904-ABZ-912 WEEKLY_REST excess 735 min\nFTL-00124 E9-0905-ABZ-264 REST excess 15 min\nFTL-00125 E9-0908-ABZ-319 FDP excess 19 min\nFTL-00126 E9-0913-ABZ-564 FDP excess 35 min\nFTL-00127 E9-0918-ABZ-261 FDP excess 80 min\nFTL-00128 E9-0922-ABZ-857 FDP excess 20 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00123",
+   "FTL-00124",
+   "FTL-00125",
+   "FTL-00126",
+   "FTL-00127",
+   "FTL-00128"
+  ],
+  "lines": [
+   "FTL-00123 E9-0904-ABZ-912 WEEKLY_REST excess 735 min",
+   "FTL-00124 E9-0905-ABZ-264 REST excess 15 min",
+   "FTL-00125 E9-0908-ABZ-319 FDP excess 19 min",
+   "FTL-00126 E9-0913-ABZ-564 FDP excess 35 min",
+   "FTL-00127 E9-0918-ABZ-261 FDP excess 80 min",
+   "FTL-00128 E9-0922-ABZ-857 FDP excess 20 min"
+  ]
+ },
+ {
+  "staff": "49580",
+  "to": "euan.forsyth5@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 49580",
+  "body": "Staff number 49580\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00129 E9-0920-ABZ-680 FDP excess 33 min\nFTL-00130 E9-0925-ABZ-618 WEEKLY_REST excess 166 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nWEEKLY_REST - recurrent extended recovery rest. Chapter 7 requires an extended rest break, covering two local nights, to begin within every 168 hours (10,080 minutes) of duty. The run of duties shown reached this duty without such a break. The actual figure is how long that run had gone on, and the excess is how far past 168 hours it went.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00129",
+   "FTL-00130"
+  ],
+  "lines": [
+   "FTL-00129 E9-0920-ABZ-680 FDP excess 33 min",
+   "FTL-00130 E9-0925-ABZ-618 WEEKLY_REST excess 166 min"
+  ]
+ },
+ {
+  "staff": "49946",
+  "to": "caitrin.gilchrist4@fernhollow-air.example",
+  "subject": "FTL audit September 2026: 49946",
+  "body": "Staff number 49946\n\nThe flight and duty time audit of the 1-28 September 2026 roster block for the E190 crews based at Aberdeen is complete. The following findings were recorded against your duties. Each line gives the finding reference, the duty reference (or, for a rolling window limit, the last day of the window), the limit exceeded, and by how many minutes.\n\nFTL-00131 E9-0903-ABZ-972 FDP excess 44 min\nFTL-00132 E9-0916-ABZ-897 FDP excess 28 min\nFTL-00133 E9-0926-ABZ-953 DISCRETION excess 25 min\nFTL-00134 E9-0927-ABZ-850 REST excess 20 min\nFTL-00135 2026-09-28 FLIGHT_28D excess 20 min\n\nWhat these limits are\n\nFDP - flight duty period. This is the time from reporting for duty to on-blocks at the end of the last sector. Chapter 7 Appendix A sets the longest flight duty period allowed for the time of day you reported and the number of sectors flown. On the duty shown, the flight duty period ran longer than that maximum.\n\nDISCRETION - commander's discretion. A commander may extend the flight duty period beyond the Appendix A maximum by a limited amount, set out in chapter 7 and recorded on a signed discretion report. On the duty shown, the flight duty period ran beyond even that extended limit.\n\nREST - minimum rest before the duty shown. Chapter 7 sets a least amount of rest you must have between the end of one duty and reporting for the next, which rises after a long or extended duty, after early starts and after night finishes. The rest actually taken before this duty was shorter than that minimum. The excess figure is the shortfall - how much rest was missing.\n\nFLIGHT_28D - flight (block) hours in 28 days. Chapter 7 limits flying time in any rolling 28 consecutive days to 90 hours (5,400 minutes). The window ending on the date shown went over that.\n\nEach finding was assessed under the revision of operations manual chapter 7 in force when the duty began, in Aberdeen local time, together with any temporary revision in force on that date. The figures come from the technical log, the duty control call log, resolved ops-control incident records and signed commander's discretion reports, which take precedence over the duty actuals where they differ.\n\nThese findings are a record of what the records show against the limits; they are not a disciplinary step. If you believe a figure rests on a mistaken record, reply to this address and say which duty and which record, and it will be checked against the source.\n\nMairead Colquhoun\nHead of Crew Compliance, Fernhollow Air",
+  "references": [
+   "FTL-00131",
+   "FTL-00132",
+   "FTL-00133",
+   "FTL-00134",
+   "FTL-00135"
+  ],
+  "lines": [
+   "FTL-00131 E9-0903-ABZ-972 FDP excess 44 min",
+   "FTL-00132 E9-0916-ABZ-897 FDP excess 28 min",
+   "FTL-00133 E9-0926-ABZ-953 DISCRETION excess 25 min",
+   "FTL-00134 E9-0927-ABZ-850 REST excess 20 min",
+   "FTL-00135 2026-09-28 FLIGHT_28D excess 20 min"
+  ]
+ }
+]

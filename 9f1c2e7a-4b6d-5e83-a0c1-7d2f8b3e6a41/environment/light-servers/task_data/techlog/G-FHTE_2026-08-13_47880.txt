@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-47880    Aircraft G-FHTE    Crew 48325    Date 2026-08-13    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH396 | ABZ | BHX | 13:59 | 15:07 | 1:08
+2 | FH420 | BHX | ABZ | 15:55 | 16:52 | 0:57
+3 | FH429 | ABZ | BHX | 17:41 | 18:47 | 1:06
+4 | FH651 | BHX | ABZ | 19:31 | 20:30 | 0:59

@@ -24,7 +24,7 @@
    "id": "a",
    "set": [
     {
-     "page": "page-cert-kdmec5100",
+     "page": "page-cert-kdmec5103",
      "properties": {
       "DeclaredDrivingMinutes": 585,
       "FiledOn": "2026-11-10",
@@ -37,7 +37,9 @@
    "when": {
     "count": 1,
     "database": "db-kd-period-close-ledger",
-    "tool": "create_page"
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
    }
   },
   {
@@ -69,7 +71,7 @@
      }
     },
     {
-     "page": "page-rosact-0007",
+     "page": "page-rosact-0008",
      "properties": {
       "KeyedBy": "traffic office backfill",
       "KeyedDrivingMinutes": 295,
@@ -92,14 +94,27 @@
       "DownloadRef": "KD-DL-10012R",
       "DownloadSource": "driver-card replacement download",
       "DrivingMinutes": 608,
-      "OtherWorkMinutes": 23
+      "OtherWorkMinutes": 23,
+      "Revision": 2
+     }
+    },
+    {
+     "page": "page-tcard-kd2610202",
+     "properties": {
+      "DownloadRef": "KD-DL-10623R",
+      "DownloadSource": "driver-card replacement download",
+      "DrivingMinutes": 555,
+      "OtherWorkMinutes": 20,
+      "Revision": 2
      }
     }
    ],
    "when": {
     "count": 2,
     "database": "db-kd-period-close-ledger",
-    "tool": "create_page"
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
    }
   },
   {
@@ -117,7 +132,32 @@
    "when": {
     "count": 1,
     "database": "db-kd-period-close-ledger",
-    "tool": "create_page"
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "m",
+   "set": [
+    {
+     "page": "page-tcard-kd3010229",
+     "properties": {
+      "BreakPattern": "10+25",
+      "DailyRestBeforeMinutes": 590,
+      "DownloadRef": "KD-DL-10799R",
+      "DownloadSource": "driver-card replacement download",
+      "OtherWorkMinutes": 205,
+      "Revision": 2
+     }
+    }
+   ],
+   "when": {
+    "count": 1,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
    }
   },
   {
@@ -126,7 +166,7 @@
     {
      "page": "page-tsindex-23",
      "properties": {
-      "RetractionNote": "agency supplier retracted the duty for KD-2610-202",
+      "RetractionNote": "agency supplier retracted the duty for KD-0311-467",
       "Status": "retracted"
      }
     }
@@ -134,7 +174,262 @@
    "when": {
     "count": 2,
     "database": "db-kd-period-close-ledger",
-    "tool": "create_page"
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "n",
+   "set": [
+    {
+     "page": "page-tcard-kd2610175",
+     "properties": {
+      "DownloadRef": "KD-DL-10619R",
+      "DownloadSource": "driver-card replacement download",
+      "OtherWorkMinutes": 210,
+      "Revision": 2,
+      "WeeklyRestBeforeMinutes": 1620
+     }
+    }
+   ],
+   "when": {
+    "count": 2,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "o",
+   "set": [
+    {
+     "page": "page-tcard-kd0211382",
+     "properties": {
+      "DailyRestBeforeMinutes": 575,
+      "DownloadRef": "KD-DL-10945R",
+      "DownloadSource": "driver-card replacement download",
+      "Revision": 2,
+      "SplitRestBefore": "150+570"
+     }
+    }
+   ],
+   "when": {
+    "count": 2,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "i",
+   "set": [
+    {
+     "page": "page-tcard-kd2810184",
+     "properties": {
+      "DownloadRef": "KD-DL-10708R",
+      "DownloadSource": "driver-card replacement download",
+      "DrivingMinutes": 672,
+      "Revision": 2
+     }
+    },
+    {
+     "page": "page-infr-06",
+     "properties": {
+      "DisputeFlag": "withdrawn",
+      "Signature": "signed: G. Ambleforth, transport manager",
+      "SignatureStatus": "signed"
+     }
+    }
+   ],
+   "when": {
+    "count": 2,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "k",
+   "set": [
+    {
+     "page": "page-drv-bddrv1594",
+     "properties": {
+      "AuditScope": "in-scope",
+      "ScopeUpdatedOn": "2026-11-10"
+     }
+    }
+   ],
+   "when": {
+    "count": 2,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "g",
+   "set": [
+    {
+     "page": "page-tcard-kd1210085",
+     "properties": {
+      "DownloadRef": "KD-DL-10006R",
+      "DownloadSource": "driver-card replacement download",
+      "DrivingMinutes": 420,
+      "LongestContinuousDrivingMinutes": 316,
+      "Revision": 2
+     }
+    }
+   ],
+   "when": {
+    "count": 3,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "h",
+   "set": [
+    {
+     "page": "page-cert-kdmec5193",
+     "properties": {
+      "DeclaredDrivingMinutes": 575,
+      "FiledOn": "2026-11-10",
+      "LateFiling": "signed after the period close",
+      "Signature": "signed: G. Ambleforth, transport manager",
+      "SignatureStatus": "signed"
+     }
+    },
+    {
+     "page": "page-cert-kdmec5199",
+     "properties": {
+      "DeclaredDrivingMinutes": 365,
+      "FiledOn": "2026-11-10",
+      "LateFiling": "signed after the period close",
+      "Signature": "signed: G. Ambleforth, transport manager",
+      "SignatureStatus": "signed"
+     }
+    }
+   ],
+   "when": {
+    "count": 3,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "j",
+   "set": [
+    {
+     "page": "page-tcard-kd0611346",
+     "properties": {
+      "DownloadRef": "KD-DL-11102R",
+      "DownloadSource": "driver-card replacement download",
+      "LongestContinuousDrivingMinutes": 284,
+      "Revision": 2
+     }
+    },
+    {
+     "page": "page-infr-08",
+     "properties": {
+      "DisputeFlag": "withdrawn",
+      "Signature": "signed: G. Ambleforth, transport manager",
+      "SignatureStatus": "signed"
+     }
+    },
+    {
+     "page": "page-drv-bddrv1391",
+     "properties": {
+      "AddressChangedOn": "2026-11-10",
+      "ContactAddress": "n.netherwood@brantlow-distribution.co.uk"
+     }
+    }
+   ],
+   "when": {
+    "count": 3,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
+   }
+  },
+  {
+   "id": "l",
+   "set": [
+    {
+     "page": "page-drv-bddrv1601",
+     "properties": {
+      "AuditScope": "in-scope",
+      "ScopeUpdatedOn": "2026-11-10"
+     }
+    },
+    {
+     "page": "page-drv-bddrv1608",
+     "properties": {
+      "AuditScope": "in-scope",
+      "ScopeUpdatedOn": "2026-11-10"
+     }
+    },
+    {
+     "page": "page-tcard-kd0311130",
+     "properties": {
+      "DownloadRef": "KD-DL-10961R",
+      "DownloadSource": "driver-card replacement download",
+      "DrivingMinutes": 622,
+      "OtherWorkMinutes": 25,
+      "Revision": 2
+     }
+    },
+    {
+     "page": "page-cert-kdmec5202",
+     "properties": {
+      "DeclaredDrivingMinutes": 576,
+      "FiledOn": "2026-11-10",
+      "LateFiling": "signed after the period close",
+      "Signature": "signed: G. Ambleforth, transport manager",
+      "SignatureStatus": "signed"
+     }
+    },
+    {
+     "page": "page-cert-kdmec5205",
+     "properties": {
+      "DeclaredDrivingMinutes": 350,
+      "FiledOn": "2026-11-10",
+      "LateFiling": "signed after the period close",
+      "Signature": "signed: G. Ambleforth, transport manager",
+      "SignatureStatus": "signed"
+     }
+    },
+    {
+     "page": "page-infr-09",
+     "properties": {
+      "DisputeFlag": "withdrawn",
+      "Signature": "signed: G. Ambleforth, transport manager",
+      "SignatureStatus": "signed"
+     }
+    },
+    {
+     "page": "page-drv-bddrv1503",
+     "properties": {
+      "AddressChangedOn": "2026-11-10",
+      "ContactAddress": "i.fotherby@brantlow-distribution.co.uk"
+     }
+    }
+   ],
+   "when": {
+    "count": 4,
+    "database": "db-kd-period-close-ledger",
+    "field": "CloseState",
+    "tool": "create_page",
+    "value": "CLOSED"
    }
   }
  ]

@@ -4,9 +4,9 @@ Run from this file's parent directory (environment/):
 
     PYTHONDONTWRITEBYTECODE=1 python3 -m media.render --root .
 
-The world generator owns the script. This module imports it, rebuilds the registry from the
-same world seed and slot generation-input digest, and then draws or speaks each entry of
-reg["media_plan"]: two photographed works order sheets and two engineer voice notes. Nothing
+The world generator (tests/truth/generator) owns the script and exports its media plan to
+environment/media/plan.json. This module reads that plan and draws or speaks each entry:
+two photographed works order sheets and two engineer voice notes. Nothing
 is invented here that the plan does not already state, and no private value is written beside
 an artefact.
 
@@ -134,12 +134,11 @@ def screen_emitted(texts) -> int:
 
 
 def load_plan(seed: str, input_digest: str) -> list:
-    """Rebuild the registry through the generator and hand back its media plan."""
-    from generator import __main__ as world
-
-    reg = world.build(str(seed), str(input_digest))
-    world.verify(reg)
-    return reg["media_plan"]
+    """Load the media plan exported by tests/truth/generator into media/plan.json."""
+    import json
+    plan_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "plan.json")
+    with open(plan_file, encoding="utf-8") as handle:
+        return json.load(handle)
 
 
 def targets(root: str, item: dict) -> list:
@@ -229,16 +228,20 @@ def sheet_fields(item: dict) -> list:
     for line in lines:
         if line.startswith("The paging terminal"):
             remark = "Paging terminal still open when I left site"
+        elif line.startswith("Not countersigned"):
+            remark = "Site contact unavailable - NOT countersigned"
     stated = item["stated_handback_local"]
     clock = stated[11:16]
     day = stated[:10]
+    countersigned = item.get("countersigned", True)
+    witness = "Site contact, in person" if countersigned else "Unattended - NOT countersigned"
     fields = [
         ("Incident reference", item["incident_ref"]),
         ("Engineer", item["engineer_name"]),
         ("Engineer number", item["engineer_id"]),
         ("Attendance date", day),
         ("Service handed back at", clock),
-        ("Hand-back witnessed by", "Site contact, in person"),
+        ("Hand-back witnessed by", witness),
     ]
     if remark:
         fields.append(("Remarks", remark))
@@ -277,7 +280,10 @@ def draw_sheet(item: dict, seed: str):
     foot = y + 40
     d.text((80, foot), "Countersignature at hand-back", fill=INK_PRINT, font=label)
     d.line((80, foot + 118, SHEET_W - 420, foot + 118), fill=INK_RULE, width=2)
-    signature_scrawl(d, (130, foot + 104), SHEET_W - 620, seed, tag + "|sig")
+    if item.get("countersigned", True):
+        signature_scrawl(d, (130, foot + 104), SHEET_W - 620, seed, tag + "|sig")
+    else:
+        write_by_hand(d, (112, foot + 52), "UNSIGNED (no site contact)", _hand_font(34), seed, tag + "|nosig")
     d.text((SHEET_W - 390, foot), "Engineer initials", fill=INK_PRINT, font=label)
     d.line((SHEET_W - 390, foot + 118, SHEET_W - 80, foot + 118), fill=INK_RULE, width=2)
     initials = "".join(part[0] for part in item["engineer_name"].split()[:2])

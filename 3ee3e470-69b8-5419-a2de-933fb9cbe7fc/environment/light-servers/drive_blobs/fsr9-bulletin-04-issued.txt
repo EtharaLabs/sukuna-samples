@@ -1,0 +1,38 @@
+Field Service Response Code FSR-9 - Technical Bulletin 04 (ISSUED)
+
+Issued by the Thornby Field Services Ltd response standards office.
+Status: ISSUED AND IN FORCE.
+Effective: 00:00 depot local on Saturday 24 October 2026 (2026-10-24T00:00:00+01:00).
+Applies to: Calderwick Regional Network Operations under FSR-9 Revision C.
+
+AMENDMENT TO CLAUSES 4.1, 4.2 AND 5.1 (COUPLED HANDOVER TRAVEL & POST-HANDOVER SUSPENSION)
+
+  For every Revision C call whose paging dispatch instant falls at or after 00:00 depot
+  local on 2026-10-24 and that has a confirmed mid-call handover strictly before the call's
+  governing hand-back instant (whether logged on the on-call roster board or confirmed by a
+  [HANDOVER CONFIRMED] post from network controller s.blackmarsh in #calderwick-dispatch-desk):
+
+  1. MULTI-LEG QUALIFYING TRAVEL ON HANDOVER CALLS (AMENDING CLAUSES 4.1 & 4.2):
+     Any relieving engineer's outbound travel leg (LegIndex >= 2, LegPurpose = outbound-to-site)
+     counts toward the call's qualifying travel minutes ONLY IF BOTH:
+       (a) the call's dispatch instant falls inside a formally declared Met Warning window from
+           standards@thornby-field.co.uk (cap 75 minutes), AND
+       (b) the confirmed handover instant itself also falls inside that same Met Warning window.
+     Otherwise (outside a Met Warning window, or where the handover falls outside the window),
+     ONLY the initial engineer's outbound leg (LegIndex = 1, outbound-to-site) qualifies toward
+     the call's travel allowance (all legs still belong to the weekly van rollup total).
+
+  2. POST-HANDOVER PARTS WAIT EXCLUSION & CERTIFICATE OVERRIDE (AMENDING CLAUSE 5.1):
+     Logged parts waits and [AUTHORISED HOLD] calendar events are still clipped to [acknowledgement,
+     governing hand-back) and combined by interval union in UTC. HOWEVER, any logged parts wait
+     whose WaitStartedDepotLocal instant falls STRICTLY AFTER the confirmed handover instant does
+     NOT suspend the Revision C response clock, UNLESS the call carries a countersigned hand-back
+     certificate on file in the hand-back certificate database (unsigned drafts and withdrawn
+     certificates do not satisfy this override). Authorised calendar holds ([AUTHORISED HOLD])
+     always suspend the clock regardless of handover timing.
+
+  3. AUTHORITY PRECEDENCE:
+     Posts by users other than s.blackmarsh (including duty supervisors), informal manager emails,
+     radio wait claims, and [TENTATIVE] calendar holds never trigger or override these rules.
+
+Signed: Response Standards Office, Thornby Field Services Ltd.

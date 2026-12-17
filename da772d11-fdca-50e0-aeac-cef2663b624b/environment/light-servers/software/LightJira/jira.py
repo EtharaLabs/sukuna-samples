@@ -1,4 +1,5 @@
 import random
+import re
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
@@ -60,6 +61,147 @@ _STATUS_CATEGORY = {
     "In Progress": {"id": 4, "key": "indeterminate", "name": "In Progress"},
     "Done": {"id": 3, "key": "done", "name": "Done"},
 }
+
+# The JQL subset search() evaluates: `field = value` and `field IN (a, b)` on the fields below (case-insensitive, values
+# quoted or bare), joined by AND / OR with parentheses, then an optional ORDER BY. Any other clause fails the search as
+# "unsupported JQL: <clause>"; a clause is never skipped, so a search never answers ok with results it did not filter.
+_JQL_FIELDS = {"project": "project_key", "status": "status", "key": "key", "issuekey": "key",
+               "assignee": "assignee", "issuetype": "issue_type", "type": "issue_type"}
+_JQL_ORDER = {**_JQL_FIELDS, "created": "created", "updated": "updated"}
+_JQL_STOP = ("AND", "OR", "ORDER")
+_JQL_TOKEN = re.compile(r"""\s*(?:"(?P<dq>[^"]*)"|'(?P<sq>[^']*)'|(?P<op>!=|!~|<=|>=|[=~<>(),])|(?P<word>[^\s"'=!~<>(),]+))""")
+
+
+class _JQLError(ValueError):
+    pass
+
+
+class _JQL:
+    """Recursive-descent parser for the subset above. parse() returns (match, order): match(values) is True when an
+    issue matches, values(attr) giving the issue's lowercase values for an attribute; order is [(attr, descending)]."""
+
+    def __init__(self, jql: str):
+        self.jql, self.toks, self.i = jql, [], 0
+        pos = 0
+        while jql[pos:].strip():
+            m = _JQL_TOKEN.match(jql, pos)
+            if not m:
+                raise _JQLError(jql[pos:].strip())
+            start, pos = m.end() - len(m.group(0).lstrip()), m.end()
+            quoted = m.group("dq") if m.group("dq") is not None else m.group("sq")
+            kind = "value" if quoted is not None else "op" if m.group("op") else "word"
+            self.toks.append((kind, quoted if quoted is not None else m.group(kind), start, pos))
+
+    def parse(self):
+        match = (lambda values: True) if not self.toks or self._at("ORDER") else self._or()
+        order = self._order() if self._at("ORDER") else []
+        if self.i < len(self.toks):
+            raise _JQLError(self._clause(self.i))
+        return match, order
+
+    def _at(self, *words):
+        return self.i < len(self.toks) and self.toks[self.i][0] != "value" and self.toks[self.i][1].upper() in words
+
+    def _clause(self, s):
+        """The text of the clause that starts at token s, up to the next AND / OR / ORDER outside its brackets."""
+        if s >= len(self.toks):
+            return self.jql.strip()
+        e, depth = s, 0
+        while e < len(self.toks):
+            kind, text = self.toks[e][:2]
+            if kind == "word" and text.upper() in _JQL_STOP and depth == 0 and e > s:
+                break
+            depth += {"(": 1, ")": -1}.get(text, 0) if kind == "op" else 0
+            if depth < 0:
+                break
+            e += 1
+        return self.jql[self.toks[s][2]:self.toks[max(e, s + 1) - 1][3]]
+
+    def _or(self):
+        terms = [self._and()]
+        while self._at("OR"):
+            self.i += 1
+            terms.append(self._and())
+        return lambda values: any(t(values) for t in terms)
+
+    def _and(self):
+        terms = [self._term()]
+        while self._at("AND"):
+            self.i += 1
+            terms.append(self._term())
+        return lambda values: all(t(values) for t in terms)
+
+    def _term(self):
+        s = self.i
+        if self._at("("):
+            self.i += 1
+            inner = self._or()
+            if not self._at(")"):
+                raise _JQLError(self._clause(s))
+            self.i += 1
+            return inner
+        field = self.toks[s][1].lower() if s < len(self.toks) and self.toks[s][0] == "word" else None
+        self.i += 1
+        if field in _JQL_FIELDS and self._at("="):
+            self.i += 1
+            wanted = [self._value(s)]
+        elif field in _JQL_FIELDS and self._at("IN"):
+            self.i += 1
+            if not self._at("("):
+                raise _JQLError(self._clause(s))
+            self.i += 1
+            wanted = [self._value(s)]
+            while self._at(","):
+                self.i += 1
+                wanted.append(self._value(s))
+            if not self._at(")"):
+                raise _JQLError(self._clause(s))
+            self.i += 1
+        else:
+            raise _JQLError(self._clause(s))
+        attr, wanted = _JQL_FIELDS[field], {w.lower() for w in wanted}
+        return lambda values: bool(values(attr) & wanted)
+
+    def _value(self, s):
+        t = self.toks[self.i] if self.i < len(self.toks) else None
+        if t is None or t[0] == "op" or (t[0] == "word" and t[1].upper() in _JQL_STOP + ("EMPTY", "NULL")):
+            raise _JQLError(self._clause(s))
+        self.i += 1
+        if t[0] == "value":
+            return t[1]
+        words = [t[1]]  # a bare value may run over several words, as in: status = In Progress
+        while self.i < len(self.toks) and self.toks[self.i][0] == "word" and self.toks[self.i][1].upper() not in _JQL_STOP:
+            words.append(self.toks[self.i][1])
+            self.i += 1
+        if self._at("("):  # a JQL function such as currentUser()
+            raise _JQLError(self._clause(s))
+        return " ".join(words)
+
+    def _order(self):
+        s = self.i
+        self.i += 1
+        if not self._at("BY"):
+            raise _JQLError(self._clause(s))
+        order = []
+        while True:
+            self.i += 1
+            t = self.toks[self.i] if self.i < len(self.toks) else None
+            if t is None or t[0] != "word" or t[1].lower() not in _JQL_ORDER:
+                raise _JQLError(self._clause(s))
+            self.i += 1
+            desc = self._at("DESC")
+            if desc or self._at("ASC"):
+                self.i += 1
+            order.append((_JQL_ORDER[t[1].lower()], desc))
+            if not self._at(","):
+                return order
+
+
+def _jql_sort_key(issue, attr):
+    if attr == "key":
+        project, _, number = issue["key"].rpartition("-")
+        return (project, int(number) if number.isdigit() else 0, number)
+    return (str(issue.get(attr) or ""),)
 
 
 class JiraSession:
@@ -253,26 +395,24 @@ class JiraSession:
                 return {"status": "ok", "output": {"key": issue_key, "status": allowed[transition_id], "transitioned": True}}
         return {"status": "failed", "output": f"Issue {issue_key} does not exist"}
 
+    def _jql_values(self, issue, attr):
+        v = issue.get(attr)
+        if not v:
+            return set()
+        out = {str(v).lower()}
+        u = self._user_obj(v) if attr == "assignee" else None
+        if u:
+            out |= {str(u["accountId"]).lower(), str(u["displayName"]).lower(), str(u["emailAddress"]).lower()}
+        return out
+
     def search(self, jql: str | None = None, max_results: int = 50) -> Dict[str, Any]:
-        results = list(self.issues)
-        project = None
-        status = None
-        if jql:
-            for clause in jql.split("AND"):
-                clause = clause.strip()
-                if "=" not in clause:
-                    continue
-                field, _, value = clause.partition("=")
-                field = field.strip().lower()
-                value = value.strip().strip('"').strip("'")
-                if field == "project":
-                    project = value
-                elif field == "status":
-                    status = value
-        if project:
-            results = [i for i in results if i["project_key"] == project]
-        if status:
-            results = [i for i in results if i["status"].lower() == status.lower()]
+        try:
+            match, order = _JQL(jql or "").parse()
+        except _JQLError as exc:
+            return {"status": "failed", "output": f"unsupported JQL: {exc}"}
+        results = [i for i in self.issues if match(lambda attr, i=i: self._jql_values(i, attr))]
+        for attr, desc in reversed(order):
+            results.sort(key=lambda i, a=attr: _jql_sort_key(i, a), reverse=desc)
         results = results[:max_results]
         return {"status": "ok", "output": {
             "expand": "schema,names",
@@ -319,6 +459,24 @@ class JiraSession:
                 self.issues.pop(idx)
                 return {"status": "ok", "output": {"key": issue_key, "deleted": True}}
         return {"status": "failed", "output": f"Issue {issue_key} does not exist"}
+
+
+# One tracker per server process: the first login builds it and every later login shares its objects, so an issue
+# changed through one login reads changed through any other.
+_WORLD = {}
+_world_init = JiraSession.__init__
+
+
+def _shared_init(self, *a, **k):
+    first = _WORLD.get("session")
+    if first is None:
+        _world_init(self, *a, **k)
+        _WORLD["session"] = self
+        return
+    self.__dict__.update(first.__dict__)
+
+
+JiraSession.__init__ = _shared_init
 
 
 if __name__ == "__main__":

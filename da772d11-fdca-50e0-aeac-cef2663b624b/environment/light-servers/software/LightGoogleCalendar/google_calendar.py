@@ -8,7 +8,7 @@ WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
     sys.path.append(WORK_DIR)
 
-from software.utils import corpus_registry
+from software.utils import corpus_registry, cross_triggers
 from software.utils.core import OSConnector, DummyOSConnector, connect_os
 from software.utils.world_snapshot import restore_into, seed_mode, resolve_seed
 from software.utils.time import TimeMachine
@@ -93,6 +93,7 @@ class GoogleCalendarSession:
             self.os = connect_os(os_cfg)
 
     def get_session_dict(self):
+        cross_triggers.apply("LightGoogleCalendar", self)
         return {"events": self.events}
 
     # --- helpers -----------------------------------------------------------
@@ -122,11 +123,13 @@ class GoogleCalendarSession:
 
     # --- Calendars ---------------------------------------------------------
     def list_calendars(self) -> Dict[str, Any]:
+        cross_triggers.apply("LightGoogleCalendar", self)
         return {"status": "ok", "output": {
             "kind": "calendar#calendarList", "items": list(self.calendars),
         }}
 
     def get_calendar(self, calendar_id: str) -> Dict[str, Any]:
+        cross_triggers.apply("LightGoogleCalendar", self)
         if calendar_id == "primary":
             calendar_id = next((c["id"] for c in self.calendars if c["primary"]), None)
         for c in self.calendars:
@@ -138,6 +141,7 @@ class GoogleCalendarSession:
     def list_events(self, calendar_id: str, time_min: str | None = None, time_max: str | None = None,
                     q: str | None = None, single_events: bool = True, order_by: str = "startTime",
                     max_results: int = 25, page_token: str | None = None) -> Dict[str, Any]:
+        cross_triggers.apply("LightGoogleCalendar", self)
         resolved = self._resolve_calendar(calendar_id)
         if not resolved or not any(c["id"] == resolved for c in self.calendars):
             return {"status": "failed", "output": f"Calendar {calendar_id} not found"}
@@ -168,6 +172,7 @@ class GoogleCalendarSession:
         }}
 
     def get_event(self, calendar_id: str, event_id: str) -> Dict[str, Any]:
+        cross_triggers.apply("LightGoogleCalendar", self)
         resolved = self._resolve_calendar(calendar_id)
         for e in self.events:
             if e["calendar_id"] == resolved and e["id"] == event_id:
@@ -221,6 +226,7 @@ class GoogleCalendarSession:
                      start: Dict[str, Any] | None = None, end: Dict[str, Any] | None = None,
                      attendees: List[Dict[str, Any]] | None = None, status: str | None = None,
                      visibility: str | None = None) -> Dict[str, Any]:
+        cross_triggers.apply("LightGoogleCalendar", self)
         resolved = self._resolve_calendar(calendar_id)
         payload = {
             "summary": summary, "description": description, "location": location,
@@ -262,6 +268,7 @@ class GoogleCalendarSession:
 
     # --- Free/busy ---------------------------------------------------------
     def freebusy(self, time_min: str, time_max: str, calendar_ids: List[str]) -> Dict[str, Any]:
+        cross_triggers.apply("LightGoogleCalendar", self)
         calendars_block = {}
         for raw_id in calendar_ids:
             cid = self._resolve_calendar(raw_id)

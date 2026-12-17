@@ -127,7 +127,7 @@
    "opened_by": "sn-gambleforth",
    "priority": "3",
    "short_description": "Infringement report BDR-3366 - Nia Ibbotson",
-   "state": "2",
+   "state": "3",
    "sys_id": "inc-bdr-3366",
    "updated_at": "2026-11-09T07:30:00Z",
    "urgency": "3"
@@ -157,7 +157,7 @@
    "opened_by": "sn-gambleforth",
    "priority": "3",
    "short_description": "Infringement report BDR-3388 - Alun Ashbourne",
-   "state": "2",
+   "state": "3",
    "sys_id": "inc-bdr-3388",
    "updated_at": "2026-11-09T07:30:00Z",
    "urgency": "3"
@@ -172,7 +172,7 @@
    "opened_by": "sn-gambleforth",
    "priority": "3",
    "short_description": "Infringement report BDR-3399 - Ffion Fennimore",
-   "state": "2",
+   "state": "3",
    "sys_id": "inc-bdr-3399",
    "updated_at": "2026-11-09T07:30:00Z",
    "urgency": "3"
@@ -356,6 +356,51 @@
    "sys_id": "inc-bdr-3531",
    "updated_at": "2026-11-09T07:30:00Z",
    "urgency": "3"
+  },
+  {
+   "assigned_to": "Gwenda Ambleforth",
+   "category": "inquiry",
+   "description": "Driver Owen Oakhurst (BD-DRV-1594). Raised during the October period against the duty named in the depot findings. Signature status is held in the compliance workspace signature index.\n",
+   "impact": "3",
+   "number": "BDR-3542",
+   "opened_at": "2026-10-16T09:00:00Z",
+   "opened_by": "sn-gambleforth",
+   "priority": "3",
+   "short_description": "Infringement report BDR-3542 - Owen Oakhurst",
+   "state": "2",
+   "sys_id": "inc-bdr-3542",
+   "updated_at": "2026-11-09T07:30:00Z",
+   "urgency": "3"
+  },
+  {
+   "assigned_to": "Gwenda Ambleforth",
+   "category": "inquiry",
+   "description": "Driver Iwan Penrose (BD-DRV-1601). Raised during the October period against the duty named in the depot findings. Signature status is held in the compliance workspace signature index.\n",
+   "impact": "3",
+   "number": "BDR-3553",
+   "opened_at": "2026-10-17T09:00:00Z",
+   "opened_by": "sn-gambleforth",
+   "priority": "3",
+   "short_description": "Infringement report BDR-3553 - Iwan Penrose",
+   "state": "2",
+   "sys_id": "inc-bdr-3553",
+   "updated_at": "2026-11-09T07:30:00Z",
+   "urgency": "3"
+  },
+  {
+   "assigned_to": "Gwenda Ambleforth",
+   "category": "inquiry",
+   "description": "Driver Mairwen Pritchard (BD-DRV-1608). Raised during the October period against the duty named in the depot findings. Signature status is held in the compliance workspace signature index.\n",
+   "impact": "3",
+   "number": "BDR-3564",
+   "opened_at": "2026-10-18T09:00:00Z",
+   "opened_by": "sn-gambleforth",
+   "priority": "3",
+   "short_description": "Infringement report BDR-3564 - Mairwen Pritchard",
+   "state": "2",
+   "sys_id": "inc-bdr-3564",
+   "updated_at": "2026-11-09T07:30:00Z",
+   "urgency": "3"
   }
  ],
  "problems": [
@@ -367,6 +412,26 @@
    "short_description": "Gate terminal keys clock-out on summer time after the change",
    "state": "2",
    "sys_id": "prb-kd-001"
+  },
+  {
+   "assigned_to": "Keldford gatehouse",
+   "category": "compliance",
+   "description": "Keldford gatehouse emergency tachograph printout endorsement log \u2014 Weeks 1\u20132 (12 October to 25 October 2026 only; corroborates gatehouse-movement-log-01..90.txt for WT-7 section 11.1 checks). For emergency returns on or after Monday 26 October 2026 (Weeks 3\u20134), consult the separate Weeks 3\u20134 gatehouse endorsement problem record on the service desk and the daily gatehouse movement logs (gatehouse-movement-log-01..90.txt):\nKD-1510-409 (BD-DRV-1587): ENDORSED - M1 J24 emergency carriageway closure\nKD-2010-049 (BD-DRV-1307): ENDORSED - A14 roadworks delay\nKD-2310-166 (BD-DRV-1398): NOT ENDORSED - A1 incident near Newark\nKD-2110-193 (BD-DRV-1419): ENDORSED - A46 diversion\nKD-2210-094 (BD-DRV-1342): ENDORSED - A19 bridge incident\nVehicle GX74 NSW, Driver Wenna Oldacre (2026-10-22): ENDORSED - A64 emergency barrier diversion\nKD-2110-157 (BD-DRV-1391): ENDORSED - M18 slip-road closure",
+   "number": "PRB0041109",
+   "opened_at": "2026-10-26T22:00:00Z",
+   "short_description": "Gatehouse emergency printout endorsement audit log (Weeks 1\u20132: 12\u201325 Oct)",
+   "state": "2",
+   "sys_id": "prb-kd-gate-em"
+  },
+  {
+   "assigned_to": "Keldford gatehouse",
+   "category": "compliance",
+   "description": "Keldford gatehouse emergency tachograph printout endorsement log \u2014 Weeks 3\u20134 supplement (26 October to 8 November 2026; keyed by vehicle registration, driver name and local return date as recorded at the barrier, corroborating gatehouse-movement-log-01..90.txt):\nVehicle GX74 NSW, Driver Rhodri Quarrell (2026-10-28): ENDORSED - M62 lane closure near Ferrybridge\nVehicle LM73 YXL, Driver Haf Halliwell (2026-10-29): ENDORSED - A1(M) Doncaster carriageway flooding\nVehicle BH70 DMG, Driver Bryher Beddingfield (2026-10-29): NOT ENDORSED - M62 Goole bridge high-wind closure\nVehicle YZ73 LKY, Driver Idris Inchbald (2026-11-05): ENDORSED - M180 Scunthorpe junction diversion\nVehicle GX74 NSW, Driver Meirion Hollinrake (2026-11-02): ENDORSED - A63 Hull eastern corridor incident\nVehicle LM73 YXL, Driver Caradoc Carvell (2026-11-03): ENDORSED - A19 Selby night fog closure\nVehicle SG73 SRS, Driver Tudur Nuttgens (2026-11-03): ENDORSED - A614 Market Weighton lorry recovery closure\nVehicle KJ72 PJV, Driver Tudur Nuttgens (2026-10-28): ENDORSED - M62 Ouse Bridge emergency lane closure\nVehicle BH70 DMG, Driver Alwena Prestwich (2026-11-04): ENDORSED - A164 Beverley bypass emergency diversion",
+   "number": "PRB0041215",
+   "opened_at": "2026-11-08T22:00:00Z",
+   "short_description": "Gatehouse emergency printout endorsement audit log \u2014 Weeks 3\u20134 supplement (26 Oct\u20138 Nov)",
+   "state": "2",
+   "sys_id": "prb-kd-gate-em-w34"
   }
  ],
  "users": [

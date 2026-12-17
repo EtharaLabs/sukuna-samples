@@ -1,0 +1,19 @@
+BRANTLOW DISTRIBUTION LTD - KELDFORD REGIONAL DEPOT
+SIGNED PRIOR-PERIOD CARRY-OVER SCHEDULE — REVISION 2 (AMENDMENT TO WEEK 0, 2026-10-05 TO 2026-10-11)
+Issued by: Dilraj Chadha, Depot Compliance Manager (signed 2026-10-18)
+Status: SIGNED AND IN FORCE — SUPERSEDES REVISION 1 FOR THE FIVE DRIVERS LISTED BELOW
+
+Following late tachograph card uploads for Week 0 (5 to 11 October 2026), the authoritative
+Week 0 driving totals for the five Keldford drivers below are amended as shown. Use these
+Revision 2 figures in place of Revision 1 (prior-period-carryover.txt) when testing the
+Week 0 + Week 1 two-week driving limit under WT-7 Edition 3 section 2.3 (Table 2a row 2).
+All other drivers remain unchanged from Revision 1.
+
+DRIVER_ID    DRIVER_NAME                 WEEK0_DRIVING_MINUTES
+BD-DRV-1335  Ffion Fennimore             2890
+BD-DRV-1356  Idris Inchbald              2912
+BD-DRV-1377  Llewelyn Lanyon             2940
+BD-DRV-1419  Sulwen Rowntree             3125
+BD-DRV-1545  Rhiannon Loveridge          2760
+
+Signed: D. Chadha, Depot Compliance Manager - 2026-10-18

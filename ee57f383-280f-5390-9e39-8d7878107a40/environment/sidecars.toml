@@ -1,0 +1,23 @@
+schema = "trinity.sidecar-manifest/v1"
+compose_file = "environment/docker-compose.yaml"
+
+[baseline]
+target_service = "light-servers"
+health_probe_cmd = ["python3", "/app/health_check.py"]
+
+# The task's quirks (the fault middleware's _faults.json and the LightNotion trigger rule's
+# _LightNotion.rule.json) load only from COMPLEXMCP_WORLD_DATA; empty, the servers still start
+# and pass the health probe, but serve neither.
+[baseline.broken_env_vars]
+COMPLEXMCP_WORLD_DATA = ""
+
+[controls]
+requires_network_mode = "no-network"
+leak_free_targets = true
+
+[[services]]
+name = "light-servers"
+role = "target-quirk"
+image = "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-ee57f383-280f-5390-9e39-8d7878107a40-light-servers-ckpt15agy@sha256:a9607796bbd0418cdfa2c7424fc866eee3590d73f5045da8ee588782e69d38a1"
+network = "light-net"
+health_probe = ["python3", "/app/health_check.py"]

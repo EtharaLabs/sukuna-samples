@@ -80,9 +80,9 @@
     {
      "page": "page-remote-crn1910117",
      "properties": {
-      "AttemptSource": "remote access gateway, corrected log",
-      "FirstAttemptDepotLocal": "2026-10-19T09:44:00+01:00",
-      "FirstAttemptMinutesAfterDispatch": 11
+      "AttemptDepotLocal": "2026-10-19T09:44:00+01:00",
+      "AttemptMinutesAfterDispatch": 11,
+      "AttemptSource": "remote access gateway, corrected log"
      }
     }
    ],
@@ -123,6 +123,1051 @@
    ],
    "when": {
     "count": 2,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "g",
+   "set": [
+    {
+     "page": "page-hbc-crnhbc2420",
+     "properties": {
+      "DeclaredHandbackDepotLocal": "2026-10-24T23:23:00+01:00",
+      "FiledOn": "2026-11-03",
+      "LateFiling": "re-lodged countersigned after the third period close record"
+     }
+    }
+   ],
+   "when": {
+    "count": 3,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "h",
+   "set": [
+    {
+     "page": "page-remote-crn3010117",
+     "properties": {
+      "AttemptDepotLocal": "2026-10-30T23:01:00+00:00",
+      "AttemptMinutesAfterDispatch": 13,
+      "AttemptSource": "remote access gateway, corrected log"
+     }
+    }
+   ],
+   "when": {
+    "count": 4,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "i",
+   "set": [
+    {
+     "page": "page-parts-crn2210145",
+     "properties": {
+      "LoggedWaitMinutes": 44,
+      "WaitSource": "stores despatch log, amended after period end"
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "m",
+   "set": [
+    {
+     "page": "page-hbc-crnhbc2480",
+     "properties": {
+      "DeclaredHandbackDepotLocal": "2026-10-10T16:51:00+01:00",
+      "FiledOn": "2026-11-03",
+      "LateFiling": "re-lodged countersigned after the second period close record"
+     }
+    }
+   ],
+   "when": {
+    "count": 2,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "m2",
+   "set": [
+    {
+     "page": "page-hbc-crnhbc2500",
+     "properties": {
+      "DeclaredHandbackDepotLocal": "2026-10-24T15:23:00+01:00",
+      "FiledOn": "2026-11-03",
+      "LateFiling": "re-lodged countersigned after the third period close record"
+     }
+    }
+   ],
+   "when": {
+    "count": 3,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "m3",
+   "set": [
+    {
+     "page": "page-hbc-crnhbc2470",
+     "properties": {
+      "DeclaredHandbackDepotLocal": "2026-10-14T12:01:00+01:00",
+      "FiledOn": "2026-11-03",
+      "LateFiling": "re-lodged countersigned after the second period close record"
+     }
+    }
+   ],
+   "when": {
+    "count": 2,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "m4",
+   "set": [
+    {
+     "page": "page-hbc-crnhbc2460",
+     "properties": {
+      "DeclaredHandbackDepotLocal": "2026-10-27T15:28:00+00:00",
+      "FiledOn": "2026-11-03",
+      "LateFiling": "re-lodged countersigned after the third period close record"
+     }
+    }
+   ],
+   "when": {
+    "count": 3,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o",
+   "set": [
+    {
+     "page": "page-leg-crn2910180-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 1920
+     }
+    },
+    {
+     "page": "page-tele-0034",
+     "properties": {
+      "TotalTravelMinutes": 330
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o2",
+   "set": [
+    {
+     "page": "page-leg-crn1910145-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 30
+     }
+    },
+    {
+     "page": "page-tele-0029",
+     "properties": {
+      "TotalTravelMinutes": 298
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o3",
+   "set": [
+    {
+     "page": "page-leg-crn2110145-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 1530
+     }
+    },
+    {
+     "page": "page-tele-0007",
+     "properties": {
+      "TotalTravelMinutes": 358
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o4",
+   "set": [
+    {
+     "page": "page-leg-crn1810152-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 20
+     }
+    },
+    {
+     "page": "page-tele-0019",
+     "properties": {
+      "TotalTravelMinutes": 305
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o5",
+   "set": [
+    {
+     "page": "page-leg-crn2210152-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 31
+     }
+    },
+    {
+     "page": "page-tele-0013",
+     "properties": {
+      "TotalTravelMinutes": 249
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o6",
+   "set": [
+    {
+     "page": "page-leg-crn2310152-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 23
+     }
+    },
+    {
+     "page": "page-tele-0025",
+     "properties": {
+      "TotalTravelMinutes": 220
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o7",
+   "set": [
+    {
+     "page": "page-leg-crn2510145-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 30
+     }
+    },
+    {
+     "page": "page-tele-0025",
+     "properties": {
+      "TotalTravelMinutes": 228
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o8",
+   "set": [
+    {
+     "page": "page-leg-crn2610145-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 19
+     }
+    },
+    {
+     "page": "page-tele-0020",
+     "properties": {
+      "TotalTravelMinutes": 213
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o9",
+   "set": [
+    {
+     "page": "page-leg-crn2710145-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 24
+     }
+    },
+    {
+     "page": "page-tele-0054",
+     "properties": {
+      "TotalTravelMinutes": 220
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o10",
+   "set": [
+    {
+     "page": "page-leg-crn2110159-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 18
+     }
+    },
+    {
+     "page": "page-tele-0041",
+     "properties": {
+      "TotalTravelMinutes": 324
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o11",
+   "set": [
+    {
+     "page": "page-leg-crn2610110-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 33
+     }
+    },
+    {
+     "page": "page-tele-0020",
+     "properties": {
+      "TotalTravelMinutes": 221
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o12",
+   "set": [
+    {
+     "page": "page-leg-crn1910187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 22
+     }
+    },
+    {
+     "page": "page-tele-0007",
+     "properties": {
+      "TotalTravelMinutes": 366
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o13",
+   "set": [
+    {
+     "page": "page-leg-crn2010159-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 29
+     }
+    },
+    {
+     "page": "page-tele-0007",
+     "properties": {
+      "TotalTravelMinutes": 374
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o14",
+   "set": [
+    {
+     "page": "page-leg-crn2010187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 19
+     }
+    },
+    {
+     "page": "page-tele-0019",
+     "properties": {
+      "TotalTravelMinutes": 313
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o15",
+   "set": [
+    {
+     "page": "page-leg-crn2110187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 28
+     }
+    },
+    {
+     "page": "page-tele-0029",
+     "properties": {
+      "TotalTravelMinutes": 306
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o16",
+   "set": [
+    {
+     "page": "page-leg-crn2210187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 22
+     }
+    },
+    {
+     "page": "page-tele-0037",
+     "properties": {
+      "TotalTravelMinutes": 170
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o17",
+   "set": [
+    {
+     "page": "page-leg-crn2310145-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 32
+     }
+    },
+    {
+     "page": "page-tele-0041",
+     "properties": {
+      "TotalTravelMinutes": 332
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o18",
+   "set": [
+    {
+     "page": "page-leg-crn2310180-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 23
+     }
+    },
+    {
+     "page": "page-tele-0007",
+     "properties": {
+      "TotalTravelMinutes": 382
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o19",
+   "set": [
+    {
+     "page": "page-leg-crn2610159-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 19
+     }
+    },
+    {
+     "page": "page-tele-0026",
+     "properties": {
+      "TotalTravelMinutes": 278
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "o20",
+   "set": [
+    {
+     "page": "page-leg-crn2310110-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 19
+     }
+    },
+    {
+     "page": "page-tele-0033",
+     "properties": {
+      "TotalTravelMinutes": 190
+     }
+    }
+   ],
+   "when": {
+    "count": 5,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l",
+   "set": [
+    {
+     "page": "page-leg-crn2810110-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 34
+     }
+    },
+    {
+     "page": "page-tele-0046",
+     "properties": {
+      "TotalTravelMinutes": 231
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l2",
+   "set": [
+    {
+     "page": "page-leg-crn1910124-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 27
+     }
+    },
+    {
+     "page": "page-tele-0041",
+     "properties": {
+      "TotalTravelMinutes": 340
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l3",
+   "set": [
+    {
+     "page": "page-leg-crn2010117-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 17
+     }
+    },
+    {
+     "page": "page-tele-0049",
+     "properties": {
+      "TotalTravelMinutes": 166
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l4",
+   "set": [
+    {
+     "page": "page-leg-crn2110110-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 20
+     }
+    },
+    {
+     "page": "page-tele-0025",
+     "properties": {
+      "TotalTravelMinutes": 236
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l5",
+   "set": [
+    {
+     "page": "page-leg-crn2510124-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 22
+     }
+    },
+    {
+     "page": "page-tele-0013",
+     "properties": {
+      "TotalTravelMinutes": 257
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l6",
+   "set": [
+    {
+     "page": "page-leg-crn1910173-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 19
+     }
+    },
+    {
+     "page": "page-tele-0033",
+     "properties": {
+      "TotalTravelMinutes": 198
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l7",
+   "set": [
+    {
+     "page": "page-leg-crn2210173-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 29
+     }
+    },
+    {
+     "page": "page-tele-0007",
+     "properties": {
+      "TotalTravelMinutes": 390
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l8",
+   "set": [
+    {
+     "page": "page-leg-crn2310159-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 22
+     }
+    },
+    {
+     "page": "page-tele-0007",
+     "properties": {
+      "TotalTravelMinutes": 398
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l9",
+   "set": [
+    {
+     "page": "page-leg-crn2410166-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 22
+     }
+    },
+    {
+     "page": "page-tele-0037",
+     "properties": {
+      "TotalTravelMinutes": 178
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l10",
+   "set": [
+    {
+     "page": "page-leg-crn2110180-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 29
+     }
+    },
+    {
+     "page": "page-tele-0041",
+     "properties": {
+      "TotalTravelMinutes": 348
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l11",
+   "set": [
+    {
+     "page": "page-leg-crn2510180-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 24
+     }
+    },
+    {
+     "page": "page-tele-0013",
+     "properties": {
+      "TotalTravelMinutes": 265
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l12",
+   "set": [
+    {
+     "page": "page-leg-crn2510187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 29
+     }
+    },
+    {
+     "page": "page-tele-0013",
+     "properties": {
+      "TotalTravelMinutes": 273
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l13",
+   "set": [
+    {
+     "page": "page-leg-crn2610173-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 44
+     }
+    },
+    {
+     "page": "page-tele-0030",
+     "properties": {
+      "TotalTravelMinutes": 142
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l14",
+   "set": [
+    {
+     "page": "page-leg-crn2610187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 23
+     }
+    },
+    {
+     "page": "page-tele-0034",
+     "properties": {
+      "TotalTravelMinutes": 338
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l15",
+   "set": [
+    {
+     "page": "page-leg-crn2610194-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 43
+     }
+    },
+    {
+     "page": "page-tele-0014",
+     "properties": {
+      "TotalTravelMinutes": 117
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l16",
+   "set": [
+    {
+     "page": "page-leg-crn2810187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 19
+     }
+    },
+    {
+     "page": "page-tele-0042",
+     "properties": {
+      "TotalTravelMinutes": 285
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l17",
+   "set": [
+    {
+     "page": "page-leg-crn3010194-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 45
+     }
+    },
+    {
+     "page": "page-tele-0042",
+     "properties": {
+      "TotalTravelMinutes": 293
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l18",
+   "set": [
+    {
+     "page": "page-leg-crn0111187-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 30
+     }
+    },
+    {
+     "page": "page-tele-0050",
+     "properties": {
+      "TotalTravelMinutes": 147
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l19",
+   "set": [
+    {
+     "page": "page-leg-crn2610124-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 17
+     }
+    },
+    {
+     "page": "page-tele-0030",
+     "properties": {
+      "TotalTravelMinutes": 150
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
+    "database": "db-crn-period-close-ledger",
+    "tool": "create_page"
+   }
+  },
+  {
+   "id": "l20",
+   "set": [
+    {
+     "page": "page-leg-crn1910110-0",
+     "properties": {
+      "LegSource": "van telemetry, corrected log",
+      "TravelDuration": 22
+     }
+    },
+    {
+     "page": "page-tele-0033",
+     "properties": {
+      "TotalTravelMinutes": 206
+     }
+    }
+   ],
+   "when": {
+    "count": 6,
     "database": "db-crn-period-close-ledger",
     "tool": "create_page"
    }

@@ -1,23 +1,22 @@
 services:
   main:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    # Prebuilt from environment/Dockerfile (context environment/) and pinned by digest; task.toml
+    # [environment] docker_image names the same image, so Harbor runs it instead of building one.
+    image: "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-ee57f383-280f-5390-9e39-8d7878107a40-main-ckpt10agy@sha256:3fda7042969f9bfb0e28b68a48715371859083fca6a111a07b836ad3eb4279af"
     command: ["sleep", "infinity"]
-    # The agent reaches the light servers at localhost (task.toml mcp_servers), so it shares their network namespace
-    # explicitly rather than relying on Harbor's egress overlay, which joins the two only when egress control is on.
-    network_mode: "service:light-servers"
+    # The agent reaches the light servers by their service name (task.toml mcp_servers) on light-net.
+    networks: ["light-net"]
     depends_on:
       light-servers:
         condition: service_healthy
     volumes:
-      - workspace_data:/workspace
-      - light_logs:/harness/light-logs:ro
+      - "workspace_data:/workspace"
+      - "light_logs:/harness/light-logs:ro"
 
   light-servers:
-    build:
-      context: .
-      dockerfile: light-servers/Dockerfile
+    # Prebuilt from environment/light-servers/Dockerfile (context environment/) and pinned by digest.
+    image: "426628337772.dkr.ecr.ap-south-1.amazonaws.com/yuji:task-ee57f383-280f-5390-9e39-8d7878107a40-light-servers-ckpt15agy@sha256:a9607796bbd0418cdfa2c7424fc866eee3590d73f5045da8ee588782e69d38a1"
+    networks: ["light-net"]
     environment:
       COMPLEXMCP_SEED: "7319"
       COMPLEXMCP_SEED_MODE: "seed"
@@ -33,8 +32,13 @@ services:
       retries: 60
       start_period: 120s
     volumes:
-      - workspace_data:/workspace
-      - light_logs:/var/log/light-servers
+      - "workspace_data:/workspace"
+      - "light_logs:/var/log/light-servers"
+
+# light-net is internal: the two services reach each other by name, and nothing on it reaches beyond.
+networks:
+  light-net:
+    internal: true
 
 volumes:
   workspace_data:

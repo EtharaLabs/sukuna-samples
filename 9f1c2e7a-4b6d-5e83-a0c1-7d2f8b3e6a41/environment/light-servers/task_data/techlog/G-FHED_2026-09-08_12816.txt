@@ -1,0 +1,8 @@
+FERNHOLLOW AIR TECHNICAL LOG
+Page TL-12816    Aircraft G-FHED    Crew 37712    Date 2026-09-08    Times UTC
+
+Sector | Flight | From | To | Off-blocks | On-blocks | Block
+1 | FH396 | ABZ | BHX | 08:10 | 09:05 | 0:55
+2 | FH879 | BHX | ABZ | 13:05 | 15:15 | 2:10
+3 | FH881 | ABZ | NCL | 15:45 | 17:55 | 2:10
+4 | FH396 | NCL | ABZ | 18:25 | 20:37 | 2:12

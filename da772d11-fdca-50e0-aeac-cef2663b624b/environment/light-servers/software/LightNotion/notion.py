@@ -2,13 +2,13 @@ import random
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 
 WORK_DIR = Path('.').__str__()
 if WORK_DIR not in sys.path:
     sys.path.append(WORK_DIR)
 
-from software.utils import corpus_registry
+from software.utils import corpus_registry, cross_triggers
 from software.utils.core import OSConnector, DummyOSConnector, connect_os
 from software.utils.world_snapshot import restore_into, seed_mode, resolve_seed
 from software.utils.time import TimeMachine
@@ -18,6 +18,25 @@ CORPUS_PATH = Path(__file__).resolve().parent / "corpus"
 
 def _to_bool(v) -> bool:
     return str(v).strip().lower() == "true"
+
+
+def _parse_utc_ts(val) -> datetime | None:
+    if not val or not isinstance(val, str):
+        return None
+    text = val.strip()
+    if not text:
+        return None
+    try:
+        if text.endswith("Z"):
+            text = text[:-1] + "+00:00"
+        dt = datetime.fromisoformat(text)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        else:
+            dt = dt.astimezone(timezone.utc)
+        return dt.replace(microsecond=0)
+    except ValueError:
+        return None
 
 
 class NotionSession:
@@ -102,7 +121,26 @@ class NotionSession:
 
     # --- helpers -----------------------------------------------------------
     def _now(self) -> str:
-        return self.os.now()
+        owner = _WORLD.get("session")
+        if owner is None or getattr(owner, "pages", None) is not getattr(self, "pages", None):
+            owner = self
+        if getattr(owner, "_clock_epoch", None) is None:
+            floor = datetime(2026, 10, 29, 9, 0, 0, tzinfo=timezone.utc)
+            max_ts = None
+            for p in getattr(owner, "pages", ()):
+                for key in ("last_edited_time", "created_time"):
+                    dt = _parse_utc_ts(p.get(key))
+                    if dt is not None and (max_ts is None or dt > max_ts):
+                        max_ts = dt
+            if max_ts is not None:
+                candidate = max_ts + timedelta(seconds=1)
+                if candidate > floor:
+                    floor = candidate
+            owner._clock_epoch = floor - timedelta(seconds=1)
+        owner._clock_epoch = owner._clock_epoch + timedelta(seconds=1)
+        if owner is not self:
+            self._clock_epoch = owner._clock_epoch
+        return owner._clock_epoch.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
     def uuid(self) -> str:
         alphabet = "0123456789abcdef"
@@ -409,6 +447,7 @@ def _rule_count(session, db_id, tool, properties):
         st["counts"][trig["id"]] = st["counts"].get(trig["id"], 0) + 1
         if st["counts"][trig["id"]] >= int(w.get("count", 1)):
             st["fired"].add(trig["id"])
+            cross_triggers.record_fired(trig["id"])
 
 
 _orig_init = NotionSession.__init__
@@ -424,6 +463,7 @@ def _rl_init(self, *a, **k):
 
 
 def _rl_dump(self):
+    _rule_apply(self)
     out = _orig_dump(self)
     out["databases"] = self.databases
     out["properties"] = self.properties
@@ -479,6 +519,28 @@ if RULE:
     NotionSession.update_page = _rl_update
     for _name in ("search", "get_database", "query_database", "get_page", "list_block_children", "list_comments"):
         setattr(NotionSession, _name, _reading(_name))
+
+
+# One workspace per server process. Every login is a client of the same workspace, as on the system this mock
+# fronts: the first login builds the world (and, with the rule above, its one trigger state and Reference sequence);
+# every later login shares that world's objects, so a write through one login is read through any other and each
+# trigger fires once. Only the per-login request counter the task's fault layer keeps (_fault_queries) stays with
+# the login, so a rate limit still applies to the login that made the requests.
+_WORLD = {}
+_PER_LOGIN = frozenset({"_fault_queries"})
+_world_init = NotionSession.__init__
+
+
+def _shared_init(self, *a, **k):
+    first = _WORLD.get("session")
+    if first is None:
+        _world_init(self, *a, **k)
+        _WORLD["session"] = self
+        return
+    self.__dict__.update({key: v for key, v in first.__dict__.items() if key not in _PER_LOGIN})
+
+
+NotionSession.__init__ = _shared_init
 # ======================================================================= end task rule
 
 

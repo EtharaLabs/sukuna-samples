@@ -18,14 +18,13 @@ main.mount(filesystem_mcp, "filesystem")
 # the mounts below only for readability -- middleware wraps the server, not the
 # sub-servers, so it sees calls to all of them whenever they are mounted.
 #
-# Payloads are truncated at 500 chars: a light-server response can be an entire
-# table, and an untruncated log would bury the call sequence in world state.
+# Payloads are capped at 65536 chars, the same cap atlas_middleware.py uses, so
+# a request's arguments reach the log whole on either path.
 #
 # This covers the server_main.py single-process path ONLY. entrypoint.sh runs a
 # different topology -- 161 independent `fastmcp run app.py` processes that
-# never import this file -- so it gets no tool-call logging from this line.
-# Covering that path means touching each app.py individually.
-main.add_middleware(LoggingMiddleware(include_payloads=True, max_payload_length=500))
+# never import this file -- and atlas_middleware.py instruments those.
+main.add_middleware(LoggingMiddleware(include_payloads=True, max_payload_length=65536))
 
 # Only the servers entrypoint.sh declares are ever imported. Globbing for app.py
 # would turn any file that lands in the tree - a stray copy, a mounted volume, a

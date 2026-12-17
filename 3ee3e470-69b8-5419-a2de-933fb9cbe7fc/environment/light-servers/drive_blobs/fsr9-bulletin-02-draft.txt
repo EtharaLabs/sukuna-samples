@@ -1,0 +1,11 @@
+Field Service Response Code FSR-9 - Technical Bulletin 02 (DRAFT - NOT IN FORCE)
+
+Prepared by: Regional working group (not approved by response standards office).
+Status: DRAFT - NOT IN FORCE.
+Proposed effective date: 9 November 2026 (after the October audit period).
+
+PROPOSED AMENDMENT TO CLAUSE 2.1 (RESPONSE TARGET)
+
+  Working proposal to reduce the standard response target from 120 minutes to 105 minutes
+  for winter standby periods. This draft has not been issued and does not apply to the
+  October 2026 audit period.

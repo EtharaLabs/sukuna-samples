@@ -1,4 +1,5 @@
 import random
+import re
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
@@ -60,6 +61,168 @@ _STATUS_CATEGORY = {
     "In Progress": {"id": 4, "key": "indeterminate", "name": "In Progress"},
     "Done": {"id": 3, "key": "done", "name": "Done"},
 }
+
+
+# --- JQL ------------------------------------------------------------------
+# The JQL search evaluates: `field = value`, `field != value`, `field ~ text` (summary, description, text),
+# `field IN (a, b)` and `field NOT IN (a, b)`, joined by AND and OR (AND binds tighter) and grouped with parentheses,
+# then an optional ORDER BY. Values compare case-insensitively, quoted or bare. Anything else is refused with the clause
+# it cannot evaluate, so no part of a query is ever silently ignored.
+_JQL_ATTR = {"project": "project_key", "status": "status", "key": "key", "issuekey": "key", "issuetype": "issue_type",
+             "type": "issue_type", "priority": "priority", "summary": "summary", "description": "description"}
+_JQL_FIELDS = set(_JQL_ATTR) | {"assignee", "reporter", "text"}
+_JQL_TEXT_FIELDS = {"summary", "description", "text"}
+_JQL_ORDER_FIELDS = set(_JQL_ATTR) | {"created", "updated"}
+_JQL_TOKEN = re.compile(r"""\s*(?:(?P<punct>[(),])|(?P<op>!=|=|~)|"(?P<dq>(?:[^"\\]|\\.)*)"|'(?P<sq>(?:[^'\\]|\\.)*)'|(?P<word>[^\s(),=!~"']+))""")
+
+
+class _JqlUnsupported(ValueError):
+    """A part of a JQL query the search cannot evaluate; the message is that part as written."""
+
+
+class _Jql:
+    def __init__(self, session, jql: str):
+        self.session, self.jql, self.toks, self.i = session, jql, [], 0
+        pos = 0
+        while jql[pos:].strip():
+            m = _JQL_TOKEN.match(jql, pos)
+            if not m:
+                raise _JqlUnsupported(jql[pos:].strip())
+            kind, text = m.lastgroup, m.group(m.lastgroup)
+            if kind in ("dq", "sq"):
+                kind, text = "str", re.sub(r"\\(.)", r"\1", text)
+            self.toks.append((kind, text, m.end() - len(m.group(0).lstrip()), m.end()))
+            pos = m.end()
+
+    def run(self, issues):
+        pred = self._or() if self.toks and not self._at("ORDER") else None
+        order = self._order() if self._at("ORDER") else []
+        if self.i < len(self.toks):
+            raise self._unsupported(self.i)
+        out = [i for i in issues if pred is None or pred(i)]
+        for field, desc in reversed(order):
+            out.sort(key=lambda i, f=field: self._sort_key(i, f), reverse=desc)
+        return out
+
+    def _at(self, *words):
+        """The next token when it is one of these keywords (unquoted, any case) or punctuation/operators, else None."""
+        if self.i < len(self.toks):
+            kind, text = self.toks[self.i][:2]
+            if (kind == "word" and text.upper() in words) or (kind in ("punct", "op") and text in words):
+                return text.upper()
+        return None
+
+    def _unsupported(self, start):
+        """The query text from token `start` to the end of its clause (the next AND, OR or ORDER outside parentheses)."""
+        depth, end = 0, start
+        while end < len(self.toks):
+            kind, text = self.toks[end][:2]
+            if kind == "punct" and text in "()":
+                depth += 1 if text == "(" else -1
+                if depth < 0:
+                    break
+            elif kind == "word" and depth == 0 and end > start and text.upper() in ("AND", "OR", "ORDER"):
+                break
+            end += 1
+        end = max(end, start + 1)
+        return _JqlUnsupported(self.jql[self.toks[start][2]:self.toks[end - 1][3]])
+
+    def _or(self):
+        parts = [self._and()]
+        while self._at("OR"):
+            self.i += 1
+            parts.append(self._and())
+        return parts[0] if len(parts) == 1 else (lambda issue: any(p(issue) for p in parts))
+
+    def _and(self):
+        parts = [self._factor()]
+        while self._at("AND"):
+            self.i += 1
+            parts.append(self._factor())
+        return parts[0] if len(parts) == 1 else (lambda issue: all(p(issue) for p in parts))
+
+    def _factor(self):
+        if not self._at("("):
+            return self._clause()
+        start = self.i
+        self.i += 1
+        inner = self._or()
+        if not self._at(")"):
+            raise self._unsupported(start)
+        self.i += 1
+        return inner
+
+    def _value(self, start):
+        if self.i >= len(self.toks) or self.toks[self.i][0] not in ("str", "word") \
+                or (self.toks[self.i][0] == "word" and self.toks[self.i][1].upper() in ("AND", "OR", "ORDER")):
+            raise self._unsupported(start)
+        self.i += 1
+        if self.toks[self.i - 1][0] == "word" and self._at("("):  # a JQL function such as currentUser()
+            raise self._unsupported(start)
+        return self.toks[self.i - 1][1].lower()
+
+    def _clause(self):
+        start = self.i
+        if self.i >= len(self.toks) or self.toks[self.i][0] != "word" or self.toks[self.i][1].lower() not in _JQL_FIELDS:
+            raise self._unsupported(start)
+        field = self.toks[self.i][1].lower()
+        self.i += 1
+        negate = bool(self._at("NOT"))
+        self.i += negate
+        if self._at("IN"):
+            self.i += 1
+            if not self._at("("):
+                raise self._unsupported(start)
+            self.i += 1
+            wanted = [self._value(start)]
+            while self._at(","):
+                self.i += 1
+                wanted.append(self._value(start))
+            if not self._at(")"):
+                raise self._unsupported(start)
+            self.i += 1
+            op = "in"
+        elif not negate and self._at("=", "!=", "~"):
+            op = self.toks[self.i][1]
+            self.i += 1
+            wanted = [self._value(start)]
+            if op == "~" and field not in _JQL_TEXT_FIELDS:
+                raise self._unsupported(start)
+        else:
+            raise self._unsupported(start)
+
+        def match(issue):
+            have = [str(v).lower() for v in self.session._jql_values(issue, field) if v]
+            hit = any(w in h for w in wanted for h in have) if op == "~" else any(w in have for w in wanted)
+            return hit != (negate or op == "!=")
+        return match
+
+    def _order(self):
+        start = self.i
+        self.i += 1
+        if not self._at("BY"):
+            raise self._unsupported(start)
+        self.i += 1
+        order = []
+        while True:
+            if self.i >= len(self.toks) or self.toks[self.i][0] != "word" or self.toks[self.i][1].lower() not in _JQL_ORDER_FIELDS:
+                raise self._unsupported(start)
+            field = self.toks[self.i][1].lower()
+            self.i += 1
+            direction = self._at("ASC", "DESC")
+            self.i += bool(direction)
+            order.append((field, direction == "DESC"))
+            if not self._at(","):
+                return order
+            self.i += 1
+
+    def _sort_key(self, issue, field):
+        if field in ("key", "issuekey"):
+            project, _, number = issue["key"].partition("-")
+            return project, int(number) if number.isdigit() else 0
+        if field in ("created", "updated"):
+            return str(issue[field] or "")
+        return str(issue[_JQL_ATTR[field]] or "").lower()
 
 
 class JiraSession:
@@ -253,32 +416,26 @@ class JiraSession:
                 return {"status": "ok", "output": {"key": issue_key, "status": allowed[transition_id], "transitioned": True}}
         return {"status": "failed", "output": f"Issue {issue_key} does not exist"}
 
+    def _jql_values(self, issue, field):
+        """The issue's values a JQL field compares against (field is one of _JQL_FIELDS)."""
+        if field in ("assignee", "reporter"):
+            user = self._user_obj(issue[field]) if issue[field] else None
+            return [issue[field], user and user["displayName"], user and user["emailAddress"]]
+        if field == "text":
+            return [issue["summary"], issue["description"]]
+        return [issue[_JQL_ATTR[field]]]
+
     def search(self, jql: str | None = None, max_results: int = 50) -> Dict[str, Any]:
-        results = list(self.issues)
-        project = None
-        status = None
-        if jql:
-            for clause in jql.split("AND"):
-                clause = clause.strip()
-                if "=" not in clause:
-                    continue
-                field, _, value = clause.partition("=")
-                field = field.strip().lower()
-                value = value.strip().strip('"').strip("'")
-                if field == "project":
-                    project = value
-                elif field == "status":
-                    status = value
-        if project:
-            results = [i for i in results if i["project_key"] == project]
-        if status:
-            results = [i for i in results if i["status"].lower() == status.lower()]
-        results = results[:max_results]
+        try:
+            matches = _Jql(self, jql or "").run(list(self.issues))
+        except _JqlUnsupported as exc:
+            return {"status": "failed", "output": f"unsupported JQL: {exc}"}
+        results = matches[:max_results]
         return {"status": "ok", "output": {
             "expand": "schema,names",
             "startAt": 0,
             "maxResults": max_results,
-            "total": len(results),
+            "total": len(matches),
             "issues": [self._serialize_issue(i) for i in results],
         }}
 

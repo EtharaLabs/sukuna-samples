@@ -124,11 +124,11 @@
     },
     {
         "tool_name": "search",
-        "description": "Search for issues using a small JQL subset supporting 'project = X' and 'status = Y' joined by AND.",
+        "description": "Search for issues using a JQL subset: 'field = value' and 'field IN (a, b)' on project, status, key, assignee and issuetype, joined by AND / OR with parentheses, and an optional ORDER BY. Any other clause fails with 'unsupported JQL: <clause>'.",
         "arguments": {
             "jql": {
                 "type": "string",
-                "description": "Optional JQL query string; supports 'project = X' and 'status = Y' clauses joined by AND."
+                "description": "Optional JQL query string; supports 'field = value' and 'field IN (a, b)' clauses on project, status, key, assignee and issuetype, joined by AND / OR with parentheses, and ORDER BY on those fields, created or updated."
             },
             "max_results": {
                 "type": "integer",

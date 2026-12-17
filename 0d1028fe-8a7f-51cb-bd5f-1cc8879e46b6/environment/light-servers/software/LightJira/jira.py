@@ -1,4 +1,5 @@
 import random
+import re
 from typing import Dict, List, Any
 from pathlib import Path
 import sys
@@ -46,6 +47,131 @@ def _opt_str(v, default=""):
     if v is None:
         return default
     return str(v)
+
+
+# JQL this mock evaluates: `field = v`, `field != v`, `field IN (v, ...)` and `field NOT IN (v, ...)` over the fields
+# below, joined by AND and OR (AND binds tighter) and grouped by parentheses; keywords and values are case-insensitive
+# and values may be quoted. Anything else raises _UnsupportedJQL with the clause it could not evaluate, never ignored.
+_JQL_TOKEN = re.compile(r"""\s*(?:(?P<lp>\()|(?P<rp>\))|(?P<comma>,)|(?P<op>!=|=)|(?P<str>"[^"]*"|'[^']*')|(?P<word>[^\s(),=!"']+))""")
+_JQL_FIELDS = {"project": "project", "status": "status", "key": "key", "issuekey": "key", "id": "key",
+               "assignee": "assignee", "issuetype": "issuetype", "type": "issuetype", "priority": "priority"}
+
+
+class _UnsupportedJQL(ValueError):
+    pass
+
+
+def _jql_tokens(jql):
+    out, pos = [], 0
+    while pos < len(jql):
+        if not jql[pos:].strip():
+            break
+        m = _JQL_TOKEN.match(jql, pos)
+        if not m:
+            raise _UnsupportedJQL(jql[pos:].strip())
+        kind = m.lastgroup
+        text = m.group(kind)
+        out.append((kind, text[1:-1] if kind == "str" else text, m.start(kind), m.end()))
+        pos = m.end()
+    return out
+
+
+def _jql_parse(jql):
+    """A predicate over issue field values ({field: [values]}) for the whole query."""
+    toks = _jql_tokens(jql)
+    at = [0]
+
+    def peek(word=None):
+        t = toks[at[0]] if at[0] < len(toks) else None
+        if word is None or t is None:
+            return t
+        return t if t[0] == "word" and t[1].upper() == word else None
+
+    def take():
+        at[0] += 1
+        return toks[at[0] - 1]
+
+    def clause_text(start):
+        end = toks[at[0] - 1][3] if at[0] else len(jql)
+        return jql[toks[start][2]:end].strip() if start < len(toks) else jql.strip()
+
+    def unsupported(start):
+        while at[0] < len(toks) and not (peek("AND") or peek("OR") or toks[at[0]][0] == "rp"):
+            at[0] += 1
+        raise _UnsupportedJQL(clause_text(start) or jql.strip())
+
+    def value():
+        t = peek()
+        if t is None or t[0] not in ("word", "str") or (t[0] == "word" and t[1].upper() in ("EMPTY", "NULL")):
+            return None
+        take()
+        if t[0] == "word" and peek() is not None and peek()[0] == "lp":
+            return None
+        return t[1].strip().lower()
+
+    def clause():
+        start = at[0]
+        t = peek()
+        if t is not None and t[0] == "lp":
+            take()
+            pred = expr()
+            if peek() is None or peek()[0] != "rp":
+                unsupported(start)
+            take()
+            return pred
+        if t is None or t[0] != "word" or t[1].lower() not in _JQL_FIELDS:
+            unsupported(start)
+        field = _JQL_FIELDS[take()[1].lower()]
+        negate = bool(peek("NOT"))
+        if negate:
+            take()
+        if peek("IN"):
+            take()
+            if peek() is None or peek()[0] != "lp":
+                unsupported(start)
+            take()
+            wanted = []
+            while True:
+                v = value()
+                if v is None:
+                    unsupported(start)
+                wanted.append(v)
+                if peek() is not None and peek()[0] == "comma":
+                    take()
+                    continue
+                break
+            if peek() is None or peek()[0] != "rp":
+                unsupported(start)
+            take()
+        elif not negate and peek() is not None and peek()[0] == "op":
+            negate = take()[1] == "!="
+            v = value()
+            if v is None:
+                unsupported(start)
+            wanted = [v]
+        else:
+            unsupported(start)
+        wanted = set(wanted)
+        return lambda vals: bool(wanted & vals.get(field, set())) != negate
+
+    def term():
+        preds = [clause()]
+        while peek("AND"):
+            take()
+            preds.append(clause())
+        return lambda vals: all(p(vals) for p in preds)
+
+    def expr():
+        preds = [term()]
+        while peek("OR"):
+            take()
+            preds.append(term())
+        return lambda vals: any(p(vals) for p in preds)
+
+    pred = expr()
+    if at[0] < len(toks):
+        unsupported(at[0])
+    return pred
 
 
 # Workflow: status name -> {transition_id: target_status}
@@ -253,26 +379,22 @@ class JiraSession:
                 return {"status": "ok", "output": {"key": issue_key, "status": allowed[transition_id], "transitioned": True}}
         return {"status": "failed", "output": f"Issue {issue_key} does not exist"}
 
+    def _jql_values(self, i) -> Dict[str, set]:
+        proj = next((p for p in self.projects if p["key"] == i["project_key"]), {})
+        user = next((u for u in self.users if u["account_id"] == i["assignee"]), {}) if i["assignee"] else {}
+        low = lambda *vs: {str(v).lower() for v in vs if v}
+        return {"project": low(i["project_key"], proj.get("name")), "status": low(i["status"]), "key": low(i["key"], i["id"]),
+                "assignee": low(i["assignee"], user.get("display_name"), user.get("email")),
+                "issuetype": low(i["issue_type"]), "priority": low(i["priority"])}
+
     def search(self, jql: str | None = None, max_results: int = 50) -> Dict[str, Any]:
         results = list(self.issues)
-        project = None
-        status = None
-        if jql:
-            for clause in jql.split("AND"):
-                clause = clause.strip()
-                if "=" not in clause:
-                    continue
-                field, _, value = clause.partition("=")
-                field = field.strip().lower()
-                value = value.strip().strip('"').strip("'")
-                if field == "project":
-                    project = value
-                elif field == "status":
-                    status = value
-        if project:
-            results = [i for i in results if i["project_key"] == project]
-        if status:
-            results = [i for i in results if i["status"].lower() == status.lower()]
+        if jql and jql.strip():
+            try:
+                pred = _jql_parse(jql)
+            except _UnsupportedJQL as exc:
+                return {"status": "failed", "output": f"unsupported JQL: {exc}"}
+            results = [i for i in results if pred(self._jql_values(i))]
         results = results[:max_results]
         return {"status": "ok", "output": {
             "expand": "schema,names",
